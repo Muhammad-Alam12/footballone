@@ -1,0 +1,1485 @@
+{
+ "data": {
+  "slug": "chelsea-football-club",
+  "id": "d4d02a2f-f369-4f9d-9b0a-b4e848a3790e",
+  "club": {
+   "league": {
+    "slug": "premier-league",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "position": 10,
+   "table": [
+    {
+     "position": 1,
+     "team": {
+      "slug": "arsenal-football-club",
+      "name": "Arsenal Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/72_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 11,
+     "drawn": 4,
+     "lost": 1,
+     "goals_for": 28,
+     "goals_against": 14,
+     "goal_diff": 14,
+     "points": 37,
+     "form": "WWDDD",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 2,
+     "team": {
+      "slug": "manchester-city-football-club",
+      "name": "Manchester City Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/354_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 9,
+     "drawn": 4,
+     "lost": 3,
+     "goals_for": 32,
+     "goals_against": 21,
+     "goal_diff": 11,
+     "points": 31,
+     "form": "WDDWD",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 3,
+     "team": {
+      "slug": "brighton-and-hove-albion-football-club",
+      "name": "Brighton and Hove Albion Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/118_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 9,
+     "drawn": 3,
+     "lost": 4,
+     "goals_for": 32,
+     "goals_against": 11,
+     "goal_diff": 21,
+     "points": 30,
+     "form": "WWDDL",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 4,
+     "team": {
+      "slug": "liverpool-football-club",
+      "name": "Liverpool Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/389_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 8,
+     "drawn": 5,
+     "lost": 3,
+     "goals_for": 23,
+     "goals_against": 16,
+     "goal_diff": 7,
+     "points": 29,
+     "form": "WDLWD",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 5,
+     "team": {
+      "slug": "leeds-united-association-football-club",
+      "name": "Leeds United Association Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/489_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 7,
+     "drawn": 6,
+     "lost": 3,
+     "goals_for": 22,
+     "goals_against": 12,
+     "goal_diff": 10,
+     "points": 27,
+     "form": "WDWLW",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 6,
+     "team": {
+      "slug": "brentford-football-club",
+      "name": "Brentford Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/93_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 6,
+     "drawn": 7,
+     "lost": 3,
+     "goals_for": 29,
+     "goals_against": 17,
+     "goal_diff": 12,
+     "points": 25,
+     "form": "LWDDW",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 7,
+     "team": {
+      "slug": "aston-villa-football-club",
+      "name": "Aston Villa Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/499_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 6,
+     "drawn": 7,
+     "lost": 3,
+     "goals_for": 29,
+     "goals_against": 23,
+     "goal_diff": 6,
+     "points": 25,
+     "form": "WWDWD",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 8,
+     "team": {
+      "slug": "newcastle-united-football-club",
+      "name": "Newcastle United Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/722_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 7,
+     "drawn": 4,
+     "lost": 5,
+     "goals_for": 25,
+     "goals_against": 21,
+     "goal_diff": 4,
+     "points": 25,
+     "form": "WWLWW",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 9,
+     "team": {
+      "slug": "hull-city",
+      "name": "Hull City",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/381_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 6,
+     "drawn": 6,
+     "lost": 4,
+     "goals_for": 22,
+     "goals_against": 16,
+     "goal_diff": 6,
+     "points": 24,
+     "form": "LWWDW",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 10,
+     "team": {
+      "slug": "chelsea-football-club",
+      "name": "Chelsea Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 7,
+     "drawn": 2,
+     "lost": 7,
+     "goals_for": 30,
+     "goals_against": 29,
+     "goal_diff": 1,
+     "points": 23,
+     "form": "LDWWL",
+     "group": "premier-league",
+     "me": true
+    },
+    {
+     "position": 11,
+     "team": {
+      "slug": "association-football-club-bournemouth",
+      "name": "Association Football Club Bournemouth",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 6,
+     "drawn": 5,
+     "lost": 5,
+     "goals_for": 22,
+     "goals_against": 22,
+     "goal_diff": 0,
+     "points": 23,
+     "form": "DLLDW",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 12,
+     "team": {
+      "slug": "tottenham-hotspur-football-club",
+      "name": "Tottenham Hotspur Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 5,
+     "drawn": 5,
+     "lost": 6,
+     "goals_for": 17,
+     "goals_against": 17,
+     "goal_diff": 0,
+     "points": 20,
+     "form": "LLDDW",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 13,
+     "team": {
+      "slug": "nottingham-forest-football-club",
+      "name": "Nottingham Forest Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 4,
+     "drawn": 6,
+     "lost": 6,
+     "goals_for": 17,
+     "goals_against": 21,
+     "goal_diff": -4,
+     "points": 18,
+     "form": "WDDDW",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 14,
+     "team": {
+      "slug": "everton-football-club",
+      "name": "Everton Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/366_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 4,
+     "drawn": 6,
+     "lost": 6,
+     "goals_for": 18,
+     "goals_against": 23,
+     "goal_diff": -5,
+     "points": 18,
+     "form": "LLDLD",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 15,
+     "team": {
+      "slug": "coventry",
+      "name": "Coventry",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/6617_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 5,
+     "drawn": 1,
+     "lost": 10,
+     "goals_for": 17,
+     "goals_against": 34,
+     "goal_diff": -17,
+     "points": 16,
+     "form": "DLLWL",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 16,
+     "team": {
+      "slug": "sunderland-association-football-club",
+      "name": "Sunderland Association Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/364_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 3,
+     "drawn": 5,
+     "lost": 8,
+     "goals_for": 14,
+     "goals_against": 25,
+     "goal_diff": -11,
+     "points": 14,
+     "form": "DDWLL",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 17,
+     "team": {
+      "slug": "fulham-football-club",
+      "name": "Fulham Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/787_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 2,
+     "drawn": 7,
+     "lost": 7,
+     "goals_for": 15,
+     "goals_against": 23,
+     "goal_diff": -8,
+     "points": 13,
+     "form": "LLDDL",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 18,
+     "team": {
+      "slug": "crystal-palace-football-club",
+      "name": "Crystal Palace Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/767_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 3,
+     "drawn": 3,
+     "lost": 10,
+     "goals_for": 22,
+     "goals_against": 38,
+     "goal_diff": -16,
+     "points": 12,
+     "form": "DWDLL",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 19,
+     "team": {
+      "slug": "ipswich-town",
+      "name": "Ipswich Town",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/676_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 3,
+     "drawn": 3,
+     "lost": 10,
+     "goals_for": 18,
+     "goals_against": 35,
+     "goal_diff": -17,
+     "points": 12,
+     "form": "LLLLD",
+     "group": "premier-league",
+     "me": false
+    },
+    {
+     "position": 20,
+     "team": {
+      "slug": "manchester-united-football-club",
+      "name": "Manchester United Football Club",
+      "short": null,
+      "badge": "https://almanacstats.com/media/team/badge/810_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     },
+     "played": 16,
+     "won": 2,
+     "drawn": 5,
+     "lost": 9,
+     "goals_for": 21,
+     "goals_against": 35,
+     "goal_diff": -14,
+     "points": 11,
+     "form": "LLWLL",
+     "group": "premier-league",
+     "me": false
+    }
+   ],
+   "matches": [
+    {
+     "mid": 415537,
+     "start_at": "2026-08-01 09:45:00+00",
+     "status": "FT",
+     "round": "Club Friendlies",
+     "side": "home",
+     "home_score": 1,
+     "away_score": 2,
+     "league": "Friendlies Clubs",
+     "opponent": {
+      "slug": "tottenham-hotspur-football-club",
+      "name": "Tottenham Hotspur Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 417348,
+     "start_at": "2026-08-05 11:30:00+00",
+     "status": "FT",
+     "round": "Club Friendlies",
+     "side": "home",
+     "home_score": 0,
+     "away_score": 1,
+     "league": "Friendlies Clubs",
+     "opponent": {
+      "slug": "juventus-football-club",
+      "name": "Juventus Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/574_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/112_320.png"
+     }
+    },
+    {
+     "mid": 418416,
+     "start_at": "2026-08-08 12:00:00+00",
+     "status": "FT",
+     "round": "Club Friendlies",
+     "side": "home",
+     "home_score": 3,
+     "away_score": 0,
+     "league": "Friendlies Clubs",
+     "opponent": {
+      "slug": "associazione-calcio-milan",
+      "name": "Associazione Calcio Milan",
+      "badge": "https://almanacstats.com/media/team/badge/569_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/112_320.png"
+     }
+    },
+    {
+     "mid": 419439,
+     "start_at": "2026-08-09 12:00:00+00",
+     "status": "FT",
+     "round": "Club Friendlies",
+     "side": "away",
+     "home_score": 3,
+     "away_score": 3,
+     "league": "Friendlies Clubs",
+     "opponent": {
+      "slug": "johor-darul-takzim-fc",
+      "name": "Johor Darul Takzim FC",
+      "badge": "https://almanacstats.com/media/team/badge/4874_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/158_320.png"
+     }
+    },
+    {
+     "mid": 421404,
+     "start_at": "2026-08-15 13:00:00+00",
+     "status": "FT",
+     "round": "Club Friendlies",
+     "side": "home",
+     "home_score": 3,
+     "away_score": 1,
+     "league": "Friendlies Clubs",
+     "opponent": {
+      "slug": "real-sociedad-de-futbol-s-a-d",
+      "name": "Real Sociedad de Fútbol S.A.D.",
+      "badge": "https://almanacstats.com/media/team/badge/679_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/70_320.png"
+     }
+    },
+    {
+     "mid": 443540,
+     "start_at": "2026-08-24 19:00:00+00",
+     "status": "FT",
+     "round": "Regular Season - 1",
+     "side": "away",
+     "home_score": 2,
+     "away_score": 3,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "fulham-football-club",
+      "name": "Fulham Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/787_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 444256,
+     "start_at": "2026-08-27 18:30:00+00",
+     "status": "FT",
+     "round": "Round of 64",
+     "side": "home",
+     "home_score": 2,
+     "away_score": 0,
+     "league": "EFL Cup",
+     "opponent": {
+      "slug": "luton",
+      "name": "Luton",
+      "badge": "https://almanacstats.com/media/team/badge/10_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 446446,
+     "start_at": "2026-08-30 13:00:00+00",
+     "status": "FT",
+     "round": "Regular Season - 2",
+     "side": "home",
+     "home_score": 4,
+     "away_score": 3,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "brighton-and-hove-albion-football-club",
+      "name": "Brighton and Hove Albion Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/118_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 450840,
+     "start_at": "2026-09-06 15:30:00+00",
+     "status": "FT",
+     "round": "Regular Season - 3",
+     "side": "away",
+     "home_score": 2,
+     "away_score": 1,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "arsenal-football-club",
+      "name": "Arsenal Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/72_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 451886,
+     "start_at": "2026-09-09 19:00:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "side": "home",
+     "home_score": 6,
+     "away_score": 3,
+     "league": "EFL Cup",
+     "opponent": {
+      "slug": "leeds-united-association-football-club",
+      "name": "Leeds United Association Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/489_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 453214,
+     "start_at": "2026-09-12 14:00:00+00",
+     "status": "FT",
+     "round": "Regular Season - 4",
+     "side": "home",
+     "home_score": 2,
+     "away_score": 2,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "hull-city",
+      "name": "Hull City",
+      "badge": "https://almanacstats.com/media/team/badge/381_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 456605,
+     "start_at": "2026-09-18 19:00:00+00",
+     "status": "FT",
+     "round": "Regular Season - 5",
+     "side": "away",
+     "home_score": 3,
+     "away_score": 0,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "brentford-football-club",
+      "name": "Brentford Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/93_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 467304,
+     "start_at": "2026-10-10 14:00:00+00",
+     "status": "FT",
+     "round": "Regular Season - 6",
+     "side": "home",
+     "home_score": 5,
+     "away_score": 1,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "association-football-club-bournemouth",
+      "name": "Association Football Club Bournemouth",
+      "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 470733,
+     "start_at": "2026-10-17 11:30:00+00",
+     "status": "FT",
+     "round": "Regular Season - 7",
+     "side": "away",
+     "home_score": 0,
+     "away_score": 2,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "everton-football-club",
+      "name": "Everton Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/366_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 476067,
+     "start_at": "2026-10-24 16:30:00+00",
+     "status": "FT",
+     "round": "Regular Season - 8",
+     "side": "home",
+     "home_score": 0,
+     "away_score": 2,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "tottenham-hotspur-football-club",
+      "name": "Tottenham Hotspur Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 478375,
+     "start_at": "2026-10-28 20:00:00+00",
+     "status": "PEN",
+     "round": "Round of 16",
+     "side": "away",
+     "home_score": 1,
+     "away_score": 1,
+     "league": "EFL Cup",
+     "opponent": {
+      "slug": "liverpool-football-club",
+      "name": "Liverpool Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/389_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 479444,
+     "start_at": "2026-10-31 12:30:00+00",
+     "status": "FT",
+     "round": "Regular Season - 9",
+     "side": "home",
+     "home_score": 2,
+     "away_score": 0,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "manchester-united-football-club",
+      "name": "Manchester United Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/810_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 484990,
+     "start_at": "2026-11-08 14:00:00+00",
+     "status": "FT",
+     "round": "Regular Season - 10",
+     "side": "away",
+     "home_score": 1,
+     "away_score": 0,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "sunderland-association-football-club",
+      "name": "Sunderland Association Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/364_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 489610,
+     "start_at": "2026-11-21 15:00:00+00",
+     "status": "FT",
+     "round": "Regular Season - 11",
+     "side": "home",
+     "home_score": 1,
+     "away_score": 4,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "leeds-united-association-football-club",
+      "name": "Leeds United Association Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/489_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 492125,
+     "start_at": "2026-11-27 20:00:00+00",
+     "status": "FT",
+     "round": "Regular Season - 12",
+     "side": "away",
+     "home_score": 3,
+     "away_score": 2,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "nottingham-forest-football-club",
+      "name": "Nottingham Forest Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 494745,
+     "start_at": "2026-12-02 19:30:00+00",
+     "status": "FT",
+     "round": "Regular Season - 13",
+     "side": "home",
+     "home_score": 2,
+     "away_score": 1,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "crystal-palace-football-club",
+      "name": "Crystal Palace Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/767_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 495535,
+     "start_at": "2026-12-05 12:30:00+00",
+     "status": "FT",
+     "round": "Regular Season - 14",
+     "side": "home",
+     "home_score": 3,
+     "away_score": 0,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "liverpool-football-club",
+      "name": "Liverpool Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/389_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 498869,
+     "start_at": "2026-12-12 17:30:00+00",
+     "status": "FT",
+     "round": "Regular Season - 15",
+     "side": "away",
+     "home_score": 3,
+     "away_score": 3,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "manchester-city-football-club",
+      "name": "Manchester City Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/354_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 501967,
+     "start_at": "2026-12-21 20:00:00+00",
+     "status": "FT",
+     "round": "Regular Season - 16",
+     "side": "home",
+     "home_score": 0,
+     "away_score": 2,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "aston-villa-football-club",
+      "name": "Aston Villa Football Club",
+      "badge": "https://almanacstats.com/media/team/badge/499_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 502776,
+     "start_at": "2026-12-27 14:00:00+00",
+     "status": "NS",
+     "round": "Regular Season - 17",
+     "side": "away",
+     "home_score": null,
+     "away_score": null,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "coventry",
+      "name": "Coventry",
+      "badge": "https://almanacstats.com/media/team/badge/6617_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    },
+    {
+     "mid": 503123,
+     "start_at": "2026-12-30 20:15:00+00",
+     "status": "NS",
+     "round": "Regular Season - 18",
+     "side": "away",
+     "home_score": null,
+     "away_score": null,
+     "league": "premier-league",
+     "opponent": {
+      "slug": "ipswich-town",
+      "name": "Ipswich Town",
+      "badge": "https://almanacstats.com/media/team/badge/676_200.png",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+     }
+    }
+   ],
+   "squad": [
+    {
+     "slug": "josh-acheampong",
+     "name": "Josh Acheampong",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/76270_200.jpg",
+     "apps": 61,
+     "goals": 2,
+     "assists": 1,
+     "rating": "6.41"
+    },
+    {
+     "slug": "pedro-neto",
+     "name": "Pedro Neto",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/71878_200.jpg",
+     "apps": 60,
+     "goals": 12,
+     "assists": 14,
+     "rating": "6.97"
+    },
+    {
+     "slug": "malo-gusto",
+     "name": "Malo Gusto",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/32146_200.jpg",
+     "apps": 58,
+     "goals": 2,
+     "assists": 5,
+     "rating": "6.26"
+    },
+    {
+     "slug": "wesley-fofana",
+     "name": "Wesley Fofana",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/26850_200.jpg",
+     "apps": 57,
+     "goals": 0,
+     "assists": 1,
+     "rating": "5.76"
+    },
+    {
+     "slug": "jorrel-hato",
+     "name": "Jorrel Hato",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/39617_200.jpg",
+     "apps": 53,
+     "goals": 4,
+     "assists": 2,
+     "rating": "6.17"
+    },
+    {
+     "slug": "moises-caicedo",
+     "name": "Moisés Caicedo",
+     "position": "Midfield",
+     "photo": "https://almanacstats.com/media/player/photo/34603_200.jpg",
+     "apps": 51,
+     "goals": 3,
+     "assists": 1,
+     "rating": "7.01"
+    },
+    {
+     "slug": "cole-palmer",
+     "name": "Cole Palmer",
+     "position": "Midfield",
+     "photo": "https://almanacstats.com/media/player/photo/30250_200.jpg",
+     "apps": 50,
+     "goals": 15,
+     "assists": 6,
+     "rating": "6.99"
+    },
+    {
+     "slug": "joao-pedro-4",
+     "name": "João Pedro",
+     "position": null,
+     "photo": "https://almanacstats.com/media/player/photo/76269_200.jpg",
+     "apps": 48,
+     "goals": 21,
+     "assists": 6,
+     "rating": "6.91"
+    },
+    {
+     "slug": "estevao",
+     "name": "Estêvão",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/43168_200.jpg",
+     "apps": 47,
+     "goals": 7,
+     "assists": 4,
+     "rating": "6.24"
+    },
+    {
+     "slug": "andrey-santos",
+     "name": "Andrey Santos",
+     "position": "Midfield",
+     "photo": "https://almanacstats.com/media/player/photo/36398_200.jpg",
+     "apps": 45,
+     "goals": 3,
+     "assists": 1,
+     "rating": "7.02"
+    },
+    {
+     "slug": "robert-sanchez",
+     "name": "Robert Sánchez",
+     "position": "Goalkeeper",
+     "photo": "https://almanacstats.com/media/player/photo/24168_200.jpg",
+     "apps": 45,
+     "goals": 0,
+     "assists": 1,
+     "rating": "6.87"
+    },
+    {
+     "slug": "alejandro-garnacho",
+     "name": "Alejandro Garnacho",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/37505_200.jpg",
+     "apps": 44,
+     "goals": 8,
+     "assists": 2,
+     "rating": "6.88"
+    },
+    {
+     "slug": "enzo-fernandez",
+     "name": "Enzo Fernández",
+     "position": "Midfield",
+     "photo": "https://almanacstats.com/media/player/photo/33158_200.jpg",
+     "apps": 42,
+     "goals": 12,
+     "assists": 7,
+     "rating": "7.21"
+    },
+    {
+     "slug": "liam-delap",
+     "name": "Liam Delap",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/31806_200.jpg",
+     "apps": 41,
+     "goals": 2,
+     "assists": 3,
+     "rating": "6.49"
+    },
+    {
+     "slug": "trevoh-chalobah",
+     "name": "Trevoh Chalobah",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/21337_200.jpg",
+     "apps": 38,
+     "goals": 1,
+     "assists": 0,
+     "rating": "6.77"
+    },
+    {
+     "slug": "marc-cucurella",
+     "name": "Marc Cucurella",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/70740_200.jpg",
+     "apps": 37,
+     "goals": 1,
+     "assists": 2,
+     "rating": "6.56"
+    },
+    {
+     "slug": "reece-james-1999",
+     "name": "Reece James",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/71940_200.jpg",
+     "apps": 36,
+     "goals": 1,
+     "assists": 4,
+     "rating": "7.03"
+    },
+    {
+     "slug": "tosin-adarabioyo",
+     "name": "Tosin Adarabioyo",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/16733_200.jpg",
+     "apps": 35,
+     "goals": 4,
+     "assists": 0,
+     "rating": "7.07"
+    },
+    {
+     "slug": "romeo-lavia",
+     "name": "Roméo Lavia",
+     "position": "Midfield",
+     "photo": "https://almanacstats.com/media/player/photo/32506_200.jpg",
+     "apps": 35,
+     "goals": 1,
+     "assists": 1,
+     "rating": "6.03"
+    },
+    {
+     "slug": "marc-guiu",
+     "name": "Marc Guiu",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/40657_200.jpg",
+     "apps": 31,
+     "goals": 2,
+     "assists": 3,
+     "rating": "6.55"
+    },
+    {
+     "slug": "benoit-badiashile",
+     "name": "Benoît Badiashile",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/26427_200.jpg",
+     "apps": 31,
+     "goals": 0,
+     "assists": 0,
+     "rating": "6.75"
+    },
+    {
+     "slug": "filip-jrgensen",
+     "name": "Filip Jørgensen",
+     "position": "Goalkeeper",
+     "photo": "https://almanacstats.com/media/player/photo/30922_200.jpg",
+     "apps": 28,
+     "goals": 0,
+     "assists": 0,
+     "rating": "6.40"
+    },
+    {
+     "slug": "jamie-gittens",
+     "name": "Jamie Gittens",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/76268_200.jpg",
+     "apps": 27,
+     "goals": 0,
+     "assists": 2,
+     "rating": "5.14"
+    },
+    {
+     "slug": "levi-colwill",
+     "name": "Levi Colwill",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/31907_200.jpg",
+     "apps": 22,
+     "goals": 2,
+     "assists": 0,
+     "rating": "6.32"
+    },
+    {
+     "slug": "morgan-rogers",
+     "name": "Morgan Rogers",
+     "position": "Midfield",
+     "photo": "https://almanacstats.com/media/player/photo/27864_200.jpg",
+     "apps": 19,
+     "goals": 7,
+     "assists": 5,
+     "rating": "7.00"
+    },
+    {
+     "slug": "danny-welbeck",
+     "name": "Danny Welbeck",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/6186_200.jpg",
+     "apps": 19,
+     "goals": 3,
+     "assists": 0,
+     "rating": "6.25"
+    },
+    {
+     "slug": "mike-penders",
+     "name": "Mike Penders",
+     "position": "Goalkeeper",
+     "photo": "https://almanacstats.com/media/player/photo/38027_200.jpg",
+     "apps": 19,
+     "goals": 0,
+     "assists": 0,
+     "rating": "2.65"
+    },
+    {
+     "slug": "teddy-sharman-lowe",
+     "name": "Teddy Sharman-Lowe",
+     "position": "Goalkeeper",
+     "photo": "https://almanacstats.com/media/player/photo/36026_200.jpg",
+     "apps": 19,
+     "goals": 0,
+     "assists": 0,
+     "rating": "0.00"
+    },
+    {
+     "slug": "valentin-barco",
+     "name": "Valentín Barco",
+     "position": "Midfield",
+     "photo": "https://almanacstats.com/media/player/photo/71581_200.jpg",
+     "apps": 18,
+     "goals": 1,
+     "assists": 2,
+     "rating": "3.91"
+    },
+    {
+     "slug": "geovany-quenda",
+     "name": "Geovany Quenda",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/72589_200.jpg",
+     "apps": 17,
+     "goals": 0,
+     "assists": 0,
+     "rating": "2.12"
+    },
+    {
+     "slug": "josep-chavarria",
+     "name": "Josep Chavarría",
+     "position": null,
+     "photo": "https://almanacstats.com/media/player/photo/70689_200.jpg",
+     "apps": 16,
+     "goals": 0,
+     "assists": 1,
+     "rating": "6.54"
+    },
+    {
+     "slug": "mamadou-sarr",
+     "name": "Mamadou Sarr",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/71323_200.jpg",
+     "apps": 16,
+     "goals": 0,
+     "assists": 0,
+     "rating": "6.55"
+    },
+    {
+     "slug": "dario-essugo",
+     "name": "Dário Essugo",
+     "position": "Midfield",
+     "photo": "https://almanacstats.com/media/player/photo/34096_200.jpg",
+     "apps": 15,
+     "goals": 0,
+     "assists": 4,
+     "rating": "6.94"
+    },
+    {
+     "slug": "emiliano-martinez",
+     "name": "Emiliano Martínez",
+     "position": "Goalkeeper",
+     "photo": "https://almanacstats.com/media/player/photo/71563_200.jpg",
+     "apps": 13,
+     "goals": 0,
+     "assists": 0,
+     "rating": "6.17"
+    },
+    {
+     "slug": "maxence-lacroix",
+     "name": "Maxence Lacroix",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/70668_200.jpg",
+     "apps": 13,
+     "goals": 0,
+     "assists": 1,
+     "rating": "5.67"
+    },
+    {
+     "slug": "jordan-henderson",
+     "name": "Jordan Henderson",
+     "position": "Midfield",
+     "photo": "https://almanacstats.com/media/player/photo/71953_200.jpg",
+     "apps": 12,
+     "goals": 2,
+     "assists": 1,
+     "rating": "5.44"
+    },
+    {
+     "slug": "marco-palestra",
+     "name": "Marco Palestra",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/39427_200.jpg",
+     "apps": 12,
+     "goals": 0,
+     "assists": 0,
+     "rating": "4.22"
+    },
+    {
+     "slug": "emmanuel-emegha",
+     "name": "Emmanuel Emegha",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/29884_200.jpg",
+     "apps": 9,
+     "goals": 4,
+     "assists": 0,
+     "rating": "5.33"
+    },
+    {
+     "slug": "facundo-buonanotte",
+     "name": "Facundo Buonanotte",
+     "position": "Midfield",
+     "photo": "https://almanacstats.com/media/player/photo/41637_200.jpg",
+     "apps": 8,
+     "goals": 0,
+     "assists": 3,
+     "rating": "7.30"
+    },
+    {
+     "slug": "m-nicoll-jazuli",
+     "name": "M. Nicoll-Jazuli",
+     "position": "Midfielder",
+     "photo": "https://almanacstats.com/media/player/photo/130525_200.jpg",
+     "apps": 8,
+     "goals": 0,
+     "assists": 0,
+     "rating": "0.74"
+    },
+    {
+     "slug": "jesse-derry",
+     "name": "Jesse Derry",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/288590_200.jpg",
+     "apps": 7,
+     "goals": 0,
+     "assists": 0,
+     "rating": "6.73"
+    },
+    {
+     "slug": "tyrique-george",
+     "name": "Tyrique George",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/76275_200.jpg",
+     "apps": 7,
+     "goals": 0,
+     "assists": 0,
+     "rating": "6.35"
+    },
+    {
+     "slug": "max-merrick",
+     "name": "Max Merrick",
+     "position": "Goalkeeper",
+     "photo": "https://almanacstats.com/media/player/photo/77513_200.jpg",
+     "apps": 5,
+     "goals": 0,
+     "assists": 0,
+     "rating": null
+    },
+    {
+     "slug": "shumaira-mheuka",
+     "name": "Shumaira Mheuka",
+     "position": "Attack",
+     "photo": "https://almanacstats.com/media/player/photo/41579_200.jpg",
+     "apps": 5,
+     "goals": 0,
+     "assists": 0,
+     "rating": "6.50"
+    },
+    {
+     "slug": "ryan-kavuma-mcqueen",
+     "name": "Ryan Kavuma-McQueen",
+     "position": "Midfielder",
+     "photo": "https://almanacstats.com/media/player/photo/77632_200.jpg",
+     "apps": 4,
+     "goals": 0,
+     "assists": 0,
+     "rating": "6.50"
+    },
+    {
+     "slug": "gabriel-slonina",
+     "name": "Gabriel Slonina",
+     "position": "Goalkeeper",
+     "photo": "https://almanacstats.com/media/player/photo/33502_200.jpg",
+     "apps": 3,
+     "goals": 0,
+     "assists": 0,
+     "rating": null
+    },
+    {
+     "slug": "olutayo-subuloye",
+     "name": "Olutayo Subuloye",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/236518_200.jpg",
+     "apps": 3,
+     "goals": 0,
+     "assists": 0,
+     "rating": "0.00"
+    },
+    {
+     "slug": "aaron-anselmino",
+     "name": "Aarón Anselmino",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/44937_200.jpg",
+     "apps": 2,
+     "goals": 0,
+     "assists": 0,
+     "rating": "0.00"
+    },
+    {
+     "slug": "reggie-watson",
+     "name": "Reggie Watson",
+     "position": null,
+     "photo": "https://almanacstats.com/media/player/photo/305117_200.jpg",
+     "apps": 2,
+     "goals": 0,
+     "assists": 0,
+     "rating": "3.11"
+    },
+    {
+     "slug": "c-holland-2",
+     "name": "C. Holland",
+     "position": "Midfielder",
+     "photo": "https://almanacstats.com/media/player/photo/166646_200.jpg",
+     "apps": 1,
+     "goals": 0,
+     "assists": 0,
+     "rating": null
+    },
+    {
+     "slug": "landon-emenalo",
+     "name": "Landon Emenalo",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/76272_200.jpg",
+     "apps": 1,
+     "goals": 0,
+     "assists": 0,
+     "rating": null
+    },
+    {
+     "slug": "mathis-eboue",
+     "name": "Mathis Eboue",
+     "position": "Midfielder",
+     "photo": "https://almanacstats.com/media/player/photo/236523_200.jpg",
+     "apps": 1,
+     "goals": 0,
+     "assists": 0,
+     "rating": null
+    },
+    {
+     "slug": "reece-james",
+     "name": "Reece James",
+     "position": "Defender",
+     "photo": "https://almanacstats.com/media/player/photo/16011_200.jpg",
+     "apps": 1,
+     "goals": 0,
+     "assists": 0,
+     "rating": null
+    },
+    {
+     "slug": "reggie-walsh",
+     "name": "Reggie Walsh",
+     "position": "Midfield",
+     "photo": "https://almanacstats.com/media/player/photo/76274_200.jpg",
+     "apps": 1,
+     "goals": 0,
+     "assists": 0,
+     "rating": null
+    }
+   ]
+  },
+  "name": "Chelsea Football Club",
+  "short": null,
+  "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+  "founded": null,
+  "national": false,
+  "country": {
+   "name": "England",
+   "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+  },
+  "wc": {
+   "group": null,
+   "position": null,
+   "coach": null,
+   "advance": null,
+   "stats": {
+    "played": 0,
+    "goals_for": 0,
+    "goals_against": 0,
+    "points": 0,
+    "xg_for": null,
+    "xg_against": null,
+    "yellow": null,
+    "red": null
+   },
+   "next": null,
+   "table": [],
+   "matches": [],
+   "squad": []
+  },
+  "recent": [
+   {
+    "start_at": "2026-12-21 20:00:00+00",
+    "gf": 0,
+    "ga": 2,
+    "opponent": "Aston Villa Football Club",
+    "league": "premier-league"
+   },
+   {
+    "start_at": "2026-12-12 17:30:00+00",
+    "gf": 3,
+    "ga": 3,
+    "opponent": "Manchester City Football Club",
+    "league": "premier-league"
+   },
+   {
+    "start_at": "2026-12-05 12:30:00+00",
+    "gf": 3,
+    "ga": 0,
+    "opponent": "Liverpool Football Club",
+    "league": "premier-league"
+   },
+   {
+    "start_at": "2026-12-02 19:30:00+00",
+    "gf": 2,
+    "ga": 1,
+    "opponent": "Crystal Palace Football Club",
+    "league": "premier-league"
+   },
+   {
+    "start_at": "2026-11-27 20:00:00+00",
+    "gf": 2,
+    "ga": 3,
+    "opponent": "Nottingham Forest Football Club",
+    "league": "premier-league"
+   },
+   {
+    "start_at": "2026-11-21 15:00:00+00",
+    "gf": 1,
+    "ga": 4,
+    "opponent": "Leeds United Association Football Club",
+    "league": "premier-league"
+   },
+   {
+    "start_at": "2026-11-08 14:00:00+00",
+    "gf": 0,
+    "ga": 1,
+    "opponent": "Sunderland Association Football Club",
+    "league": "premier-league"
+   },
+   {
+    "start_at": "2026-10-31 12:30:00+00",
+    "gf": 2,
+    "ga": 0,
+    "opponent": "Manchester United Football Club",
+    "league": "premier-league"
+   }
+  ],
+  "honours": [],
+  "seo_keep": []
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "data": {
+  "id": "131a8874-2470-42da-94cc-656f602555b3",
+  "slug": "cole-palmer",
+  "name": "Cole Palmer",
+  "full_name": "Cole Palmer",
+  "common_name": null,
+  "dob": "2002-05-06T00:00:00.000Z",
+  "age": 24,
+  "place_of_birth": "Manchester",
+  "nationality": {
+   "iso2": "XE",
+   "name": "England"
+  },
+  "height_cm": 185,
+  "weight_kg": null,
+  "foot": "left",
+  "position": "Midfield",
+  "jersey_number": null,
+  "photo": "https://almanacstats.com/media/player/photo/30250_200.jpg",
+  "cutout": null,
+  "current_team": {
+   "id": "d4d02a2f-f369-4f9d-9b0a-b4e848a3790e",
+   "name": "Chelsea Football Club",
+   "badge": "https://almanacstats.com/media/team/badge/644_200.png"
+  },
+  "socials": {},
+  "external_ids": {
+   "api_sports": "152982",
+   "transfermarkt": "568177"
+  },
+  "updated_at": "2026-05-28T12:11:04.913Z"
+ }
+}

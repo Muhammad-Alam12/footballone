@@ -1,0 +1,329 @@
+{
+ "data": {
+  "id": "d4d02a2f-f369-4f9d-9b0a-b4e848a3790e",
+  "slug": "chelsea-football-club",
+  "name": "Chelsea Football Club",
+  "short_name": null,
+  "founded": null,
+  "is_national": false,
+  "sport": "soccer",
+  "country": {
+   "iso2": "XE",
+   "name": "England"
+  },
+  "venue": null,
+  "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+  "logo": null,
+  "banner": null,
+  "colors": {},
+  "socials": {},
+  "external_ids": {
+   "api_sports": "49",
+   "thesportsdb": "153222",
+   "transfermarkt": "631"
+  },
+  "squad": [
+   {
+    "id": "acd244d0-fe64-4a16-a459-abcbae0888bc",
+    "slug": "aaron-anselmino",
+    "name": "Aarón Anselmino",
+    "position": "Defender"
+   },
+   {
+    "id": "741b6d0c-8320-44f4-8732-82b38ec21c31",
+    "slug": "alejandro-garnacho",
+    "name": "Alejandro Garnacho",
+    "position": "Attack"
+   },
+   {
+    "id": "8df408d5-abf7-4404-903d-0beb99ea4362",
+    "slug": "alex-matos",
+    "name": "Alex Matos",
+    "position": "Midfield"
+   },
+   {
+    "id": "609b0d41-82ee-4c73-a866-e443eec951f5",
+    "slug": "alfie-gilchrist",
+    "name": "Alfie Gilchrist",
+    "position": "Defender"
+   },
+   {
+    "id": "1a062729-ad6e-47dd-8517-6fcfb50a0186",
+    "slug": "alvaro-morata",
+    "name": "Álvaro Morata",
+    "position": "Attack"
+   },
+   {
+    "id": "728ad330-8e8f-4f25-bbba-e76eb0a76f6f",
+    "slug": "andreas-christensen",
+    "name": "Andreas Christensen",
+    "position": "Defender"
+   },
+   {
+    "id": "abfc55b5-71e3-49e2-ad84-2df46ef49907",
+    "slug": "andrey-santos",
+    "name": "Andrey Santos",
+    "position": "Midfield"
+   },
+   {
+    "id": "1ac8b823-f41a-4c2a-9f1a-c85eca58a36d",
+    "slug": "antonio-rudiger",
+    "name": "Antonio Rüdiger",
+    "position": "Defender"
+   },
+   {
+    "id": "73757c4f-62fb-4833-9203-300ac2f03cff",
+    "slug": "armando-broja",
+    "name": "Armando Broja",
+    "position": "Attack"
+   },
+   {
+    "id": "8ef82662-65b6-4c4c-adc3-7334e1641591",
+    "slug": "asmir-begovic",
+    "name": "Asmir Begović",
+    "position": "Goalkeeper"
+   },
+   {
+    "id": "ea460d87-b296-44fe-a084-499d0e1bd5dc",
+    "slug": "ato-ampah",
+    "name": "Ato Ampah",
+    "position": "Attack"
+   },
+   {
+    "id": "f0637329-6721-46aa-aa1d-fc417f6766a9",
+    "slug": "axel-disasi",
+    "name": "Axel Disasi",
+    "position": "Defender"
+   },
+   {
+    "id": "d3b98898-7de0-45c4-bb2a-cb4712679f00",
+    "slug": "bashir-humphreys",
+    "name": "Bashir Humphreys",
+    "position": "Defender"
+   },
+   {
+    "id": "33f45328-b8b0-4d5f-b961-e6e8e8059e28",
+    "slug": "ben-chilwell",
+    "name": "Ben Chilwell",
+    "position": "Defender"
+   },
+   {
+    "id": "4836f0d9-965a-4f0f-95bb-18feef94be9c",
+    "slug": "benoit-badiashile",
+    "name": "Benoît Badiashile",
+    "position": "Defender"
+   },
+   {
+    "id": "f5cde9c6-9784-45c2-aeb8-1a10a4d632d4",
+    "slug": "billy-gee",
+    "name": "Billy Gee",
+    "position": "Defender"
+   },
+   {
+    "id": "32f273d4-3840-4204-a1dc-e03f4902fe55",
+    "slug": "billy-gilmour",
+    "name": "Billy Gilmour",
+    "position": "Midfield"
+   },
+   {
+    "id": "cbb20da2-80f8-4758-8066-32309abd1228",
+    "slug": "branislav-ivanovic",
+    "name": "Branislav Ivanovic",
+    "position": "Defender"
+   },
+   {
+    "id": "b0ec9aa1-e819-4f1a-b4a6-40c1e669542b",
+    "slug": "caleb-wiley",
+    "name": "Caleb Wiley",
+    "position": "Defender"
+   },
+   {
+    "id": "c39e41e3-dad8-442e-ad60-2315f8599640",
+    "slug": "callum-hudson-odoi",
+    "name": "Callum Hudson-Odoi",
+    "position": "Attack"
+   },
+   {
+    "id": "cca872ec-0642-4f05-865f-3bdab6a9c0fe",
+    "slug": "carney-chukwuemeka",
+    "name": "Carney Chukwuemeka",
+    "position": "Midfield"
+   },
+   {
+    "id": "06de8fd9-97d1-48e0-8699-886d5d565282",
+    "slug": "cesar-azpilicueta",
+    "name": "César Azpilicueta",
+    "position": "Defender"
+   },
+   {
+    "id": "3a1fcbb6-3bef-46bf-939a-6481553253b4",
+    "slug": "cesare-casadei",
+    "name": "Cesare Casadei",
+    "position": "Midfield"
+   },
+   {
+    "id": "67c59f17-d06c-494c-b9cc-67d071e64670",
+    "slug": "cesc-fabregas",
+    "name": "Cesc Fàbregas",
+    "position": "Midfield"
+   },
+   {
+    "id": "f65f24e6-d25a-46f6-80bd-4ec7dbca3b1e",
+    "slug": "charlie-holland",
+    "name": "Charlie Holland",
+    "position": "Midfielder"
+   },
+   {
+    "id": "bf4796d4-b233-4d4f-abfc-e069b649ac1f",
+    "slug": "charly-musonda-jr",
+    "name": "Charly Musonda Jr.",
+    "position": "Attack"
+   },
+   {
+    "id": "9a14880e-78cf-4619-8490-f531fc238e44",
+    "slug": "c-holland-2",
+    "name": "C. Holland",
+    "position": "Midfielder"
+   },
+   {
+    "id": "95dc5d2c-4206-41ce-a757-bbce460763dd",
+    "slug": "christian-pulisic",
+    "name": "Christian Pulisic",
+    "position": "Attack"
+   },
+   {
+    "id": "72d11298-8fdd-4413-b6d4-4c301e8ff9b9",
+    "slug": "christopher-nkunku",
+    "name": "Christopher Nkunku",
+    "position": "Attack"
+   },
+   {
+    "id": "131a8874-2470-42da-94cc-656f602555b3",
+    "slug": "cole-palmer",
+    "name": "Cole Palmer",
+    "position": "Midfield"
+   },
+   {
+    "id": "0f926629-9948-4e9f-966b-975fbfc494e0",
+    "slug": "conor-gallagher",
+    "name": "Conor Gallagher",
+    "position": "Midfield"
+   },
+   {
+    "id": "2db19c17-95dd-49bb-8842-2213147b6d3b",
+    "slug": "danilo-pantic",
+    "name": "Danilo Pantic",
+    "position": "Midfield"
+   },
+   {
+    "id": "c5af7788-4ce8-4520-95b5-c3aeaa70e8e6",
+    "slug": "danny-drinkwater",
+    "name": "Danny Drinkwater",
+    "position": "Midfield"
+   },
+   {
+    "id": "7a502edb-be42-4750-97b0-2428899792e4",
+    "slug": "danny-welbeck",
+    "name": "Danny Welbeck",
+    "position": "Attack"
+   },
+   {
+    "id": "c9045ab1-026c-4a9d-b6f0-ec6db4de8114",
+    "slug": "dario-essugo",
+    "name": "Dário Essugo",
+    "position": "Midfield"
+   },
+   {
+    "id": "340b5787-5fc1-45b4-8cc9-8c0257701820",
+    "slug": "david-datro-fofana",
+    "name": "David Datro Fofana",
+    "position": "Attack"
+   },
+   {
+    "id": "4f548a40-d2ac-4319-aa5f-0b5f332c9c9a",
+    "slug": "davide-zappacosta",
+    "name": "Davide Zappacosta",
+    "position": "Midfield"
+   },
+   {
+    "id": "c74692f5-72ed-48d4-a415-a2a9d0872d95",
+    "slug": "david-luiz",
+    "name": "David Luiz",
+    "position": "Defender"
+   },
+   {
+    "id": "08650b7d-6942-416d-975c-b1509df9b08c",
+    "slug": "deivid-washington",
+    "name": "Deivid Washington",
+    "position": "Attack"
+   },
+   {
+    "id": "ab3f2f39-bd7f-4102-9002-15014d51f1f3",
+    "slug": "denis-zakaria",
+    "name": "Denis Zakaria",
+    "position": "Midfield"
+   },
+   {
+    "id": "95195594-eae5-4b70-abd3-581288b0374e",
+    "slug": "didier-drogba",
+    "name": "Didier Drogba",
+    "position": "Attack"
+   },
+   {
+    "id": "e47492e1-6b9a-4283-b6c3-a8acb1860f46",
+    "slug": "diego-costa",
+    "name": "Diego Costa",
+    "position": "Attack"
+   },
+   {
+    "id": "9ee1d915-b88a-49fc-8632-77a91747f6f1",
+    "slug": "diego-moreira",
+    "name": "Diego Moreira",
+    "position": "Midfield"
+   },
+   {
+    "id": "d05c9a18-e0ee-4fee-80d7-070714551444",
+    "slug": "djordje-petrovic",
+    "name": "Djordje Petrovic",
+    "position": "Goalkeeper"
+   },
+   {
+    "id": "3cc8f20f-5500-4d8e-8b06-dc3dc399a3dd",
+    "slug": "dylan-williams",
+    "name": "Dylan Williams",
+    "position": "Defender"
+   },
+   {
+    "id": "86b8a317-834f-4d45-8686-973165bfcfeb",
+    "slug": "eddie-beach",
+    "name": "Eddie Beach",
+    "position": "Goalkeeper"
+   },
+   {
+    "id": "0f10f518-97fc-4fe6-b74e-81abb46e801e",
+    "slug": "eden-hazard",
+    "name": "Eden Hazard",
+    "position": "Attack"
+   },
+   {
+    "id": "3cca2d9a-95c7-44af-a206-d50e69f8db91",
+    "slug": "edouard-mendy",
+    "name": "Edouard Mendy",
+    "position": "Goalkeeper"
+   },
+   {
+    "id": "d2701b58-b680-4b0c-8ae3-f457e967c55c",
+    "slug": "emerson-palmieri",
+    "name": "Emerson Palmieri",
+    "position": null
+   },
+   {
+    "id": "8446e633-e3fe-4e99-a85d-0cfa3e003a4d",
+    "slug": "emiliano-martinez",
+    "name": "Emiliano Martínez",
+    "position": "Goalkeeper"
+   }
+  ],
+  "updated_at": "2026-10-26T04:00:24.226Z"
+ }
+}

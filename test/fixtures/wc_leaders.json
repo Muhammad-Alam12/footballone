@@ -1,0 +1,396 @@
+{
+ "data": {
+  "scorers": [
+   {
+    "slug": "kylian-mbappe",
+    "name": "Kylian Mbappé",
+    "photo": "https://almanacstats.com/media/player/photo/21046_200.jpg",
+    "team": "France",
+    "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+    "value": 10
+   },
+   {
+    "slug": "lionel-messi",
+    "name": "Lionel Messi",
+    "photo": "https://almanacstats.com/media/player/photo/2597_200.jpg",
+    "team": "Argentina",
+    "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+    "value": 8
+   },
+   {
+    "slug": "erling-haaland",
+    "name": "Erling Haaland",
+    "photo": "https://almanacstats.com/media/player/photo/71510_200.jpg",
+    "team": "Norway",
+    "flag": "https://almanacstats.com/media/country/flag/168_320.png",
+    "value": 7
+   },
+   {
+    "slug": "jude-bellingham",
+    "name": "Jude Bellingham",
+    "photo": "https://almanacstats.com/media/player/photo/30771_200.jpg",
+    "team": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "value": 7
+   },
+   {
+    "slug": "harry-kane",
+    "name": "Harry Kane",
+    "photo": "https://almanacstats.com/media/player/photo/71947_200.jpg",
+    "team": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "value": 6
+   },
+   {
+    "slug": "ousmane-dembele",
+    "name": "Ousmane Dembélé",
+    "photo": "https://almanacstats.com/media/player/photo/68306_200.jpg",
+    "team": "France",
+    "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+    "value": 6
+   },
+   {
+    "slug": "mikel-oyarzabal",
+    "name": "Mikel Oyarzabal",
+    "photo": "https://almanacstats.com/media/player/photo/70744_200.jpg",
+    "team": "Spain",
+    "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+    "value": 5
+   },
+   {
+    "slug": "ismaila-sarr",
+    "name": "Ismaïla Sarr",
+    "photo": "https://almanacstats.com/media/player/photo/24429_200.jpg",
+    "team": "Senegal",
+    "flag": "https://almanacstats.com/media/country/flag/194_320.png",
+    "value": 4
+   },
+   {
+    "slug": "julian-quinones-1997",
+    "name": "Julián Quiñones",
+    "photo": "https://almanacstats.com/media/player/photo/67276_200.jpg",
+    "team": "Mexico",
+    "flag": "https://almanacstats.com/media/country/flag/143_320.png",
+    "value": 4
+   },
+   {
+    "slug": "vinicius-junior",
+    "name": "Vinicius Junior",
+    "photo": "https://almanacstats.com/media/player/photo/67537_200.jpg",
+    "team": "Brazil",
+    "flag": "https://almanacstats.com/media/country/flag/33_320.png",
+    "value": 4
+   },
+   {
+    "slug": "bradley-barcola",
+    "name": "Bradley Barcola",
+    "photo": "https://almanacstats.com/media/player/photo/68308_200.jpg",
+    "team": "France",
+    "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+    "value": 3
+   },
+   {
+    "slug": "brian-brobbey",
+    "name": "Brian Brobbey",
+    "photo": "https://almanacstats.com/media/player/photo/26808_200.jpg",
+    "team": "Netherlands",
+    "flag": "https://almanacstats.com/media/country/flag/167_320.png",
+    "value": 3
+   }
+  ],
+  "assists": [
+   {
+    "slug": "michael-olise",
+    "name": "Michael Olise",
+    "photo": "https://almanacstats.com/media/player/photo/30165_200.jpg",
+    "team": "France",
+    "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+    "value": 7
+   },
+   {
+    "slug": "brahim-diaz",
+    "name": "Brahim Díaz",
+    "photo": "https://almanacstats.com/media/player/photo/67560_200.jpg",
+    "team": "Morocco",
+    "flag": "https://almanacstats.com/media/country/flag/138_320.png",
+    "value": 4
+   },
+   {
+    "slug": "bruno-guimaraes",
+    "name": "Bruno Guimarães",
+    "photo": "https://almanacstats.com/media/player/photo/28415_200.jpg",
+    "team": "Brazil",
+    "flag": "https://almanacstats.com/media/country/flag/33_320.png",
+    "value": 4
+   },
+   {
+    "slug": "kylian-mbappe",
+    "name": "Kylian Mbappé",
+    "photo": "https://almanacstats.com/media/player/photo/21046_200.jpg",
+    "team": "France",
+    "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+    "value": 4
+   },
+   {
+    "slug": "lionel-messi",
+    "name": "Lionel Messi",
+    "photo": "https://almanacstats.com/media/player/photo/2597_200.jpg",
+    "team": "Argentina",
+    "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+    "value": 4
+   },
+   {
+    "slug": "martin-degaard",
+    "name": "Martin Ødegaard",
+    "photo": "https://almanacstats.com/media/player/photo/19629_200.jpg",
+    "team": "Norway",
+    "flag": "https://almanacstats.com/media/country/flag/168_320.png",
+    "value": 4
+   },
+   {
+    "slug": "alexander-isak",
+    "name": "Alexander Isak",
+    "photo": "https://almanacstats.com/media/player/photo/68258_200.jpg",
+    "team": "Sweden",
+    "flag": "https://almanacstats.com/media/country/flag/211_320.png",
+    "value": 3
+   },
+   {
+    "slug": "andreas-schjelderup",
+    "name": "Andreas Schjelderup",
+    "photo": "https://almanacstats.com/media/player/photo/71518_200.jpg",
+    "team": "Norway",
+    "flag": "https://almanacstats.com/media/country/flag/168_320.png",
+    "value": 3
+   },
+   {
+    "slug": "anthony-gordon",
+    "name": "Anthony Gordon",
+    "photo": "https://almanacstats.com/media/player/photo/27862_200.jpg",
+    "team": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "value": 3
+   },
+   {
+    "slug": "bukayo-saka",
+    "name": "Bukayo Saka",
+    "photo": "https://almanacstats.com/media/player/photo/25363_200.jpg",
+    "team": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "value": 3
+   },
+   {
+    "slug": "florian-wirtz",
+    "name": "Florian Wirtz",
+    "photo": "https://almanacstats.com/media/player/photo/67692_200.jpg",
+    "team": "Germany",
+    "flag": "https://almanacstats.com/media/country/flag/60_320.png",
+    "value": 3
+   },
+   {
+    "slug": "roberto-alvarado",
+    "name": "Roberto Alvarado",
+    "photo": "https://almanacstats.com/media/player/photo/21719_200.jpg",
+    "team": "Mexico",
+    "flag": "https://almanacstats.com/media/country/flag/143_320.png",
+    "value": 3
+   }
+  ],
+  "yellow": [
+   {
+    "slug": "issa-diop",
+    "name": "Issa Diop",
+    "photo": "https://almanacstats.com/media/player/photo/17462_200.jpg",
+    "team": "Morocco",
+    "flag": "https://almanacstats.com/media/country/flag/138_320.png",
+    "value": 3
+   },
+   {
+    "slug": "abdukodir-khusanov",
+    "name": "Abdukodir Khusanov",
+    "photo": "https://almanacstats.com/media/player/photo/72388_200.jpg",
+    "team": "Uzbekistan",
+    "flag": "https://almanacstats.com/media/country/flag/236_320.png",
+    "value": 2
+   },
+   {
+    "slug": "ahmed-fathi",
+    "name": "Ahmed Fathi",
+    "photo": "https://almanacstats.com/media/player/photo/67494_200.jpg",
+    "team": "Qatar",
+    "flag": "https://almanacstats.com/media/country/flag/187_320.png",
+    "value": 2
+   },
+   {
+    "slug": "alan-franco",
+    "name": "Alan Franco",
+    "photo": "https://almanacstats.com/media/player/photo/68183_200.jpg",
+    "team": "Ecuador",
+    "flag": "https://almanacstats.com/media/country/flag/66_320.png",
+    "value": 2
+   },
+   {
+    "slug": "amir-al-ammari",
+    "name": "Amir Al-Ammari",
+    "photo": "https://almanacstats.com/media/player/photo/19149_200.jpg",
+    "team": "Iraq",
+    "flag": "https://almanacstats.com/media/country/flag/109_320.png",
+    "value": 2
+   },
+   {
+    "slug": "bernardo-silva",
+    "name": "Bernardo Silva",
+    "photo": "https://almanacstats.com/media/player/photo/15782_200.jpg",
+    "team": "Portugal",
+    "flag": "https://almanacstats.com/media/country/flag/183_320.png",
+    "value": 2
+   },
+   {
+    "slug": "breel-embolo",
+    "name": "Breel Embolo",
+    "photo": "https://almanacstats.com/media/player/photo/67512_200.jpg",
+    "team": "Switzerland",
+    "flag": "https://almanacstats.com/media/country/flag/42_320.png",
+    "value": 2
+   },
+   {
+    "slug": "caleb-yirenkyi",
+    "name": "Caleb Yirenkyi",
+    "photo": "https://almanacstats.com/media/player/photo/72341_200.jpg",
+    "team": "Ghana",
+    "flag": "https://almanacstats.com/media/country/flag/83_320.png",
+    "value": 2
+   },
+   {
+    "slug": "casemiro",
+    "name": "Casemiro",
+    "photo": "https://almanacstats.com/media/player/photo/1629_200.jpg",
+    "team": "Brazil",
+    "flag": "https://almanacstats.com/media/country/flag/33_320.png",
+    "value": 2
+   },
+   {
+    "slug": "cristian-romero",
+    "name": "Cristian Romero",
+    "photo": "https://almanacstats.com/media/player/photo/21890_200.jpg",
+    "team": "Argentina",
+    "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+    "value": 2
+   },
+   {
+    "slug": "cyle-larin",
+    "name": "Cyle Larin",
+    "photo": "https://almanacstats.com/media/player/photo/21127_200.jpg",
+    "team": "Canada",
+    "flag": "https://almanacstats.com/media/country/flag/40_320.png",
+    "value": 2
+   },
+   {
+    "slug": "danilo-1991",
+    "name": "Danilo",
+    "photo": "https://almanacstats.com/media/player/photo/67542_200.jpg",
+    "team": "Brazil",
+    "flag": "https://almanacstats.com/media/country/flag/33_320.png",
+    "value": 2
+   }
+  ],
+  "red": [
+   {
+    "slug": "agustin-canobbio",
+    "name": "Agustín Canobbio",
+    "photo": "https://almanacstats.com/media/player/photo/26155_200.jpg",
+    "team": "Uruguay",
+    "flag": "https://almanacstats.com/media/country/flag/234_320.png",
+    "value": 1
+   },
+   {
+    "slug": "assim-madibo",
+    "name": "Assim Madibo",
+    "photo": "https://almanacstats.com/media/player/photo/67482_200.jpg",
+    "team": "Qatar",
+    "flag": "https://almanacstats.com/media/country/flag/187_320.png",
+    "value": 1
+   },
+   {
+    "slug": "breel-embolo",
+    "name": "Breel Embolo",
+    "photo": "https://almanacstats.com/media/player/photo/67512_200.jpg",
+    "team": "Switzerland",
+    "flag": "https://almanacstats.com/media/country/flag/42_320.png",
+    "value": 1
+   },
+   {
+    "slug": "cesar-montes",
+    "name": "César Montes",
+    "photo": "https://almanacstats.com/media/player/photo/67269_200.jpg",
+    "team": "Mexico",
+    "flag": "https://almanacstats.com/media/country/flag/143_320.png",
+    "value": 1
+   },
+   {
+    "slug": "enzo-fernandez",
+    "name": "Enzo Fernández",
+    "photo": "https://almanacstats.com/media/player/photo/33158_200.jpg",
+    "team": "Argentina",
+    "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+    "value": 1
+   },
+   {
+    "slug": "folarin-balogun",
+    "name": "Folarin Balogun",
+    "photo": "https://almanacstats.com/media/player/photo/67433_200.jpg",
+    "team": "USA",
+    "flag": "https://almanacstats.com/media/country/flag/235_320.png",
+    "value": 1
+   },
+   {
+    "slug": "homam-al-amin",
+    "name": "Homam Al-Amin",
+    "photo": "https://almanacstats.com/media/player/photo/29821_200.jpg",
+    "team": "Qatar",
+    "flag": "https://almanacstats.com/media/country/flag/187_320.png",
+    "value": 1
+   },
+   {
+    "slug": "jarell-quansah",
+    "name": "Jarell Quansah",
+    "photo": "https://almanacstats.com/media/player/photo/32650_200.jpg",
+    "team": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "value": 1
+   },
+   {
+    "slug": "leandro-paredes",
+    "name": "Leandro Paredes",
+    "photo": "https://almanacstats.com/media/player/photo/71580_200.jpg",
+    "team": "Argentina",
+    "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+    "value": 1
+   },
+   {
+    "slug": "miguel-almiron",
+    "name": "Miguel Almirón",
+    "photo": "https://almanacstats.com/media/player/photo/17503_200.jpg",
+    "team": "Paraguay",
+    "flag": "https://almanacstats.com/media/country/flag/184_320.png",
+    "value": 1
+   },
+   {
+    "slug": "nathan-ngoy",
+    "name": "Nathan Ngoy",
+    "photo": "https://almanacstats.com/media/player/photo/70909_200.jpg",
+    "team": "Belgium",
+    "flag": "https://almanacstats.com/media/country/flag/19_320.png",
+    "value": 1
+   },
+   {
+    "slug": "piero-hincapie",
+    "name": "Piero Hincapié",
+    "photo": "https://almanacstats.com/media/player/photo/68189_200.jpg",
+    "team": "Ecuador",
+    "flag": "https://almanacstats.com/media/country/flag/66_320.png",
+    "value": 1
+   }
+  ]
+ }
+}

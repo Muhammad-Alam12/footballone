@@ -1,0 +1,1586 @@
+{
+ "data": {
+  "form_home": [
+   {
+    "mid": 489609,
+    "start_at": "2026-11-21 15:00:00+00",
+    "home": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 484171,
+    "start_at": "2026-11-07 17:30:00+00",
+    "home": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "manchester-city-football-club",
+     "name": "Manchester City Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/354_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 479955,
+    "start_at": "2026-10-31 15:00:00+00",
+    "home": {
+     "slug": "brentford-football-club",
+     "name": "Brentford Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/93_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 474620,
+    "start_at": "2026-10-23 19:00:00+00",
+    "home": {
+     "slug": "ipswich-town",
+     "name": "Ipswich Town",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/676_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 473118,
+    "start_at": "2026-10-18 15:30:00+00",
+    "home": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "arsenal-football-club",
+     "name": "Arsenal Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/72_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 468430,
+    "start_at": "2026-10-11 13:00:00+00",
+    "home": {
+     "slug": "crystal-palace-football-club",
+     "name": "Crystal Palace Football Club",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/767_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 457965,
+    "start_at": "2026-09-19 16:30:00+00",
+    "home": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "coventry",
+     "name": "Coventry",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/6617_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 453212,
+    "start_at": "2026-09-12 14:00:00+00",
+    "home": {
+     "slug": "aston-villa-football-club",
+     "name": "Aston Villa Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/499_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   }
+  ],
+  "form_away": [
+   {
+    "mid": 489610,
+    "start_at": "2026-11-21 15:00:00+00",
+    "home": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "leeds-united-association-football-club",
+     "name": "Leeds United Association Football Club",
+     "score": 4,
+     "badge": "https://almanacstats.com/media/team/badge/489_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 484990,
+    "start_at": "2026-11-08 14:00:00+00",
+    "home": {
+     "slug": "sunderland-association-football-club",
+     "name": "Sunderland Association Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/364_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 479444,
+    "start_at": "2026-10-31 12:30:00+00",
+    "home": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "manchester-united-football-club",
+     "name": "Manchester United Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/810_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 478375,
+    "start_at": "2026-10-28 20:00:00+00",
+    "home": {
+     "slug": "liverpool-football-club",
+     "name": "Liverpool Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/389_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 476067,
+    "start_at": "2026-10-24 16:30:00+00",
+    "home": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 470733,
+    "start_at": "2026-10-17 11:30:00+00",
+    "home": {
+     "slug": "everton-football-club",
+     "name": "Everton Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/366_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 467304,
+    "start_at": "2026-10-10 14:00:00+00",
+    "home": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 5,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 456605,
+    "start_at": "2026-09-18 19:00:00+00",
+    "home": {
+     "slug": "brentford-football-club",
+     "name": "Brentford Football Club",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/93_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   }
+  ],
+  "h2h": [
+   {
+    "mid": 73250,
+    "start_at": "2026-05-04 14:00:00+00",
+    "home": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 72982,
+    "start_at": "2025-10-18 11:30:00+00",
+    "home": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 375187,
+    "start_at": "2025-05-25 15:00:00+00",
+    "home": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 374875,
+    "start_at": "2024-10-06 13:00:00+00",
+    "home": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 363851,
+    "start_at": "2024-05-11 16:30:00+00",
+    "home": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   }
+  ],
+  "lineup_home": [
+   {
+    "slug": "morgan-gibbs-white",
+    "name": "Morgan Gibbs-White",
+    "photo": "https://almanacstats.com/media/player/photo/25175_200.jpg",
+    "position": "Midfield",
+    "goals": 2,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "7.1",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "igor-jesus",
+    "name": "Igor Jesus",
+    "photo": "https://almanacstats.com/media/player/photo/25308_200.jpg",
+    "position": "Attack",
+    "goals": 1,
+    "assists": 0,
+    "minutes": 72,
+    "rating": "6.78",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "daniel-munoz",
+    "name": "Daniel Muñoz",
+    "photo": "https://almanacstats.com/media/player/photo/27500_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 1,
+    "minutes": 90,
+    "rating": "7.09",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "nikola-milenkovic",
+    "name": "Nikola Milenković",
+    "photo": "https://almanacstats.com/media/player/photo/24584_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "7.02",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "xaver-schlager",
+    "name": "Xaver Schlager",
+    "photo": "https://almanacstats.com/media/player/photo/71631_200.jpg",
+    "position": "Midfield",
+    "goals": 0,
+    "assists": 1,
+    "minutes": 84,
+    "rating": "6.7",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "jair-2",
+    "name": "Jair",
+    "photo": "https://almanacstats.com/media/player/photo/74909_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "6.64",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "dan-ndoye",
+    "name": "Dan Ndoye",
+    "photo": "https://almanacstats.com/media/player/photo/67510_200.jpg",
+    "position": "Attack",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 18,
+    "rating": "6.57",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "chris-wood",
+    "name": "Chris Wood",
+    "photo": "https://almanacstats.com/media/player/photo/71084_200.jpg",
+    "position": "Attack",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 6,
+    "rating": "6.48",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "neco-williams",
+    "name": "Neco Williams",
+    "photo": "https://almanacstats.com/media/player/photo/74693_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "6.48",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "murillo",
+    "name": "Murillo",
+    "photo": "https://almanacstats.com/media/player/photo/42153_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "6.44",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "james-mcatee",
+    "name": "James McAtee",
+    "photo": "https://almanacstats.com/media/player/photo/74691_200.jpg",
+    "position": "Midfield",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 93,
+    "rating": "6.38",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "liam-delap",
+    "name": "Liam Delap",
+    "photo": "https://almanacstats.com/media/player/photo/31806_200.jpg",
+    "position": "Attack",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 84,
+    "rating": "6.24",
+    "yellow": 1,
+    "red": 0
+   },
+   {
+    "slug": "matz-sels",
+    "name": "Matz Sels",
+    "photo": "https://almanacstats.com/media/player/photo/9712_200.jpg",
+    "position": "Goalkeeper",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "6.03",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "ibrahim-sangare",
+    "name": "Ibrahim Sangaré",
+    "photo": "https://almanacstats.com/media/player/photo/22794_200.jpg",
+    "position": "Midfield",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 6,
+    "rating": "5.8",
+    "yellow": 1,
+    "red": 0
+   },
+   {
+    "slug": "ousmane-diomande",
+    "name": "Ousmane Diomande",
+    "photo": "https://almanacstats.com/media/player/photo/41434_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 0,
+    "rating": "0",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "arnaud-kalimuendo",
+    "name": "Arnaud Kalimuendo",
+    "photo": "https://almanacstats.com/media/player/photo/30948_200.jpg",
+    "position": "Attack",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 0,
+    "rating": "0",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "luca-netz",
+    "name": "Luca Netz",
+    "photo": "https://almanacstats.com/media/player/photo/28551_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 0,
+    "rating": "0",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "john-victor",
+    "name": "John Victor",
+    "photo": "https://almanacstats.com/media/player/photo/25353_200.jpg",
+    "position": "Goalkeeper",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 0,
+    "rating": "0",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "ryan-yates",
+    "name": "Ryan Yates",
+    "photo": "https://almanacstats.com/media/player/photo/25060_200.jpg",
+    "position": "Midfield",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 0,
+    "rating": "0",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "callum-hudson-odoi",
+    "name": "Callum Hudson-Odoi",
+    "photo": "https://almanacstats.com/media/player/photo/74910_200.jpg",
+    "position": "Attack",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 0,
+    "rating": "0",
+    "yellow": 0,
+    "red": 0
+   }
+  ],
+  "lineup_away": [
+   {
+    "slug": "emmanuel-emegha",
+    "name": "Emmanuel Emegha",
+    "photo": "https://almanacstats.com/media/player/photo/29884_200.jpg",
+    "position": "Attack",
+    "goals": 2,
+    "assists": 0,
+    "minutes": 44,
+    "rating": "8.07",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "pedro-neto",
+    "name": "Pedro Neto",
+    "photo": "https://almanacstats.com/media/player/photo/71878_200.jpg",
+    "position": "Attack",
+    "goals": 0,
+    "assists": 1,
+    "minutes": 90,
+    "rating": "7.29",
+    "yellow": 1,
+    "red": 0
+   },
+   {
+    "slug": "josh-acheampong",
+    "name": "Josh Acheampong",
+    "photo": "https://almanacstats.com/media/player/photo/76270_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 85,
+    "rating": "6.75",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "moises-caicedo",
+    "name": "Moisés Caicedo",
+    "photo": "https://almanacstats.com/media/player/photo/34603_200.jpg",
+    "position": "Midfield",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "6.73",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "emiliano-martinez",
+    "name": "Emiliano Martínez",
+    "photo": "https://almanacstats.com/media/player/photo/71563_200.jpg",
+    "position": "Goalkeeper",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "6.65",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "josep-chavarria",
+    "name": "Josep Chavarría",
+    "photo": "https://almanacstats.com/media/player/photo/70689_200.jpg",
+    "position": null,
+    "goals": 0,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "6.57",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "romeo-lavia",
+    "name": "Roméo Lavia",
+    "photo": "https://almanacstats.com/media/player/photo/32506_200.jpg",
+    "position": "Midfield",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "6.5",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "cole-palmer",
+    "name": "Cole Palmer",
+    "photo": "https://almanacstats.com/media/player/photo/30250_200.jpg",
+    "position": "Midfield",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "6.3",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "levi-colwill",
+    "name": "Levi Colwill",
+    "photo": "https://almanacstats.com/media/player/photo/31907_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 34,
+    "rating": "6.26",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "danny-welbeck",
+    "name": "Danny Welbeck",
+    "photo": "https://almanacstats.com/media/player/photo/6186_200.jpg",
+    "position": "Attack",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 46,
+    "rating": "6.25",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "geovany-quenda",
+    "name": "Geovany Quenda",
+    "photo": "https://almanacstats.com/media/player/photo/72589_200.jpg",
+    "position": "Attack",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 5,
+    "rating": "5.97",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "marco-palestra",
+    "name": "Marco Palestra",
+    "photo": "https://almanacstats.com/media/player/photo/39427_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 5,
+    "rating": "5.9",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "wesley-fofana",
+    "name": "Wesley Fofana",
+    "photo": "https://almanacstats.com/media/player/photo/26850_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 56,
+    "rating": "5.82",
+    "yellow": 1,
+    "red": 0
+   },
+   {
+    "slug": "morgan-rogers",
+    "name": "Morgan Rogers",
+    "photo": "https://almanacstats.com/media/player/photo/27864_200.jpg",
+    "position": "Midfield",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 90,
+    "rating": "5.72",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "jordan-henderson",
+    "name": "Jordan Henderson",
+    "photo": "https://almanacstats.com/media/player/photo/71953_200.jpg",
+    "position": "Midfield",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 85,
+    "rating": "5.68",
+    "yellow": 1,
+    "red": 0
+   },
+   {
+    "slug": "mike-penders",
+    "name": "Mike Penders",
+    "photo": "https://almanacstats.com/media/player/photo/38027_200.jpg",
+    "position": "Goalkeeper",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 0,
+    "rating": "0",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "valentin-barco",
+    "name": "Valentín Barco",
+    "photo": "https://almanacstats.com/media/player/photo/71581_200.jpg",
+    "position": "Midfield",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 0,
+    "rating": "0",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "malo-gusto",
+    "name": "Malo Gusto",
+    "photo": "https://almanacstats.com/media/player/photo/32146_200.jpg",
+    "position": "Defender",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 0,
+    "rating": "0",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "estevao",
+    "name": "Estêvão",
+    "photo": "https://almanacstats.com/media/player/photo/43168_200.jpg",
+    "position": "Attack",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 0,
+    "rating": "0",
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "slug": "m-nicoll-jazuli",
+    "name": "M. Nicoll-Jazuli",
+    "photo": "https://almanacstats.com/media/player/photo/130525_200.jpg",
+    "position": "Midfielder",
+    "goals": 0,
+    "assists": 0,
+    "minutes": 0,
+    "rating": "0",
+    "yellow": 0,
+    "red": 0
+   }
+  ],
+  "events": [
+   {
+    "side": "home",
+    "type": "Goal",
+    "assist": "Daniel Muñoz",
+    "detail": "Normal Goal",
+    "minute": 5,
+    "player": "Igor Jesus",
+    "comment": null
+   },
+   {
+    "side": "away",
+    "type": "subst",
+    "assist": "Emanuel Emegha",
+    "detail": "Substitution 1",
+    "minute": 45,
+    "player": "Danny Welbeck",
+    "comment": null
+   },
+   {
+    "side": "away",
+    "type": "Card",
+    "assist": null,
+    "detail": "Yellow Card",
+    "minute": 49,
+    "player": "Wesley Fofana",
+    "comment": "Foul"
+   },
+   {
+    "side": "home",
+    "type": "Goal",
+    "assist": null,
+    "detail": "Penalty",
+    "minute": 51,
+    "player": "Morgan Gibbs-White",
+    "comment": null
+   },
+   {
+    "side": "away",
+    "type": "Goal",
+    "assist": null,
+    "detail": "Normal Goal",
+    "minute": 54,
+    "player": "Emanuel Emegha",
+    "comment": null
+   },
+   {
+    "side": "away",
+    "type": "subst",
+    "assist": "Levi Colwill",
+    "detail": "Substitution 2",
+    "minute": 56,
+    "player": "Wesley Fofana",
+    "comment": null
+   },
+   {
+    "side": "away",
+    "type": "Card",
+    "assist": null,
+    "detail": "Yellow Card",
+    "minute": 61,
+    "player": "Jordan Henderson",
+    "comment": "Foul"
+   },
+   {
+    "side": "away",
+    "type": "Card",
+    "assist": null,
+    "detail": "Yellow Card",
+    "minute": 70,
+    "player": "Xabier Alonso Olano",
+    "comment": "Dissent"
+   },
+   {
+    "side": "away",
+    "type": "Card",
+    "assist": null,
+    "detail": "Yellow Card",
+    "minute": 71,
+    "player": "Pedro Neto",
+    "comment": "Foul"
+   },
+   {
+    "side": "home",
+    "type": "subst",
+    "assist": "Dan Ndoye",
+    "detail": "Substitution 1",
+    "minute": 72,
+    "player": "Igor Jesus",
+    "comment": null
+   },
+   {
+    "side": "home",
+    "type": "Goal",
+    "assist": "Xaver Schlager",
+    "detail": "Normal Goal",
+    "minute": 72,
+    "player": "Morgan Gibbs-White",
+    "comment": null
+   },
+   {
+    "side": "home",
+    "type": "Card",
+    "assist": null,
+    "detail": "Yellow Card",
+    "minute": 80,
+    "player": "Liam Delap",
+    "comment": "Foul"
+   },
+   {
+    "side": "home",
+    "type": "subst",
+    "assist": "Chris Wood",
+    "detail": "Substitution 2",
+    "minute": 84,
+    "player": "Liam Delap",
+    "comment": null
+   },
+   {
+    "side": "home",
+    "type": "subst",
+    "assist": "Ibrahim Sangaré",
+    "detail": "Substitution 3",
+    "minute": 84,
+    "player": "Xaver Schlager",
+    "comment": null
+   },
+   {
+    "side": "away",
+    "type": "subst",
+    "assist": "Marco Palestra",
+    "detail": "Substitution 3",
+    "minute": 85,
+    "player": "Josh Acheampong",
+    "comment": null
+   },
+   {
+    "side": "away",
+    "type": "subst",
+    "assist": "Geovany Quenda",
+    "detail": "Substitution 4",
+    "minute": 85,
+    "player": "Jordan Henderson",
+    "comment": null
+   },
+   {
+    "side": "away",
+    "type": "Goal",
+    "assist": "Pedro Neto",
+    "detail": "Normal Goal",
+    "minute": 89,
+    "player": "Emanuel Emegha",
+    "comment": null
+   },
+   {
+    "side": "home",
+    "type": "Card",
+    "assist": null,
+    "detail": "Yellow Card",
+    "minute": "90+3",
+    "player": "Ibrahim Sangaré",
+    "comment": "Time Wasting"
+   },
+   {
+    "side": "home",
+    "type": "subst",
+    "assist": "Ryan Yates",
+    "detail": "Substitution 4",
+    "minute": "90+3",
+    "player": "James Mcatee",
+    "comment": null
+   }
+  ],
+  "team_stats": {
+   "away": {
+    "xg": "1.19",
+    "red": 0,
+    "fouls": 11,
+    "saves": 4,
+    "shots": 9,
+    "passes": 583,
+    "yellow": 3,
+    "corners": 2,
+    "offsides": 0,
+    "shots_in": 5,
+    "shots_on": 3,
+    "shots_off": 3,
+    "shots_out": 4,
+    "passes_acc": 507,
+    "possession": "64%",
+    "shots_blocked": 3
+   },
+   "home": {
+    "xg": "1.54",
+    "red": 0,
+    "fouls": 15,
+    "saves": 1,
+    "shots": 10,
+    "passes": 319,
+    "yellow": 2,
+    "corners": 1,
+    "offsides": 1,
+    "shots_in": 4,
+    "shots_on": 7,
+    "shots_off": 1,
+    "shots_out": 6,
+    "passes_acc": 243,
+    "possession": "36%",
+    "shots_blocked": 2
+   }
+  },
+  "lineups": {
+   "away": {
+    "subs": [
+     {
+      "pos": "D",
+      "grid": null,
+      "name": "L. Colwill",
+      "number": 6
+     },
+     {
+      "pos": "D",
+      "grid": null,
+      "name": "M. Gusto",
+      "number": 27
+     },
+     {
+      "pos": "M",
+      "grid": null,
+      "name": "M. Nicoll-Jazuli",
+      "number": 32
+     },
+     {
+      "pos": "D",
+      "grid": null,
+      "name": "M. Palestra",
+      "number": 2
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "Estêvão",
+      "number": 41
+     },
+     {
+      "pos": "M",
+      "grid": null,
+      "name": "V. Barco",
+      "number": 4
+     },
+     {
+      "pos": "M",
+      "grid": null,
+      "name": "Geovany Tcherno Quenda",
+      "number": 23
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "E. Emegha",
+      "number": 22
+     },
+     {
+      "pos": "G",
+      "grid": null,
+      "name": "M. Penders",
+      "number": 39
+     }
+    ],
+    "coach": "Xabi Alonso",
+    "start": [
+     {
+      "pos": "G",
+      "grid": "1:1",
+      "name": "E. Martínez",
+      "number": 1
+     },
+     {
+      "pos": "D",
+      "grid": "2:4",
+      "name": "Joshua Kofi Acheampong",
+      "number": 34
+     },
+     {
+      "pos": "D",
+      "grid": "2:3",
+      "name": "W. Fofana",
+      "number": 3
+     },
+     {
+      "pos": "D",
+      "grid": "2:2",
+      "name": "R. Lavia",
+      "number": 45
+     },
+     {
+      "pos": "D",
+      "grid": "2:1",
+      "name": "Pep Chavarría",
+      "number": 29
+     },
+     {
+      "pos": "M",
+      "grid": "3:2",
+      "name": "J. Henderson",
+      "number": 14
+     },
+     {
+      "pos": "M",
+      "grid": "3:1",
+      "name": "M. Caicedo",
+      "number": 25
+     },
+     {
+      "pos": "M",
+      "grid": "4:3",
+      "name": "Pedro Neto",
+      "number": 7
+     },
+     {
+      "pos": "M",
+      "grid": "4:2",
+      "name": "C. Palmer",
+      "number": 10
+     },
+     {
+      "pos": "M",
+      "grid": "4:1",
+      "name": "M. Rogers",
+      "number": 17
+     },
+     {
+      "pos": "F",
+      "grid": "5:1",
+      "name": "D. Welbeck",
+      "number": 18
+     }
+    ],
+    "formation": "4-2-3-1"
+   },
+   "home": {
+    "subs": [
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "A. Kalimuendo",
+      "number": 15
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "C. Wood",
+      "number": 9
+     },
+     {
+      "pos": "G",
+      "grid": null,
+      "name": "John",
+      "number": 12
+     },
+     {
+      "pos": "D",
+      "grid": null,
+      "name": "O. Diomande",
+      "number": 2
+     },
+     {
+      "pos": "D",
+      "grid": null,
+      "name": "L. Netz",
+      "number": 25
+     },
+     {
+      "pos": "M",
+      "grid": null,
+      "name": "I. Sangaré",
+      "number": 6
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "C. Hudson-Odoi",
+      "number": 7
+     },
+     {
+      "pos": "M",
+      "grid": null,
+      "name": "R. Yates",
+      "number": 22
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "D. Ndoye",
+      "number": 14
+     }
+    ],
+    "coach": "O. Glasner",
+    "start": [
+     {
+      "pos": "G",
+      "grid": "1:1",
+      "name": "M. Sels",
+      "number": 26
+     },
+     {
+      "pos": "D",
+      "grid": "2:3",
+      "name": "Jair",
+      "number": 23
+     },
+     {
+      "pos": "D",
+      "grid": "2:2",
+      "name": "N. Milenković",
+      "number": 31
+     },
+     {
+      "pos": "D",
+      "grid": "2:1",
+      "name": "Murillo",
+      "number": 5
+     },
+     {
+      "pos": "M",
+      "grid": "3:4",
+      "name": "D. Muñoz",
+      "number": 27
+     },
+     {
+      "pos": "M",
+      "grid": "3:3",
+      "name": "J. McAtee",
+      "number": 24
+     },
+     {
+      "pos": "M",
+      "grid": "3:2",
+      "name": "X. Schlager",
+      "number": 21
+     },
+     {
+      "pos": "M",
+      "grid": "3:1",
+      "name": "N. Williams",
+      "number": 3
+     },
+     {
+      "pos": "M",
+      "grid": "4:2",
+      "name": "Igor Jesus",
+      "number": 11
+     },
+     {
+      "pos": "M",
+      "grid": "4:1",
+      "name": "M. Gibbs-White",
+      "number": 10
+     },
+     {
+      "pos": "F",
+      "grid": "5:1",
+      "name": "L. Delap",
+      "number": 19
+     }
+    ],
+    "formation": "3-4-2-1"
+   }
+  },
+  "prediction": {
+   "cmp": {
+    "att": {
+     "away": "56%",
+     "home": "44%"
+    },
+    "def": {
+     "away": "50%",
+     "home": "50%"
+    },
+    "h2h": {
+     "away": "71%",
+     "home": "29%"
+    },
+    "form": {
+     "away": "60%",
+     "home": "40%"
+    },
+    "total": {
+     "away": "59.0%",
+     "home": "41.0%"
+    },
+    "poisson_distribution": {
+     "away": "57%",
+     "home": "43%"
+    }
+   },
+   "away": "45%",
+   "draw": "45%",
+   "home": "10%",
+   "goals": {
+    "away": "-1.5",
+    "home": "-1.5"
+   },
+   "last5": {
+    "away": {
+     "ga": 7,
+     "gf": 5,
+     "att": "31%",
+     "def": "56%",
+     "form": "40%"
+    },
+    "home": {
+     "ga": 7,
+     "gf": 4,
+     "att": "25%",
+     "def": "56%",
+     "form": "27%"
+    }
+   },
+   "advice": "Double chance : draw or Chelsea",
+   "winner": "Chelsea"
+  },
+  "injuries": [
+   {
+    "side": "home",
+    "player": "N. Dominguez",
+    "reason": "Injury"
+   },
+   {
+    "side": "home",
+    "player": "N. Savona",
+    "reason": "Injury"
+   },
+   {
+    "side": "away",
+    "player": "J. Gittens",
+    "reason": "Injury"
+   },
+   {
+    "side": "away",
+    "player": "J. Hato",
+    "reason": "Injury"
+   },
+   {
+    "side": "away",
+    "player": "R. James",
+    "reason": "Injury"
+   },
+   {
+    "side": "away",
+    "player": "Joao Pedro",
+    "reason": "Injury"
+   },
+   {
+    "side": "away",
+    "player": "M. Lacroix",
+    "reason": "Injury"
+   }
+  ],
+  "h2h_official": [
+   {
+    "as": 3,
+    "hs": 1,
+    "away": "Nottingham Forest",
+    "date": "2026-05-04T14:00:00+00:00",
+    "home": "Chelsea",
+    "league": "premier-league"
+   },
+   {
+    "as": 3,
+    "hs": 0,
+    "away": "Chelsea",
+    "date": "2025-10-18T11:30:00+00:00",
+    "home": "Nottingham Forest",
+    "league": "premier-league"
+   },
+   {
+    "as": 1,
+    "hs": 0,
+    "away": "Chelsea",
+    "date": "2025-05-25T15:00:00+00:00",
+    "home": "Nottingham Forest",
+    "league": "premier-league"
+   },
+   {
+    "as": 1,
+    "hs": 1,
+    "away": "Nottingham Forest",
+    "date": "2024-10-06T13:00:00+00:00",
+    "home": "Chelsea",
+    "league": "premier-league"
+   },
+   {
+    "as": 3,
+    "hs": 2,
+    "away": "Chelsea",
+    "date": "2024-05-11T16:30:00+00:00",
+    "home": "Nottingham Forest",
+    "league": "premier-league"
+   },
+   {
+    "as": 1,
+    "hs": 0,
+    "away": "Nottingham Forest",
+    "date": "2023-09-02T14:00:00+00:00",
+    "home": "Chelsea",
+    "league": "premier-league"
+   },
+   {
+    "as": 2,
+    "hs": 2,
+    "away": "Nottingham Forest",
+    "date": "2023-05-13T14:00:00+00:00",
+    "home": "Chelsea",
+    "league": "premier-league"
+   },
+   {
+    "as": 1,
+    "hs": 1,
+    "away": "Chelsea",
+    "date": "2023-01-01T16:30:00+00:00",
+    "home": "Nottingham Forest",
+    "league": "premier-league"
+   },
+   {
+    "as": 0,
+    "hs": 2,
+    "away": "Nottingham Forest",
+    "date": "2020-01-05T14:01:00+00:00",
+    "home": "Chelsea",
+    "league": "FA Cup"
+   },
+   {
+    "as": 0,
+    "hs": 2,
+    "away": "Nottingham Forest",
+    "date": "2019-01-05T15:00:00+00:00",
+    "home": "Chelsea",
+    "league": "FA Cup"
+   }
+  ],
+  "odds": {
+   "away": "21",
+   "draw": "4.333",
+   "home": "1.285",
+   "market": "Fulltime Result"
+  },
+  "odds_pre": null,
+  "venue": {
+   "city": "Nottingham",
+   "name": "City Ground",
+   "slug": null
+  },
+  "referee": "Andrew Madley",
+  "periods": {
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "et": null,
+   "pen": null
+  },
+  "id": "1cb5511e-d8ea-43f5-bfed-81505769df23",
+  "mid": 492125,
+  "start_at": "2026-11-27 20:00:00+00",
+  "status": "FT",
+  "minute": 90,
+  "round": "Regular Season - 12",
+  "league": {
+   "slug": "premier-league",
+   "name": "premier-league",
+   "country": "England",
+   "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+  },
+  "home": {
+   "slug": "nottingham-forest-football-club",
+   "name": "Nottingham Forest Football Club",
+   "short": null,
+   "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+   "score": 3,
+   "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+   "national": false,
+   "ctx": {
+    "position": 13,
+    "points": 18,
+    "group": "premier-league",
+    "played": 16,
+    "won": 4,
+    "drawn": 6,
+    "lost": 6,
+    "goals_for": 17,
+    "goals_against": 21
+   }
+  },
+  "away": {
+   "slug": "chelsea-football-club",
+   "name": "Chelsea Football Club",
+   "short": null,
+   "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+   "score": 2,
+   "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+   "national": false,
+   "ctx": {
+    "position": 10,
+    "points": 23,
+    "group": "premier-league",
+    "played": 16,
+    "won": 7,
+    "drawn": 2,
+    "lost": 7,
+    "goals_for": 30,
+    "goals_against": 29
+   }
+  }
+ }
+}

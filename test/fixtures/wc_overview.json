@@ -1,0 +1,110 @@
+{
+ "data": {
+  "nums": {
+   "teams": 48,
+   "groups": 13,
+   "matches": 104,
+   "played": 104,
+   "goals": 308,
+   "goals_per_match": 2.96
+  },
+  "odds": [],
+  "ratings": [
+   {
+    "slug": "france",
+    "name": "France",
+    "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+    "xg": 2.26,
+    "poss": 57,
+    "shots": 18
+   },
+   {
+    "slug": "brazil",
+    "name": "Brazil",
+    "flag": "https://almanacstats.com/media/country/flag/33_320.png",
+    "xg": 2.15,
+    "poss": 53,
+    "shots": 14.6
+   },
+   {
+    "slug": "turkiye",
+    "name": "Türkiye",
+    "flag": "https://almanacstats.com/media/country/flag/227_320.png",
+    "xg": 2.13,
+    "poss": 66,
+    "shots": 23.3
+   },
+   {
+    "slug": "spain",
+    "name": "Spain",
+    "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+    "xg": 2.13,
+    "poss": 68,
+    "shots": 18
+   },
+   {
+    "slug": "argentina",
+    "name": "Argentina",
+    "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+    "xg": 2.12,
+    "poss": 61,
+    "shots": 15.9
+   },
+   {
+    "slug": "senegal",
+    "name": "Senegal",
+    "flag": "https://almanacstats.com/media/country/flag/194_320.png",
+    "xg": 2.11,
+    "poss": 55,
+    "shots": 16.3
+   },
+   {
+    "slug": "germany",
+    "name": "Germany",
+    "flag": "https://almanacstats.com/media/country/flag/60_320.png",
+    "xg": 1.97,
+    "poss": 65,
+    "shots": 18.5
+   },
+   {
+    "slug": "belgium",
+    "name": "Belgium",
+    "flag": "https://almanacstats.com/media/country/flag/19_320.png",
+    "xg": 1.8,
+    "poss": 51,
+    "shots": 17.8
+   }
+  ],
+  "records": {
+   "fastest_goal": "M. Galarza · 2′",
+   "most_goals_match": "France 4–6 England",
+   "cards": "255 yellow · 15 red"
+  },
+  "confeds": [
+   {
+    "name": "UEFA",
+    "count": 12
+   },
+   {
+    "name": "CAF",
+    "count": 9
+   },
+   {
+    "name": "AFC",
+    "count": 9
+   },
+   {
+    "name": "CONMEBOL",
+    "count": 6
+   },
+   {
+    "name": "CONCACAF",
+    "count": 6
+   },
+   {
+    "name": "OFC",
+    "count": 1
+   }
+  ]
+ }
+}

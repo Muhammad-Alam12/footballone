@@ -1,0 +1,410 @@
+{
+ "data": {
+  "season": "2026/2027",
+  "season_status": "active",
+  "country": "England",
+  "country_flag": "https://almanacstats.com/media/country/flag/252_320.png",
+  "standings": [
+   {
+    "position": 1,
+    "team": {
+     "slug": "arsenal-football-club",
+     "name": "Arsenal Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/72_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 11,
+    "drawn": 4,
+    "lost": 1,
+    "goals_for": 28,
+    "goals_against": 14,
+    "goal_diff": 14,
+    "points": 37,
+    "form": "WWDDD",
+    "group": "premier-league"
+   },
+   {
+    "position": 2,
+    "team": {
+     "slug": "manchester-city-football-club",
+     "name": "Manchester City Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/354_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 9,
+    "drawn": 4,
+    "lost": 3,
+    "goals_for": 32,
+    "goals_against": 21,
+    "goal_diff": 11,
+    "points": 31,
+    "form": "WDDWD",
+    "group": "premier-league"
+   },
+   {
+    "position": 3,
+    "team": {
+     "slug": "brighton-and-hove-albion-football-club",
+     "name": "Brighton and Hove Albion Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/118_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 9,
+    "drawn": 3,
+    "lost": 4,
+    "goals_for": 32,
+    "goals_against": 11,
+    "goal_diff": 21,
+    "points": 30,
+    "form": "WWDDL",
+    "group": "premier-league"
+   },
+   {
+    "position": 4,
+    "team": {
+     "slug": "liverpool-football-club",
+     "name": "Liverpool Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/389_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 8,
+    "drawn": 5,
+    "lost": 3,
+    "goals_for": 23,
+    "goals_against": 16,
+    "goal_diff": 7,
+    "points": 29,
+    "form": "WDLWD",
+    "group": "premier-league"
+   },
+   {
+    "position": 5,
+    "team": {
+     "slug": "leeds-united-association-football-club",
+     "name": "Leeds United Association Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/489_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 7,
+    "drawn": 6,
+    "lost": 3,
+    "goals_for": 22,
+    "goals_against": 12,
+    "goal_diff": 10,
+    "points": 27,
+    "form": "WDWLW",
+    "group": "premier-league"
+   },
+   {
+    "position": 6,
+    "team": {
+     "slug": "brentford-football-club",
+     "name": "Brentford Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/93_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 6,
+    "drawn": 7,
+    "lost": 3,
+    "goals_for": 29,
+    "goals_against": 17,
+    "goal_diff": 12,
+    "points": 25,
+    "form": "LWDDW",
+    "group": "premier-league"
+   },
+   {
+    "position": 7,
+    "team": {
+     "slug": "aston-villa-football-club",
+     "name": "Aston Villa Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/499_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 6,
+    "drawn": 7,
+    "lost": 3,
+    "goals_for": 29,
+    "goals_against": 23,
+    "goal_diff": 6,
+    "points": 25,
+    "form": "WWDWD",
+    "group": "premier-league"
+   },
+   {
+    "position": 8,
+    "team": {
+     "slug": "newcastle-united-football-club",
+     "name": "Newcastle United Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/722_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 7,
+    "drawn": 4,
+    "lost": 5,
+    "goals_for": 25,
+    "goals_against": 21,
+    "goal_diff": 4,
+    "points": 25,
+    "form": "WWLWW",
+    "group": "premier-league"
+   },
+   {
+    "position": 9,
+    "team": {
+     "slug": "hull-city",
+     "name": "Hull City",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/381_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 6,
+    "drawn": 6,
+    "lost": 4,
+    "goals_for": 22,
+    "goals_against": 16,
+    "goal_diff": 6,
+    "points": 24,
+    "form": "LWWDW",
+    "group": "premier-league"
+   },
+   {
+    "position": 10,
+    "team": {
+     "slug": "chelsea-football-club",
+     "name": "Chelsea Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 7,
+    "drawn": 2,
+    "lost": 7,
+    "goals_for": 30,
+    "goals_against": 29,
+    "goal_diff": 1,
+    "points": 23,
+    "form": "LDWWL",
+    "group": "premier-league"
+   },
+   {
+    "position": 11,
+    "team": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 6,
+    "drawn": 5,
+    "lost": 5,
+    "goals_for": 22,
+    "goals_against": 22,
+    "goal_diff": 0,
+    "points": 23,
+    "form": "DLLDW",
+    "group": "premier-league"
+   },
+   {
+    "position": 12,
+    "team": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 5,
+    "drawn": 5,
+    "lost": 6,
+    "goals_for": 17,
+    "goals_against": 17,
+    "goal_diff": 0,
+    "points": 20,
+    "form": "LLDDW",
+    "group": "premier-league"
+   },
+   {
+    "position": 13,
+    "team": {
+     "slug": "nottingham-forest-football-club",
+     "name": "Nottingham Forest Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/696_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 4,
+    "drawn": 6,
+    "lost": 6,
+    "goals_for": 17,
+    "goals_against": 21,
+    "goal_diff": -4,
+    "points": 18,
+    "form": "WDDDW",
+    "group": "premier-league"
+   },
+   {
+    "position": 14,
+    "team": {
+     "slug": "everton-football-club",
+     "name": "Everton Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/366_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 4,
+    "drawn": 6,
+    "lost": 6,
+    "goals_for": 18,
+    "goals_against": 23,
+    "goal_diff": -5,
+    "points": 18,
+    "form": "LLDLD",
+    "group": "premier-league"
+   },
+   {
+    "position": 15,
+    "team": {
+     "slug": "coventry",
+     "name": "Coventry",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/6617_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 5,
+    "drawn": 1,
+    "lost": 10,
+    "goals_for": 17,
+    "goals_against": 34,
+    "goal_diff": -17,
+    "points": 16,
+    "form": "DLLWL",
+    "group": "premier-league"
+   },
+   {
+    "position": 16,
+    "team": {
+     "slug": "sunderland-association-football-club",
+     "name": "Sunderland Association Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/364_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 3,
+    "drawn": 5,
+    "lost": 8,
+    "goals_for": 14,
+    "goals_against": 25,
+    "goal_diff": -11,
+    "points": 14,
+    "form": "DDWLL",
+    "group": "premier-league"
+   },
+   {
+    "position": 17,
+    "team": {
+     "slug": "fulham-football-club",
+     "name": "Fulham Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/787_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 2,
+    "drawn": 7,
+    "lost": 7,
+    "goals_for": 15,
+    "goals_against": 23,
+    "goal_diff": -8,
+    "points": 13,
+    "form": "LLDDL",
+    "group": "premier-league"
+   },
+   {
+    "position": 18,
+    "team": {
+     "slug": "crystal-palace-football-club",
+     "name": "Crystal Palace Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/767_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 3,
+    "drawn": 3,
+    "lost": 10,
+    "goals_for": 22,
+    "goals_against": 38,
+    "goal_diff": -16,
+    "points": 12,
+    "form": "DWDLL",
+    "group": "premier-league"
+   },
+   {
+    "position": 19,
+    "team": {
+     "slug": "ipswich-town",
+     "name": "Ipswich Town",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/676_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 3,
+    "drawn": 3,
+    "lost": 10,
+    "goals_for": 18,
+    "goals_against": 35,
+    "goal_diff": -17,
+    "points": 12,
+    "form": "LLLLD",
+    "group": "premier-league"
+   },
+   {
+    "position": 20,
+    "team": {
+     "slug": "manchester-united-football-club",
+     "name": "Manchester United Football Club",
+     "short": null,
+     "badge": "https://almanacstats.com/media/team/badge/810_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "played": 16,
+    "won": 2,
+    "drawn": 5,
+    "lost": 9,
+    "goals_for": 21,
+    "goals_against": 35,
+    "goal_diff": -14,
+    "points": 11,
+    "form": "LLWLL",
+    "group": "premier-league"
+   }
+  ]
+ }
+}

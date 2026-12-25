@@ -1,0 +1,610 @@
+{
+ "data": [
+  {
+   "round": "Round of 32",
+   "matches": [
+    {
+     "mid": 271401,
+     "start_at": "2026-06-28 19:00:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "home": {
+      "slug": "south-africa",
+      "name": "South Africa",
+      "flag": "https://almanacstats.com/media/country/flag/247_320.png",
+      "score": 0
+     },
+     "away": {
+      "slug": "canada",
+      "name": "Canada",
+      "flag": "https://almanacstats.com/media/country/flag/40_320.png",
+      "score": 1
+     }
+    },
+    {
+     "mid": 271403,
+     "start_at": "2026-06-29 17:00:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "home": {
+      "slug": "brazil",
+      "name": "Brazil",
+      "flag": "https://almanacstats.com/media/country/flag/33_320.png",
+      "score": 2
+     },
+     "away": {
+      "slug": "japan",
+      "name": "Japan",
+      "flag": "https://almanacstats.com/media/country/flag/116_320.png",
+      "score": 1
+     }
+    },
+    {
+     "mid": 271591,
+     "start_at": "2026-06-29 20:30:00+00",
+     "status": "PEN",
+     "round": "Round of 32",
+     "home": {
+      "slug": "germany",
+      "name": "Germany",
+      "flag": "https://almanacstats.com/media/country/flag/60_320.png",
+      "score": 1
+     },
+     "away": {
+      "slug": "paraguay",
+      "name": "Paraguay",
+      "flag": "https://almanacstats.com/media/country/flag/184_320.png",
+      "score": 1
+     }
+    },
+    {
+     "mid": 271405,
+     "start_at": "2026-06-30 01:00:00+00",
+     "status": "PEN",
+     "round": "Round of 32",
+     "home": {
+      "slug": "netherlands",
+      "name": "Netherlands",
+      "flag": "https://almanacstats.com/media/country/flag/167_320.png",
+      "score": 1
+     },
+     "away": {
+      "slug": "morocco",
+      "name": "Morocco",
+      "flag": "https://almanacstats.com/media/country/flag/138_320.png",
+      "score": 1
+     }
+    },
+    {
+     "mid": 271592,
+     "start_at": "2026-06-30 17:00:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "home": {
+      "slug": "ivory-coast",
+      "name": "Ivory Coast",
+      "flag": "https://almanacstats.com/media/country/flag/45_320.png",
+      "score": 1
+     },
+     "away": {
+      "slug": "norway",
+      "name": "Norway",
+      "flag": "https://almanacstats.com/media/country/flag/168_320.png",
+      "score": 2
+     }
+    },
+    {
+     "mid": 271593,
+     "start_at": "2026-06-30 21:00:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "home": {
+      "slug": "france",
+      "name": "France",
+      "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+      "score": 3
+     },
+     "away": {
+      "slug": "sweden",
+      "name": "Sweden",
+      "flag": "https://almanacstats.com/media/country/flag/211_320.png",
+      "score": 0
+     }
+    },
+    {
+     "mid": 272128,
+     "start_at": "2026-07-01 01:00:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "home": {
+      "slug": "mexico",
+      "name": "Mexico",
+      "flag": "https://almanacstats.com/media/country/flag/143_320.png",
+      "score": 2
+     },
+     "away": {
+      "slug": "ecuador",
+      "name": "Ecuador",
+      "flag": "https://almanacstats.com/media/country/flag/66_320.png",
+      "score": 0
+     }
+    },
+    {
+     "mid": 272129,
+     "start_at": "2026-07-01 16:00:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "home": {
+      "slug": "england",
+      "name": "England",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+      "score": 2
+     },
+     "away": {
+      "slug": "congo-dr",
+      "name": "Congo DR",
+      "flag": "https://almanacstats.com/media/country/flag/47_320.png",
+      "score": 1
+     }
+    },
+    {
+     "mid": 272130,
+     "start_at": "2026-07-01 20:00:00+00",
+     "status": "AET",
+     "round": "Round of 32",
+     "home": {
+      "slug": "belgium",
+      "name": "Belgium",
+      "flag": "https://almanacstats.com/media/country/flag/19_320.png",
+      "score": 3
+     },
+     "away": {
+      "slug": "senegal",
+      "name": "Senegal",
+      "flag": "https://almanacstats.com/media/country/flag/194_320.png",
+      "score": 2
+     }
+    },
+    {
+     "mid": 271417,
+     "start_at": "2026-07-02 00:00:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "home": {
+      "slug": "usa",
+      "name": "USA",
+      "flag": "https://almanacstats.com/media/country/flag/235_320.png",
+      "score": 2
+     },
+     "away": {
+      "slug": "bosnia-herzegovina",
+      "name": "Bosnia & Herzegovina",
+      "flag": "https://almanacstats.com/media/country/flag/27_320.png",
+      "score": 0
+     }
+    },
+    {
+     "mid": 272131,
+     "start_at": "2026-07-02 19:00:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "home": {
+      "slug": "spain",
+      "name": "Spain",
+      "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+      "score": 3
+     },
+     "away": {
+      "slug": "austria",
+      "name": "Austria",
+      "flag": "https://almanacstats.com/media/country/flag/16_320.png",
+      "score": 0
+     }
+    },
+    {
+     "mid": 272132,
+     "start_at": "2026-07-02 23:00:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "home": {
+      "slug": "portugal",
+      "name": "Portugal",
+      "flag": "https://almanacstats.com/media/country/flag/183_320.png",
+      "score": 2
+     },
+     "away": {
+      "slug": "croatia",
+      "name": "Croatia",
+      "flag": "https://almanacstats.com/media/country/flag/100_320.png",
+      "score": 1
+     }
+    },
+    {
+     "mid": 272133,
+     "start_at": "2026-07-03 03:00:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "home": {
+      "slug": "switzerland",
+      "name": "Switzerland",
+      "flag": "https://almanacstats.com/media/country/flag/42_320.png",
+      "score": 2
+     },
+     "away": {
+      "slug": "algeria",
+      "name": "Algeria",
+      "flag": "https://almanacstats.com/media/country/flag/65_320.png",
+      "score": 0
+     }
+    },
+    {
+     "mid": 271595,
+     "start_at": "2026-07-03 18:00:00+00",
+     "status": "PEN",
+     "round": "Round of 32",
+     "home": {
+      "slug": "australia",
+      "name": "Australia",
+      "flag": "https://almanacstats.com/media/country/flag/15_320.png",
+      "score": 1
+     },
+     "away": {
+      "slug": "egypt",
+      "name": "Egypt",
+      "flag": "https://almanacstats.com/media/country/flag/67_320.png",
+      "score": 1
+     }
+    },
+    {
+     "mid": 271596,
+     "start_at": "2026-07-03 22:00:00+00",
+     "status": "AET",
+     "round": "Round of 32",
+     "home": {
+      "slug": "argentina",
+      "name": "Argentina",
+      "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+      "score": 3
+     },
+     "away": {
+      "slug": "cape-verde",
+      "name": "Cape Verde Islands",
+      "flag": "https://almanacstats.com/media/country/flag/52_320.png",
+      "score": 2
+     }
+    },
+    {
+     "mid": 272134,
+     "start_at": "2026-07-04 01:30:00+00",
+     "status": "FT",
+     "round": "Round of 32",
+     "home": {
+      "slug": "colombia",
+      "name": "Colombia",
+      "flag": "https://almanacstats.com/media/country/flag/50_320.png",
+      "score": 1
+     },
+     "away": {
+      "slug": "ghana",
+      "name": "Ghana",
+      "flag": "https://almanacstats.com/media/country/flag/83_320.png",
+      "score": 0
+     }
+    }
+   ]
+  },
+  {
+   "round": "Round of 16",
+   "matches": [
+    {
+     "mid": 272621,
+     "start_at": "2026-07-04 17:00:00+00",
+     "status": "FT",
+     "round": "Round of 16",
+     "home": {
+      "slug": "canada",
+      "name": "Canada",
+      "flag": "https://almanacstats.com/media/country/flag/40_320.png",
+      "score": 0
+     },
+     "away": {
+      "slug": "morocco",
+      "name": "Morocco",
+      "flag": "https://almanacstats.com/media/country/flag/138_320.png",
+      "score": 3
+     }
+    },
+    {
+     "mid": 272750,
+     "start_at": "2026-07-04 21:00:00+00",
+     "status": "FT",
+     "round": "Round of 16",
+     "home": {
+      "slug": "paraguay",
+      "name": "Paraguay",
+      "flag": "https://almanacstats.com/media/country/flag/184_320.png",
+      "score": 0
+     },
+     "away": {
+      "slug": "france",
+      "name": "France",
+      "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+      "score": 1
+     }
+    },
+    {
+     "mid": 272751,
+     "start_at": "2026-07-05 20:00:00+00",
+     "status": "FT",
+     "round": "Round of 16",
+     "home": {
+      "slug": "brazil",
+      "name": "Brazil",
+      "flag": "https://almanacstats.com/media/country/flag/33_320.png",
+      "score": 1
+     },
+     "away": {
+      "slug": "norway",
+      "name": "Norway",
+      "flag": "https://almanacstats.com/media/country/flag/168_320.png",
+      "score": 2
+     }
+    },
+    {
+     "mid": 275238,
+     "start_at": "2026-07-06 01:00:00+00",
+     "status": "FT",
+     "round": "Round of 16",
+     "home": {
+      "slug": "mexico",
+      "name": "Mexico",
+      "flag": "https://almanacstats.com/media/country/flag/143_320.png",
+      "score": 2
+     },
+     "away": {
+      "slug": "england",
+      "name": "England",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+      "score": 3
+     }
+    },
+    {
+     "mid": 396545,
+     "start_at": "2026-07-06 19:00:00+00",
+     "status": "FT",
+     "round": "Round of 16",
+     "home": {
+      "slug": "portugal",
+      "name": "Portugal",
+      "flag": "https://almanacstats.com/media/country/flag/183_320.png",
+      "score": 0
+     },
+     "away": {
+      "slug": "spain",
+      "name": "Spain",
+      "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+      "score": 1
+     }
+    },
+    {
+     "mid": 275239,
+     "start_at": "2026-07-07 00:00:00+00",
+     "status": "FT",
+     "round": "Round of 16",
+     "home": {
+      "slug": "usa",
+      "name": "USA",
+      "flag": "https://almanacstats.com/media/country/flag/235_320.png",
+      "score": 1
+     },
+     "away": {
+      "slug": "belgium",
+      "name": "Belgium",
+      "flag": "https://almanacstats.com/media/country/flag/19_320.png",
+      "score": 4
+     }
+    },
+    {
+     "mid": 396550,
+     "start_at": "2026-07-07 16:00:00+00",
+     "status": "FT",
+     "round": "Round of 16",
+     "home": {
+      "slug": "argentina",
+      "name": "Argentina",
+      "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+      "score": 3
+     },
+     "away": {
+      "slug": "egypt",
+      "name": "Egypt",
+      "flag": "https://almanacstats.com/media/country/flag/67_320.png",
+      "score": 2
+     }
+    },
+    {
+     "mid": 396551,
+     "start_at": "2026-07-07 20:00:00+00",
+     "status": "PEN",
+     "round": "Round of 16",
+     "home": {
+      "slug": "switzerland",
+      "name": "Switzerland",
+      "flag": "https://almanacstats.com/media/country/flag/42_320.png",
+      "score": 0
+     },
+     "away": {
+      "slug": "colombia",
+      "name": "Colombia",
+      "flag": "https://almanacstats.com/media/country/flag/50_320.png",
+      "score": 0
+     }
+    }
+   ]
+  },
+  {
+   "round": "Quarter-finals",
+   "matches": [
+    {
+     "mid": 396586,
+     "start_at": "2026-07-09 20:00:00+00",
+     "status": "FT",
+     "round": "Quarter-finals",
+     "home": {
+      "slug": "france",
+      "name": "France",
+      "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+      "score": 2
+     },
+     "away": {
+      "slug": "morocco",
+      "name": "Morocco",
+      "flag": "https://almanacstats.com/media/country/flag/138_320.png",
+      "score": 0
+     }
+    },
+    {
+     "mid": 411463,
+     "start_at": "2026-07-10 19:00:00+00",
+     "status": "FT",
+     "round": "Quarter-finals",
+     "home": {
+      "slug": "spain",
+      "name": "Spain",
+      "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+      "score": 2
+     },
+     "away": {
+      "slug": "belgium",
+      "name": "Belgium",
+      "flag": "https://almanacstats.com/media/country/flag/19_320.png",
+      "score": 1
+     }
+    },
+    {
+     "mid": 411450,
+     "start_at": "2026-07-11 21:00:00+00",
+     "status": "AET",
+     "round": "Quarter-finals",
+     "home": {
+      "slug": "norway",
+      "name": "Norway",
+      "flag": "https://almanacstats.com/media/country/flag/168_320.png",
+      "score": 1
+     },
+     "away": {
+      "slug": "england",
+      "name": "England",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+      "score": 2
+     }
+    },
+    {
+     "mid": 411493,
+     "start_at": "2026-07-12 01:00:00+00",
+     "status": "AET",
+     "round": "Quarter-finals",
+     "home": {
+      "slug": "argentina",
+      "name": "Argentina",
+      "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+      "score": 3
+     },
+     "away": {
+      "slug": "switzerland",
+      "name": "Switzerland",
+      "flag": "https://almanacstats.com/media/country/flag/42_320.png",
+      "score": 1
+     }
+    }
+   ]
+  },
+  {
+   "round": "Semi-finals",
+   "matches": [
+    {
+     "mid": 411947,
+     "start_at": "2026-07-14 19:00:00+00",
+     "status": "FT",
+     "round": "Semi-finals",
+     "home": {
+      "slug": "france",
+      "name": "France",
+      "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+      "score": 0
+     },
+     "away": {
+      "slug": "spain",
+      "name": "Spain",
+      "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+      "score": 2
+     }
+    },
+    {
+     "mid": 412051,
+     "start_at": "2026-07-15 19:00:00+00",
+     "status": "FT",
+     "round": "Semi-finals",
+     "home": {
+      "slug": "england",
+      "name": "England",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+      "score": 1
+     },
+     "away": {
+      "slug": "argentina",
+      "name": "Argentina",
+      "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+      "score": 2
+     }
+    }
+   ]
+  },
+  {
+   "round": "3rd Place Final",
+   "matches": [
+    {
+     "mid": 412629,
+     "start_at": "2026-07-18 21:00:00+00",
+     "status": "FT",
+     "round": "3rd Place Final",
+     "home": {
+      "slug": "france",
+      "name": "France",
+      "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+      "score": 4
+     },
+     "away": {
+      "slug": "england",
+      "name": "England",
+      "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+      "score": 6
+     }
+    }
+   ]
+  },
+  {
+   "round": "Final",
+   "matches": [
+    {
+     "mid": 412630,
+     "start_at": "2026-07-19 19:00:00+00",
+     "status": "AET",
+     "round": "Final",
+     "home": {
+      "slug": "spain",
+      "name": "Spain",
+      "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+      "score": 1
+     },
+     "away": {
+      "slug": "argentina",
+      "name": "Argentina",
+      "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+      "score": 0
+     }
+    }
+   ]
+  }
+ ]
+}

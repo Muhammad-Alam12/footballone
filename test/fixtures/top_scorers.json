@@ -1,0 +1,104 @@
+{
+ "data": [
+  {
+   "id": "de26d4f8-d348-4b7e-b1bf-45e381b5e524",
+   "slug": "cristiano-ronaldo",
+   "name": "Cristiano Ronaldo",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/1001_200.jpg",
+   "goals": 609,
+   "assists": 144,
+   "apps": 689
+  },
+  {
+   "id": "825f472d-b705-40ef-906d-098ec38cb670",
+   "slug": "lionel-messi",
+   "name": "Lionel Messi",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/2597_200.jpg",
+   "goals": 584,
+   "assists": 286,
+   "apps": 705
+  },
+  {
+   "id": "efd5204b-a4c2-489e-9203-7e9f7ce0b694",
+   "slug": "robert-lewandowski",
+   "name": "Robert Lewandowski",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/3514_200.jpg",
+   "goals": 579,
+   "assists": 133,
+   "apps": 763
+  },
+  {
+   "id": "814a8043-08ac-41dc-8f54-06863790d73b",
+   "slug": "harry-kane",
+   "name": "Harry Kane",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/71947_200.jpg",
+   "goals": 506,
+   "assists": 117,
+   "apps": 676
+  },
+  {
+   "id": "3b5574f3-aa33-45a9-957b-b99cb3c21511",
+   "slug": "kylian-mbappe",
+   "name": "Kylian Mbappé",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/21046_200.jpg",
+   "goals": 404,
+   "assists": 135,
+   "apps": 530
+  },
+  {
+   "id": "69d867d6-9649-4514-963b-0edee71e2601",
+   "slug": "erling-haaland",
+   "name": "Erling Haaland",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/71510_200.jpg",
+   "goals": 369,
+   "assists": 66,
+   "apps": 434
+  },
+  {
+   "id": "5f76bd6a-9851-43e8-b14a-d96a5575667f",
+   "slug": "karim-benzema",
+   "name": "Karim Benzema",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/1824_200.jpg",
+   "goals": 343,
+   "assists": 148,
+   "apps": 601
+  },
+  {
+   "id": "e23cd666-6b47-40cd-a394-1eb56ea91d40",
+   "slug": "pierre-emerick-aubameyang",
+   "name": "Pierre-Emerick Aubameyang",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/5512_200.jpg",
+   "goals": 332,
+   "assists": 95,
+   "apps": 611
+  },
+  {
+   "id": "4b79cb9a-f9f0-4f0c-ae60-02df33ca1294",
+   "slug": "romelu-lukaku",
+   "name": "Romelu Lukaku",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/8115_200.jpg",
+   "goals": 326,
+   "assists": 99,
+   "apps": 652
+  },
+  {
+   "id": "b2739553-17d8-4a45-87a3-a22ddc56650b",
+   "slug": "mohamed-salah",
+   "name": "Mohamed Salah",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/70938_200.jpg",
+   "goals": 323,
+   "assists": 154,
+   "apps": 605
+  }
+ ]
+}

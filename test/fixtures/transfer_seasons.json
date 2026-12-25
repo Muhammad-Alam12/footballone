@@ -1,0 +1,119 @@
+{
+ "data": [
+  {
+   "label": "2026/2027",
+   "transfers": 377,
+   "top_fee_eur": 145000000
+  },
+  {
+   "label": "2025/2026",
+   "transfers": 2322,
+   "top_fee_eur": 145000000
+  },
+  {
+   "label": "2024/2025",
+   "transfers": 2224,
+   "top_fee_eur": 80000000
+  },
+  {
+   "label": "2023/2024",
+   "transfers": 2018,
+   "top_fee_eur": 127000000
+  },
+  {
+   "label": "2022/2023",
+   "transfers": 1685,
+   "top_fee_eur": 121000000
+  },
+  {
+   "label": "2021/2022",
+   "transfers": 1315,
+   "top_fee_eur": 117500000
+  },
+  {
+   "label": "2020/2021",
+   "transfers": 1052,
+   "top_fee_eur": 100000000
+  },
+  {
+   "label": "2019/2020",
+   "transfers": 1274,
+   "top_fee_eur": 127200000
+  },
+  {
+   "label": "2018/2019",
+   "transfers": 1066,
+   "top_fee_eur": 180000000
+  },
+  {
+   "label": "2017/2018",
+   "transfers": 898,
+   "top_fee_eur": 222000000
+  },
+  {
+   "label": "2016/2017",
+   "transfers": 702,
+   "top_fee_eur": 105000000
+  },
+  {
+   "label": "2015/2016",
+   "transfers": 591,
+   "top_fee_eur": 76000000
+  },
+  {
+   "label": "2014/2015",
+   "transfers": 433,
+   "top_fee_eur": 75000000
+  },
+  {
+   "label": "2013/2014",
+   "transfers": 357,
+   "top_fee_eur": 88000000
+  },
+  {
+   "label": "2012/2013",
+   "transfers": 271,
+   "top_fee_eur": 42000000
+  },
+  {
+   "label": "2011/2012",
+   "transfers": 209,
+   "top_fee_eur": 40000000
+  },
+  {
+   "label": "2010/2011",
+   "transfers": 130,
+   "top_fee_eur": 37000000
+  },
+  {
+   "label": "2009/2010",
+   "transfers": 90,
+   "top_fee_eur": 94000000
+  },
+  {
+   "label": "2008/2009",
+   "transfers": 67,
+   "top_fee_eur": 22500000
+  },
+  {
+   "label": "2007/2008",
+   "transfers": 52,
+   "top_fee_eur": 25500000
+  },
+  {
+   "label": "2006/2007",
+   "transfers": 23,
+   "top_fee_eur": 13200000
+  },
+  {
+   "label": "2005/2006",
+   "transfers": 15,
+   "top_fee_eur": 27000000
+  },
+  {
+   "label": "2004/2005",
+   "transfers": 11,
+   "top_fee_eur": 7400000
+  }
+ ]
+}

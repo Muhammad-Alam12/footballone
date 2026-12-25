@@ -1,0 +1,124 @@
+{
+ "data": [
+  {
+   "slug": "neymar",
+   "name": "Neymar",
+   "photo": "https://almanacstats.com/media/player/photo/72316_200.jpg",
+   "position": "Attacker",
+   "from": "Futbol Club Barcelona",
+   "from_slug": "futbol-club-barcelona",
+   "to": "Paris Saint-Germain Football Club",
+   "to_slug": "paris-saint-germain-football-club",
+   "date": "2017-08-03",
+   "fee_eur": 222000000
+  },
+  {
+   "slug": "kylian-mbappe",
+   "name": "Kylian Mbappé",
+   "photo": "https://almanacstats.com/media/player/photo/21046_200.jpg",
+   "position": "Attack",
+   "from": "Association sportive de Monaco Football Club",
+   "from_slug": "association-sportive-de-monaco-football-club",
+   "to": "Paris Saint-Germain Football Club",
+   "to_slug": "paris-saint-germain-football-club",
+   "date": "2018-07-01",
+   "fee_eur": 180000000
+  },
+  {
+   "slug": "ousmane-dembele",
+   "name": "Ousmane Dembélé",
+   "photo": "https://almanacstats.com/media/player/photo/68306_200.jpg",
+   "position": "Attack",
+   "from": "Borussia Dortmund",
+   "from_slug": "borussia-dortmund",
+   "to": "Futbol Club Barcelona",
+   "to_slug": "futbol-club-barcelona",
+   "date": "2017-08-25",
+   "fee_eur": 148000000
+  },
+  {
+   "slug": "enzo-fernandez",
+   "name": "Enzo Fernández",
+   "photo": "https://almanacstats.com/media/player/photo/33158_200.jpg",
+   "position": "Midfield",
+   "from": "Chelsea Football Club",
+   "from_slug": "chelsea-football-club",
+   "to": "Manchester City Football Club",
+   "to_slug": "manchester-city-football-club",
+   "date": "2026-09-01",
+   "fee_eur": 145000000
+  },
+  {
+   "slug": "alexander-isak",
+   "name": "Alexander Isak",
+   "photo": "https://almanacstats.com/media/player/photo/68258_200.jpg",
+   "position": "Attack",
+   "from": "Newcastle United Football Club",
+   "from_slug": "newcastle-united-football-club",
+   "to": "Liverpool Football Club",
+   "to_slug": "liverpool-football-club",
+   "date": "2025-09-01",
+   "fee_eur": 145000000
+  },
+  {
+   "slug": "morgan-rogers",
+   "name": "Morgan Rogers",
+   "photo": "https://almanacstats.com/media/player/photo/27864_200.jpg",
+   "position": "Midfield",
+   "from": "Aston Villa Football Club",
+   "from_slug": "aston-villa-football-club",
+   "to": "Chelsea Football Club",
+   "to_slug": "chelsea-football-club",
+   "date": "2026-07-21",
+   "fee_eur": 138000000
+  },
+  {
+   "slug": "elliot-anderson",
+   "name": "Elliot Anderson",
+   "photo": "https://almanacstats.com/media/player/photo/71944_200.jpg",
+   "position": "Midfield",
+   "from": "Nottingham Forest Football Club",
+   "from_slug": "nottingham-forest-football-club",
+   "to": "Manchester City Football Club",
+   "to_slug": "manchester-city-football-club",
+   "date": "2026-07-23",
+   "fee_eur": 135000000
+  },
+  {
+   "slug": "philippe-coutinho",
+   "name": "Philippe Coutinho",
+   "photo": "https://almanacstats.com/media/player/photo/7121_200.jpg",
+   "position": "Midfield",
+   "from": "Liverpool Football Club",
+   "from_slug": "liverpool-football-club",
+   "to": "Futbol Club Barcelona",
+   "to_slug": "futbol-club-barcelona",
+   "date": "2018-01-08",
+   "fee_eur": 135000000
+  },
+  {
+   "slug": "joao-felix",
+   "name": "João Félix",
+   "photo": "https://almanacstats.com/media/player/photo/26374_200.jpg",
+   "position": "Attack",
+   "from": "Benfica",
+   "from_slug": "benfica-portugal",
+   "to": "Club Atlético de Madrid S.A.D.",
+   "to_slug": "club-atletico-de-madrid-s-a-d",
+   "date": "2019-07-03",
+   "fee_eur": 127200000
+  },
+  {
+   "slug": "jude-bellingham",
+   "name": "Jude Bellingham",
+   "photo": "https://almanacstats.com/media/player/photo/30771_200.jpg",
+   "position": "Midfield",
+   "from": "Borussia Dortmund",
+   "from_slug": "borussia-dortmund",
+   "to": "Real Madrid Club de Fútbol",
+   "to_slug": "real-madrid-club-de-futbol",
+   "date": "2023-07-01",
+   "fee_eur": 127000000
+  }
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "data": [
+  {
+   "id": "05a64f23-4266-4b44-9599-ad8f348da742",
+   "mid": 501969,
+   "start_at": "2026-12-21 23:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 9",
+   "xg": null,
+   "league": {
+    "slug": "premier-division-aps1048",
+    "name": "Premier Division",
+    "country": null,
+    "flag": null
+   },
+   "home": {
+    "slug": "aston-villa",
+    "name": "Aston Villa",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/14420_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/14_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "freemansville-aps28472",
+    "name": "Freemansville",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/17295_200.png",
+    "score": 1,
+    "flag": null,
+    "national": false
+   }
+  },
+  {
+   "id": "2d1ffafb-0239-4268-afc9-3aa28cd118ba",
+   "mid": 502400,
+   "start_at": "2026-12-21 22:05:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 14",
+   "xg": null,
+   "league": {
+    "slug": "premier-league-jamaica",
+    "name": "Premier League",
+    "country": "Jamaica",
+    "flag": "https://almanacstats.com/media/country/flag/113_320.png"
+   },
+   "home": {
+    "slug": "chapelton",
+    "name": "Chapelton",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/12369_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/113_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "montego-bay-united",
+    "name": "Montego Bay United",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/12368_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/113_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "4f1b5f2c-336b-44ae-b5df-956f4f761090",
+   "mid": 501724,
+   "start_at": "2026-12-21 20:45:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 15",
+   "xg": null,
+   "league": {
+    "slug": "primeira-liga",
+    "name": "Primeira Liga",
+    "country": "Portugal",
+    "flag": "https://almanacstats.com/media/country/flag/183_320.png"
+   },
+   "home": {
+    "slug": "famalicao",
+    "name": "Famalicao",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/415_200.png",
+    "score": 3,
+    "flag": "https://almanacstats.com/media/country/flag/183_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "futebol-clube-do-porto",
+    "name": "Futebol Clube do Porto",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/710_200.png",
+    "score": 4,
+    "flag": "https://almanacstats.com/media/country/flag/183_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "2f0a25d1-622f-4ee7-b55d-a0f1177b8bfb",
+   "mid": 501967,
+   "start_at": "2026-12-21 20:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 16",
+   "xg": null,
+   "league": {
+    "slug": "premier-league",
+    "name": "premier-league",
+    "country": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+   },
+   "home": {
+    "slug": "chelsea-football-club",
+    "name": "Chelsea Football Club",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "aston-villa-football-club",
+    "name": "Aston Villa Football Club",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/499_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "a0f3662c-0c77-4b09-a897-8b616da1f7b9",
+   "mid": 501968,
+   "start_at": "2026-12-21 20:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 17",
+   "xg": null,
+   "league": {
+    "slug": "laliga",
+    "name": "laliga",
+    "country": "Spain",
+    "flag": "https://almanacstats.com/media/country/flag/70_320.png"
+   },
+   "home": {
+    "slug": "athletic-club-bilbao",
+    "name": "Athletic Club Bilbao",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/640_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "real-betis-balompie-s-a-d",
+    "name": "Real Betis Balompié S.A.D.",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/178_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "3c09a8b5-e132-4333-a7c6-6b4200cd5d48",
+   "mid": 502837,
+   "start_at": "2026-12-21 19:50:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 11",
+   "xg": null,
+   "league": {
+    "slug": "premier-league-mauritania",
+    "name": "Premier League",
+    "country": "Mauritania",
+    "flag": "https://almanacstats.com/media/country/flag/153_320.png"
+   },
+   "home": {
+    "slug": "tevragh-zeine",
+    "name": "Tevragh-Zeïne",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/14037_200.png",
+    "score": 3,
+    "flag": "https://almanacstats.com/media/country/flag/153_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "kaedi",
+    "name": "Kaédi",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/14033_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/153_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "bc092b75-63b4-42f0-aaa6-3c955fdd8aa4",
+   "mid": 501966,
+   "start_at": "2026-12-21 19:45:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Group C - 12",
+   "xg": null,
+   "league": {
+    "slug": "campeonato-de-portugal-prio-group-c",
+    "name": "Campeonato de Portugal Prio - Group C",
+    "country": "Portugal",
+    "flag": "https://almanacstats.com/media/country/flag/183_320.png"
+   },
+   "home": {
+    "slug": "o-elvas",
+    "name": "O Elvas",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6644_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/183_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "atletico-malveira",
+    "name": "Atlético Malveira",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/10384_200.png",
+    "score": 3,
+    "flag": "https://almanacstats.com/media/country/flag/183_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "53057ea3-c7b4-4231-928e-c9e9b17cace6",
+   "mid": 473505,
+   "start_at": "2026-12-21 19:45:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 14",
+   "xg": null,
+   "league": {
+    "slug": "non-league-premier-southern-central",
+    "name": "Non League Premier - Southern Central",
+    "country": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+   },
+   "home": {
+    "slug": "redditch-united",
+    "name": "Redditch United",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6738_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "worcester-city",
+    "name": "Worcester City",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6109_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "be6b58df-bcdd-42be-b31c-aa1763e061b7",
+   "mid": 501965,
+   "start_at": "2026-12-21 19:30:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 19",
+   "xg": null,
+   "league": {
+    "slug": "segunda-division-spain",
+    "name": "Segunda División",
+    "country": "Spain",
+    "flag": "https://almanacstats.com/media/country/flag/70_320.png"
+   },
+   "home": {
+    "slug": "celta-de-vigo-ii",
+    "name": "Celta de Vigo II",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/2202_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "eldense",
+    "name": "Eldense",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6848_200.png",
+    "score": 3,
+    "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "1b30939c-4c45-4ad3-abac-d9a4f85c7f2f",
+   "mid": 501957,
+   "start_at": "2026-12-21 19:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season",
+   "xg": null,
+   "league": {
+    "slug": "premier-league-2-division-one",
+    "name": "Premier League 2 Division One",
+    "country": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+   },
+   "home": {
+    "slug": "birmingham-city-u21",
+    "name": "Birmingham City U21",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/11963_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "reading-u21",
+    "name": "Reading U21",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6653_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "d2754192-cf8c-4212-a547-fdbff294926e",
+   "mid": 501964,
+   "start_at": "2026-12-21 19:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Group Stage",
+   "xg": null,
+   "league": {
+    "slug": "premier-league-international-cup",
+    "name": "Premier League International Cup",
+    "country": null,
+    "flag": null
+   },
+   "home": {
+    "slug": "nottingham-forest-u21",
+    "name": "Nottingham Forest U21",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6762_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "borussia-dortmund-ii",
+    "name": "Borussia Dortmund II",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/5077_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/60_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "2fbec365-e246-40c1-891d-273a63aa4569",
+   "mid": 501958,
+   "start_at": "2026-12-21 19:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season",
+   "xg": null,
+   "league": {
+    "slug": "premier-league-2-division-one",
+    "name": "Premier League 2 Division One",
+    "country": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+   },
+   "home": {
+    "slug": "everton-u21",
+    "name": "Everton U21",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/11726_200.png",
+    "score": 5,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "west-bromwich-albion-u21",
+    "name": "West Bromwich Albion U21",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6857_200.png",
+    "score": 3,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "6952a141-3e5f-4261-9c68-64627e525094",
+   "mid": 501962,
+   "start_at": "2026-12-21 19:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season",
+   "xg": null,
+   "league": {
+    "slug": "premier-league-2-division-one",
+    "name": "Premier League 2 Division One",
+    "country": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+   },
+   "home": {
+    "slug": "tottenham-hotspur-u21",
+    "name": "Tottenham Hotspur U21",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6183_200.png",
+    "score": 3,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "brighton-u21",
+    "name": "Brighton U21",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/11724_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "d1a274ee-a7b9-42d2-9bbe-34abc7bba1b3",
+   "mid": 501959,
+   "start_at": "2026-12-21 19:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season",
+   "xg": null,
+   "league": {
+    "slug": "premier-league-2-division-one",
+    "name": "Premier League 2 Division One",
+    "country": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+   },
+   "home": {
+    "slug": "leicester-city-u21",
+    "name": "Leicester City U21",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/11725_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "chelsea-u21",
+    "name": "Chelsea U21",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6466_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "327c31f7-90f5-4d57-b66e-b8bf0b44a0bc",
+   "mid": 501963,
+   "start_at": "2026-12-21 19:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season",
+   "xg": null,
+   "league": {
+    "slug": "premier-league-2-division-one",
+    "name": "Premier League 2 Division One",
+    "country": "England",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+   },
+   "home": {
+    "slug": "wolves-u21",
+    "name": "Wolves U21",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/4981_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "derby-county-u21",
+    "name": "Derby County U21",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/4983_200.png",
+    "score": 3,
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "0c3eab50-cc95-4bca-b24c-4d8e3299d29c",
+   "mid": 501726,
+   "start_at": "2026-12-21 18:45:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 15",
+   "xg": null,
+   "league": {
+    "slug": "primeira-liga",
+    "name": "Primeira Liga",
+    "country": "Portugal",
+    "flag": "https://almanacstats.com/media/country/flag/183_320.png"
+   },
+   "home": {
+    "slug": "rio-ave-futebol-clube",
+    "name": "Rio Ave Futebol Clube",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/296_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/183_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "benfica-portugal",
+    "name": "Benfica",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/371_200.png",
+    "score": 5,
+    "flag": "https://almanacstats.com/media/country/flag/183_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "948aaf9a-b1bc-4ae9-bcad-1b252d411fdc",
+   "mid": 501187,
+   "start_at": "2026-12-21 18:30:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 15",
+   "xg": null,
+   "league": {
+    "slug": "ligat-ha-al",
+    "name": "Ligat Ha'al",
+    "country": "Israel",
+    "flag": "https://almanacstats.com/media/country/flag/111_320.png"
+   },
+   "home": {
+    "slug": "maccabi-haifa",
+    "name": "Maccabi Haifa",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6129_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/111_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "maccabi-tel-aviv",
+    "name": "Maccabi Tel Aviv",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/2833_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/111_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "c0e0df03-27e8-4019-9863-c1552fd1812d",
+   "mid": 501955,
+   "start_at": "2026-12-21 18:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 20",
+   "xg": null,
+   "league": {
+    "slug": "liga-i",
+    "name": "Liga I",
+    "country": "Romania",
+    "flag": "https://almanacstats.com/media/country/flag/189_320.png"
+   },
+   "home": {
+    "slug": "universitatea-craiova",
+    "name": "Universitatea Craiova",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/2851_200.png",
+    "score": 6,
+    "flag": "https://almanacstats.com/media/country/flag/189_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "otelul",
+    "name": "Oţelul",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/5166_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/189_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "0bb5115a-7893-41ef-9093-7cb7eb7ef00a",
+   "mid": 501950,
+   "start_at": "2026-12-21 17:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 16",
+   "xg": null,
+   "league": {
+    "slug": "super-lig-t-rkiye",
+    "name": "Süper Lig",
+    "country": "Türkiye",
+    "flag": "https://almanacstats.com/media/country/flag/227_320.png"
+   },
+   "home": {
+    "slug": "trabzonspor-kulubu",
+    "name": "Trabzonspor Kulübü",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/539_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/227_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "kocaelispor-kulubu",
+    "name": "Kocaelispor Kulübü",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/109_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/227_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "b732d8cd-61fb-4625-b75e-3a7fbfc5c070",
+   "mid": 501948,
+   "start_at": "2026-12-21 17:00:00+00",
+   "status": "FT",
+   "minute": 90,
+   "round": "Regular Season - 17",
+   "xg": null,
+   "league": {
+    "slug": "liga-leumit",
+    "name": "Liga Leumit",
+    "country": "Israel",
+    "flag": "https://almanacstats.com/media/country/flag/111_320.png"
+   },
+   "home": {
+    "slug": "ironi-modi-in",
+    "name": "Ironi Modi'in",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/9313_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/111_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "hapoel-kfar-saba",
+    "name": "Hapoel Kfar Saba",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/4935_200.png",
+    "score": 1,
+    "flag": "https://almanacstats.com/media/country/flag/111_320.png",
+    "national": false
+   }
+  }
+ ]
+}

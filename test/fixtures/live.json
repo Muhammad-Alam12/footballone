@@ -1,0 +1,202 @@
+{
+ "data": [
+  {
+   "id": "8fa60305-7b8a-45c6-83b4-956ac7b99afe",
+   "mid": 484070,
+   "start_at": "2026-12-25 17:00:00+00",
+   "status": "LIVE",
+   "minute": 5,
+   "round": "Regular Season - 11",
+   "xg": null,
+   "league": {
+    "slug": "ligue-1-algeria",
+    "name": "Ligue 1",
+    "country": "Algeria",
+    "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+   },
+   "home": {
+    "slug": "usm-alger",
+    "name": "USM Alger",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/65_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "mc-alger",
+    "name": "MC Alger",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/65_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "9cf1c04f-db7c-4ea9-8c36-a9fe40364ef2",
+   "mid": 502946,
+   "start_at": "2026-12-25 17:00:00+00",
+   "status": "LIVE",
+   "minute": 6,
+   "round": "Regular Season - 12",
+   "xg": null,
+   "league": {
+    "slug": "premier-league-mauritania",
+    "name": "Premier League",
+    "country": "Mauritania",
+    "flag": "https://almanacstats.com/media/country/flag/153_320.png"
+   },
+   "home": {
+    "slug": "ac-douane",
+    "name": "AC Douane",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/14029_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/153_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "police-mauritania",
+    "name": "Police",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/14032_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/153_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "9a36fd4f-5ac9-45a0-86ee-b124f72e2053",
+   "mid": 502326,
+   "start_at": "2026-12-25 16:20:00+00",
+   "status": "LIVE",
+   "minute": 32,
+   "round": "Regular Season - 14",
+   "xg": null,
+   "league": {
+    "slug": "division-2",
+    "name": "Division 2",
+    "country": "Saudi Arabia",
+    "flag": "https://almanacstats.com/media/country/flag/192_320.png"
+   },
+   "home": {
+    "slug": "baish-aps28336",
+    "name": "Baish",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/17309_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/192_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "al-safa",
+    "name": "Al Safa",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/3039_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/192_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "1adcc81b-6922-40a9-bccd-03a54d6a7dfe",
+   "mid": 502376,
+   "start_at": "2026-12-25 16:00:00+00",
+   "status": "HT",
+   "minute": 45,
+   "round": "Regular Season - 12",
+   "xg": null,
+   "league": {
+    "slug": "botola-pro",
+    "name": "Botola Pro",
+    "country": "Morocco",
+    "flag": "https://almanacstats.com/media/country/flag/138_320.png"
+   },
+   "home": {
+    "slug": "kawkab-marrakech",
+    "name": "Kawkab Marrakech",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6898_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/138_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "fus-rabat",
+    "name": "FUS Rabat",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/2583_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/138_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "c24c602e-dc4e-4a0f-bd3e-3e1617ce2a56",
+   "mid": 502348,
+   "start_at": "2026-12-25 15:45:00+00",
+   "status": "LIVE",
+   "minute": 60,
+   "round": "Quarter-finals",
+   "xg": null,
+   "league": {
+    "slug": "sultan-cup",
+    "name": "Sultan Cup",
+    "country": "Oman",
+    "flag": "https://almanacstats.com/media/country/flag/172_320.png"
+   },
+   "home": {
+    "slug": "al-nasr-oman",
+    "name": "Al Nasr",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/3353_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/172_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "fanja",
+    "name": "Fanja",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/14298_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/172_320.png",
+    "national": false
+   }
+  },
+  {
+   "id": "a81492af-1c8f-466a-b49a-97eda09c231a",
+   "mid": 502347,
+   "start_at": "2026-12-25 15:35:00+00",
+   "status": "LIVE",
+   "minute": 73,
+   "round": "Regular Season - 12",
+   "xg": null,
+   "league": {
+    "slug": "pro-league-united-arab-emirates",
+    "name": "Pro League",
+    "country": "United Arab Emirates",
+    "flag": "https://almanacstats.com/media/country/flag/8_320.png"
+   },
+   "home": {
+    "slug": "shabab-al-ahli-dubai",
+    "name": "Shabab Al Ahli Dubai",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6722_200.png",
+    "score": 0,
+    "flag": "https://almanacstats.com/media/country/flag/8_320.png",
+    "national": false
+   },
+   "away": {
+    "slug": "al-wahda-fc",
+    "name": "Al Wahda FC",
+    "short": null,
+    "badge": "https://almanacstats.com/media/team/badge/6941_200.png",
+    "score": 2,
+    "flag": "https://almanacstats.com/media/country/flag/8_320.png",
+    "national": false
+   }
+  }
+ ]
+}

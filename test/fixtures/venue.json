@@ -1,0 +1,161 @@
+{
+ "data": {
+  "slug": "mercedes-benz-stadium",
+  "id": "10d037b1-1631-4377-a1e3-280caab45feb",
+  "name": "Mercedes-Benz Stadium",
+  "city": "Atlanta, Georgia",
+  "capacity": 73019,
+  "surface": "artificial turf",
+  "photo": "https://almanacstats.com/media/venue/photo/4_1000.jpg",
+  "country": {
+   "name": "United States",
+   "flag": "https://almanacstats.com/media/country/flag/235_320.png"
+  },
+  "matches": [
+   {
+    "mid": 267144,
+    "start_at": "2026-06-15 16:00:00+00",
+    "status": "FT",
+    "round": "Group Stage - 1",
+    "home": {
+     "slug": "spain",
+     "name": "Spain",
+     "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+     "score": 0
+    },
+    "away": {
+     "slug": "cape-verde",
+     "name": "Cape Verde Islands",
+     "flag": "https://almanacstats.com/media/country/flag/52_320.png",
+     "score": 0
+    }
+   },
+   {
+    "mid": 267156,
+    "start_at": "2026-06-18 16:00:00+00",
+    "status": "FT",
+    "round": "Group Stage - 2",
+    "home": {
+     "slug": "czech-republic",
+     "name": "Czech Republic",
+     "flag": "https://almanacstats.com/media/country/flag/59_320.png",
+     "score": 1
+    },
+    "away": {
+     "slug": "south-africa",
+     "name": "South Africa",
+     "flag": "https://almanacstats.com/media/country/flag/247_320.png",
+     "score": 1
+    }
+   },
+   {
+    "mid": 267168,
+    "start_at": "2026-06-21 16:00:00+00",
+    "status": "FT",
+    "round": "Group Stage - 2",
+    "home": {
+     "slug": "spain",
+     "name": "Spain",
+     "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+     "score": 4
+    },
+    "away": {
+     "slug": "saudi-arabia",
+     "name": "Saudi Arabia",
+     "flag": "https://almanacstats.com/media/country/flag/192_320.png",
+     "score": 0
+    }
+   },
+   {
+    "mid": 267182,
+    "start_at": "2026-06-24 22:00:00+00",
+    "status": "FT",
+    "round": "Group Stage - 3",
+    "home": {
+     "slug": "morocco",
+     "name": "Morocco",
+     "flag": "https://almanacstats.com/media/country/flag/138_320.png",
+     "score": 4
+    },
+    "away": {
+     "slug": "haiti",
+     "name": "Haiti",
+     "flag": "https://almanacstats.com/media/country/flag/101_320.png",
+     "score": 2
+    }
+   },
+   {
+    "mid": 267201,
+    "start_at": "2026-06-27 23:30:00+00",
+    "status": "FT",
+    "round": "Group Stage - 3",
+    "home": {
+     "slug": "congo-dr",
+     "name": "Congo DR",
+     "flag": "https://almanacstats.com/media/country/flag/47_320.png",
+     "score": 3
+    },
+    "away": {
+     "slug": "uzbekistan",
+     "name": "Uzbekistan",
+     "flag": "https://almanacstats.com/media/country/flag/236_320.png",
+     "score": 1
+    }
+   },
+   {
+    "mid": 272129,
+    "start_at": "2026-07-01 16:00:00+00",
+    "status": "FT",
+    "round": "Round of 32",
+    "home": {
+     "slug": "england",
+     "name": "England",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+     "score": 2
+    },
+    "away": {
+     "slug": "congo-dr",
+     "name": "Congo DR",
+     "flag": "https://almanacstats.com/media/country/flag/47_320.png",
+     "score": 1
+    }
+   },
+   {
+    "mid": 396550,
+    "start_at": "2026-07-07 16:00:00+00",
+    "status": "FT",
+    "round": "Round of 16",
+    "home": {
+     "slug": "argentina",
+     "name": "Argentina",
+     "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+     "score": 3
+    },
+    "away": {
+     "slug": "egypt",
+     "name": "Egypt",
+     "flag": "https://almanacstats.com/media/country/flag/67_320.png",
+     "score": 2
+    }
+   },
+   {
+    "mid": 412051,
+    "start_at": "2026-07-15 19:00:00+00",
+    "status": "FT",
+    "round": "Semi-finals",
+    "home": {
+     "slug": "england",
+     "name": "England",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+     "score": 1
+    },
+    "away": {
+     "slug": "argentina",
+     "name": "Argentina",
+     "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+     "score": 2
+    }
+   }
+  ]
+ }
+}

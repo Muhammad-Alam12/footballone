@@ -1,0 +1,688 @@
+{
+ "data": {
+  "form_home": [
+   {
+    "mid": 501863,
+    "start_at": "2026-12-20 19:00:00+00",
+    "home": {
+     "slug": "usm-alger",
+     "name": "USM Alger",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "cs-sfaxien",
+     "name": "CS Sfaxien",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/10485_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/226_320.png"
+    }
+   },
+   {
+    "mid": 493091,
+    "start_at": "2026-12-15 19:00:00+00",
+    "home": {
+     "slug": "usm-alger",
+     "name": "USM Alger",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "aso-chlef",
+     "name": "ASO Chlef",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/976_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 475927,
+    "start_at": "2026-12-11 17:00:00+00",
+    "home": {
+     "slug": "usm-alger",
+     "name": "USM Alger",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "mc-oran",
+     "name": "MC Oran",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/1601_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 496728,
+    "start_at": "2026-12-06 13:00:00+00",
+    "home": {
+     "slug": "black-bulls-maputo",
+     "name": "Black Bulls Maputo",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/13548_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/152_320.png"
+    },
+    "away": {
+     "slug": "usm-alger",
+     "name": "USM Alger",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 494130,
+    "start_at": "2026-11-29 19:00:00+00",
+    "home": {
+     "slug": "usm-alger",
+     "name": "USM Alger",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "real-bamako",
+     "name": "Réal Bamako",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/917_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/146_320.png"
+    }
+   },
+   {
+    "mid": 470125,
+    "start_at": "2026-11-23 16:45:00+00",
+    "home": {
+     "slug": "ben-aknoun",
+     "name": "Ben Aknoun",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/1576_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "usm-alger",
+     "name": "USM Alger",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 480305,
+    "start_at": "2026-11-19 19:00:00+00",
+    "home": {
+     "slug": "js-kabylie",
+     "name": "JS Kabylie",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/1027_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "usm-alger",
+     "name": "USM Alger",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 484820,
+    "start_at": "2026-11-08 13:00:00+00",
+    "home": {
+     "slug": "mamelodi-sundowns",
+     "name": "Mamelodi Sundowns",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/3526_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/247_320.png"
+    },
+    "away": {
+     "slug": "usm-alger",
+     "name": "USM Alger",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   }
+  ],
+  "form_away": [
+   {
+    "mid": 501123,
+    "start_at": "2026-12-19 16:00:00+00",
+    "home": {
+     "slug": "club-africain",
+     "name": "Club Africain",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/6934_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/226_320.png"
+    },
+    "away": {
+     "slug": "mc-alger",
+     "name": "MC Alger",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 493084,
+    "start_at": "2026-12-14 14:00:00+00",
+    "home": {
+     "slug": "ben-aknoun",
+     "name": "Ben Aknoun",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/1576_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "mc-alger",
+     "name": "MC Alger",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 470129,
+    "start_at": "2026-12-10 19:00:00+00",
+    "home": {
+     "slug": "mc-alger",
+     "name": "MC Alger",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "es-setif",
+     "name": "ES Setif",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/912_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 495199,
+    "start_at": "2026-12-04 19:00:00+00",
+    "home": {
+     "slug": "mc-alger",
+     "name": "MC Alger",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "zamalek-sc",
+     "name": "Zamalek SC",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/3236_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/67_320.png"
+    }
+   },
+   {
+    "mid": 492646,
+    "start_at": "2026-11-28 13:00:00+00",
+    "home": {
+     "slug": "young-africans",
+     "name": "Young Africans",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/12917_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/230_320.png"
+    },
+    "away": {
+     "slug": "mc-alger",
+     "name": "MC Alger",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 465509,
+    "start_at": "2026-11-23 18:00:00+00",
+    "home": {
+     "slug": "js-kabylie",
+     "name": "JS Kabylie",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/1027_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "mc-alger",
+     "name": "MC Alger",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 480306,
+    "start_at": "2026-11-19 16:45:00+00",
+    "home": {
+     "slug": "mc-alger",
+     "name": "MC Alger",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "olympique-akbou",
+     "name": "Olympique Akbou",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/1575_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 475922,
+    "start_at": "2026-11-08 13:00:00+00",
+    "home": {
+     "slug": "js-el-biar",
+     "name": "JS El Biar",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/13354_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "mc-alger",
+     "name": "MC Alger",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   }
+  ],
+  "h2h": [
+   {
+    "mid": 184511,
+    "start_at": "2026-04-01 15:00:00+00",
+    "home": {
+     "slug": "mc-alger",
+     "name": "MC Alger",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "usm-alger",
+     "name": "USM Alger",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 243757,
+    "start_at": "2026-01-17 16:00:00+00",
+    "home": {
+     "slug": "mc-alger",
+     "name": "MC Alger",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "usm-alger",
+     "name": "USM Alger",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   },
+   {
+    "mid": 184344,
+    "start_at": "2025-08-31 18:00:00+00",
+    "home": {
+     "slug": "usm-alger",
+     "name": "USM Alger",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    },
+    "away": {
+     "slug": "mc-alger",
+     "name": "MC Alger",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+    }
+   }
+  ],
+  "lineup_home": [],
+  "lineup_away": [],
+  "events": [],
+  "team_stats": {
+   "away": {},
+   "home": {}
+  },
+  "lineups": {
+   "away": {
+    "subs": [
+     {
+      "pos": "M",
+      "grid": null,
+      "name": "M. Abdelkader",
+      "number": 21
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "A. Azaizeh",
+      "number": 10
+     },
+     {
+      "pos": "M",
+      "grid": null,
+      "name": "C. Boukholda",
+      "number": 17
+     },
+     {
+      "pos": "D",
+      "grid": null,
+      "name": "Y. Gassi",
+      "number": 2
+     },
+     {
+      "pos": "G",
+      "grid": null,
+      "name": "M. Hammache",
+      "number": 30
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "B. Kohili",
+      "number": 14
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "Siriman Konate",
+      "number": 22
+     },
+     {
+      "pos": "M",
+      "grid": null,
+      "name": "Merouane Mehdaoui",
+      "number": 23
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "A. Menezla",
+      "number": 27
+     }
+    ],
+    "coach": "K. Dalhoum",
+    "start": [
+     {
+      "pos": "G",
+      "grid": "1:1",
+      "name": "Yassine Gourari Tebaa",
+      "number": 16
+     },
+     {
+      "pos": "D",
+      "grid": "2:4",
+      "name": "R. Halaïmia",
+      "number": 20
+     },
+     {
+      "pos": "D",
+      "grid": "2:3",
+      "name": "A. Ghezala",
+      "number": 19
+     },
+     {
+      "pos": "D",
+      "grid": "2:2",
+      "name": "A. Abdellaoui",
+      "number": 5
+     },
+     {
+      "pos": "D",
+      "grid": "2:1",
+      "name": "M. Khelif",
+      "number": 3
+     },
+     {
+      "pos": "F",
+      "grid": "3:3",
+      "name": "Z. Naidji",
+      "number": 24
+     },
+     {
+      "pos": "D",
+      "grid": "3:2",
+      "name": "M. Benkhemassa",
+      "number": 6
+     },
+     {
+      "pos": "M",
+      "grid": "3:1",
+      "name": "M. Zoungrana",
+      "number": 12
+     },
+     {
+      "pos": "F",
+      "grid": "4:3",
+      "name": "Z. Ferhat",
+      "number": 8
+     },
+     {
+      "pos": "F",
+      "grid": "4:2",
+      "name": "M. Bangoura",
+      "number": 18
+     },
+     {
+      "pos": "M",
+      "grid": "4:1",
+      "name": "O. Benhaoua",
+      "number": 28
+     }
+    ],
+    "formation": "4-3-3"
+   },
+   "home": {
+    "subs": [
+     {
+      "pos": "M",
+      "grid": null,
+      "name": "eddine salah bouziani",
+      "number": 14
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "M. Bouderbala",
+      "number": 24
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "ghiles guenaoui",
+      "number": 26
+     },
+     {
+      "pos": "G",
+      "grid": null,
+      "name": "M. Hadid",
+      "number": 16
+     },
+     {
+      "pos": "F",
+      "grid": null,
+      "name": "D. Kamagate",
+      "number": 29
+     },
+     {
+      "pos": "M",
+      "grid": null,
+      "name": "G. Likonza",
+      "number": 11
+     },
+     {
+      "pos": "D",
+      "grid": null,
+      "name": "H. Loucif",
+      "number": 12
+     },
+     {
+      "pos": "D",
+      "grid": null,
+      "name": "C. Malone",
+      "number": 4
+     },
+     {
+      "pos": "M",
+      "grid": null,
+      "name": "E. Tendeng",
+      "number": 17
+     }
+    ],
+    "coach": "Lamine N'Diaye",
+    "start": [
+     {
+      "pos": "G",
+      "grid": "1:1",
+      "name": "O. Benbot",
+      "number": 30
+     },
+     {
+      "pos": "D",
+      "grid": "2:4",
+      "name": "S. Radouani",
+      "number": 19
+     },
+     {
+      "pos": "D",
+      "grid": "2:3",
+      "name": "A. Abada",
+      "number": 28
+     },
+     {
+      "pos": "D",
+      "grid": "2:2",
+      "name": "I. Azzi",
+      "number": 5
+     },
+     {
+      "pos": "D",
+      "grid": "2:1",
+      "name": "abdelmadjid rayane mahrouz",
+      "number": 20
+     },
+     {
+      "pos": "M",
+      "grid": "3:2",
+      "name": "D. Bensaadallah",
+      "number": 10
+     },
+     {
+      "pos": "M",
+      "grid": "3:1",
+      "name": "A. Benguit",
+      "number": 8
+     },
+     {
+      "pos": "F",
+      "grid": "4:3",
+      "name": "A. Khaldi",
+      "number": 7
+     },
+     {
+      "pos": "M",
+      "grid": "4:2",
+      "name": "Z. Draoui",
+      "number": 6
+     },
+     {
+      "pos": "M",
+      "grid": "4:1",
+      "name": "F. Boulaya",
+      "number": 9
+     },
+     {
+      "pos": "F",
+      "grid": "5:1",
+      "name": "M. Ramdaoui",
+      "number": 15
+     }
+    ],
+    "formation": "4-2-3-1"
+   }
+  },
+  "prediction": null,
+  "injuries": [],
+  "h2h_official": [],
+  "odds": null,
+  "odds_pre": null,
+  "venue": {
+   "city": "Algiers",
+   "name": "Stade du 5 Juillet 1962",
+   "slug": null
+  },
+  "referee": null,
+  "periods": {
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "et": null,
+   "pen": null
+  },
+  "id": "8fa60305-7b8a-45c6-83b4-956ac7b99afe",
+  "mid": 484070,
+  "start_at": "2026-12-25 17:00:00+00",
+  "status": "LIVE",
+  "minute": 5,
+  "round": "Regular Season - 11",
+  "league": {
+   "slug": "ligue-1-algeria",
+   "name": "Ligue 1",
+   "country": "Algeria",
+   "flag": "https://almanacstats.com/media/country/flag/65_320.png"
+  },
+  "home": {
+   "slug": "usm-alger",
+   "name": "USM Alger",
+   "short": null,
+   "badge": "https://almanacstats.com/media/team/badge/1602_200.png",
+   "score": 0,
+   "flag": "https://almanacstats.com/media/country/flag/65_320.png",
+   "national": false,
+   "ctx": {
+    "position": 3,
+    "points": 21,
+    "group": null,
+    "played": 11,
+    "won": 6,
+    "drawn": 3,
+    "lost": 2,
+    "goals_for": 15,
+    "goals_against": 9
+   }
+  },
+  "away": {
+   "slug": "mc-alger",
+   "name": "MC Alger",
+   "short": null,
+   "badge": "https://almanacstats.com/media/team/badge/975_200.png",
+   "score": 0,
+   "flag": "https://almanacstats.com/media/country/flag/65_320.png",
+   "national": false,
+   "ctx": {
+    "position": 5,
+    "points": 19,
+    "group": null,
+    "played": 11,
+    "won": 5,
+    "drawn": 4,
+    "lost": 2,
+    "goals_for": 11,
+    "goals_against": 5
+   }
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "data": {
+  "teams": [
+   {
+    "slug": "chelsea-w",
+    "name": "Chelsea W",
+    "badge": "https://almanacstats.com/media/team/badge/9930_200.png",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   {
+    "slug": "chelsea-u18",
+    "name": "Chelsea U18",
+    "badge": "https://almanacstats.com/media/team/badge/12091_200.png",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   {
+    "slug": "chelsea-u19",
+    "name": "Chelsea U19",
+    "badge": "https://almanacstats.com/media/team/badge/13457_200.png",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   {
+    "slug": "chelsea-u21",
+    "name": "Chelsea U21",
+    "badge": "https://almanacstats.com/media/team/badge/6466_200.png",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   {
+    "slug": "chelsea-football-club",
+    "name": "Chelsea Football Club",
+    "badge": "https://almanacstats.com/media/team/badge/644_200.png",
+    "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+    "national": false
+   },
+   {
+    "slug": "berekum-chelsea",
+    "name": "Berekum Chelsea",
+    "badge": "https://almanacstats.com/media/team/badge/13429_200.png",
+    "flag": "https://almanacstats.com/media/country/flag/83_320.png",
+    "national": false
+   }
+  ],
+  "players": []
+ }
+}

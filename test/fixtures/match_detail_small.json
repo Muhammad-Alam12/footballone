@@ -1,0 +1,422 @@
+{
+ "data": {
+  "form_home": [
+   {
+    "mid": 498007,
+    "start_at": "2026-12-11 15:30:00+00",
+    "home": {
+     "slug": "al-mesaimeer",
+     "name": "Al Mesaimeer",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/8898_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-khor",
+     "name": "Al-Khor",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/8902_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 494699,
+    "start_at": "2026-12-02 16:30:00+00",
+    "home": {
+     "slug": "al-markhiya",
+     "name": "Al-Markhiya",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/6800_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-mesaimeer",
+     "name": "Al Mesaimeer",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/8898_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 491795,
+    "start_at": "2026-11-26 16:30:00+00",
+    "home": {
+     "slug": "al-mesaimeer",
+     "name": "Al Mesaimeer",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/8898_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "qatar-u23",
+     "name": "Qatar U23",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/4101_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 478562,
+    "start_at": "2026-11-18 16:30:00+00",
+    "home": {
+     "slug": "al-rayyan-sc-b-aps2909",
+     "name": "Al Rayyan SC B",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/16527_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-mesaimeer",
+     "name": "Al Mesaimeer",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/8898_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 482293,
+    "start_at": "2026-11-04 14:15:00+00",
+    "home": {
+     "slug": "al-shamal-ii-aps11909",
+     "name": "Al Shamal II",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/16522_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-mesaimeer",
+     "name": "Al Mesaimeer",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/8898_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 469700,
+    "start_at": "2026-10-14 16:45:00+00",
+    "home": {
+     "slug": "al-mesaimeer",
+     "name": "Al Mesaimeer",
+     "score": 5,
+     "badge": "https://almanacstats.com/media/team/badge/8898_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-gharafa-b-aps2911",
+     "name": "Al-Gharafa B",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/16521_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 462854,
+    "start_at": "2026-10-01 15:00:00+00",
+    "home": {
+     "slug": "al-gharafa",
+     "name": "Al-Gharafa",
+     "score": 4,
+     "badge": "https://almanacstats.com/media/team/badge/5280_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-mesaimeer",
+     "name": "Al Mesaimeer",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/8898_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 459647,
+    "start_at": "2026-09-22 17:15:00+00",
+    "home": {
+     "slug": "al-mesaimeer",
+     "name": "Al Mesaimeer",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/8898_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-waab",
+     "name": "Al Waab",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/8899_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   }
+  ],
+  "form_away": [
+   {
+    "mid": 494911,
+    "start_at": "2026-12-03 13:00:00+00",
+    "home": {
+     "slug": "al-shamal",
+     "name": "Al Shamal",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/6807_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-arabi-sc-qatar",
+     "name": "Al-Arabi SC",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/4875_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 491995,
+    "start_at": "2026-11-27 15:30:00+00",
+    "home": {
+     "slug": "lusail-city",
+     "name": "Lusail City",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/8900_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-arabi-sc-qatar",
+     "name": "Al-Arabi SC",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/4875_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 491182,
+    "start_at": "2026-11-20 15:30:00+00",
+    "home": {
+     "slug": "al-gharafa",
+     "name": "Al-Gharafa",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/5280_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-arabi-sc-qatar",
+     "name": "Al-Arabi SC",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/4875_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 485939,
+    "start_at": "2026-11-06 14:15:00+00",
+    "home": {
+     "slug": "al-arabi-sc-qatar",
+     "name": "Al-Arabi SC",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/4875_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-ahli-doha",
+     "name": "Al Ahli Doha",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/8901_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 482401,
+    "start_at": "2026-10-31 16:30:00+00",
+    "home": {
+     "slug": "al-arabi-sc-qatar",
+     "name": "Al-Arabi SC",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/4875_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-rayyan-sc",
+     "name": "Al-Rayyan SC",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/6369_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 474162,
+    "start_at": "2026-10-24 14:30:00+00",
+    "home": {
+     "slug": "al-wakrah",
+     "name": "Al Wakrah",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/4491_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-arabi-sc-qatar",
+     "name": "Al-Arabi SC",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/4875_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 470121,
+    "start_at": "2026-10-16 16:45:00+00",
+    "home": {
+     "slug": "al-shahaniya",
+     "name": "Al Shahaniya",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/5239_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-arabi-sc-qatar",
+     "name": "Al-Arabi SC",
+     "score": 6,
+     "badge": "https://almanacstats.com/media/team/badge/4875_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   },
+   {
+    "mid": 465943,
+    "start_at": "2026-10-09 17:00:00+00",
+    "home": {
+     "slug": "al-sadd-qatar",
+     "name": "Al Sadd",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/3355_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    },
+    "away": {
+     "slug": "al-arabi-sc-qatar",
+     "name": "Al-Arabi SC",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/4875_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+    }
+   }
+  ],
+  "h2h": [],
+  "lineup_home": [],
+  "lineup_away": [],
+  "events": [
+   {
+    "side": "away",
+    "type": "Goal",
+    "assist": null,
+    "detail": "Normal Goal",
+    "minute": 24,
+    "player": null,
+    "comment": null
+   },
+   {
+    "side": "away",
+    "type": "Goal",
+    "assist": null,
+    "detail": "Normal Goal",
+    "minute": 33,
+    "player": null,
+    "comment": null
+   },
+   {
+    "side": "home",
+    "type": "Goal",
+    "assist": null,
+    "detail": "Normal Goal",
+    "minute": 62,
+    "player": null,
+    "comment": null
+   },
+   {
+    "side": "away",
+    "type": "Goal",
+    "assist": null,
+    "detail": "Normal Goal",
+    "minute": 68,
+    "player": null,
+    "comment": null
+   },
+   {
+    "side": "home",
+    "type": "Goal",
+    "assist": null,
+    "detail": "Normal Goal",
+    "minute": 85,
+    "player": null,
+    "comment": null
+   }
+  ],
+  "team_stats": {
+   "away": {},
+   "home": {}
+  },
+  "lineups": null,
+  "prediction": null,
+  "injuries": [],
+  "h2h_official": [],
+  "odds": null,
+  "odds_pre": null,
+  "venue": {
+   "city": "Doha",
+   "name": "Al Gharafa Sports Club",
+   "slug": null
+  },
+  "referee": null,
+  "periods": {
+   "ht": {
+    "home": 0,
+    "away": 2
+   },
+   "et": null,
+   "pen": null
+  },
+  "id": "f9043610-5484-4e8d-97dc-36a6817328cd",
+  "mid": 501941,
+  "start_at": "2026-12-21 15:30:00+00",
+  "status": "FT",
+  "minute": 90,
+  "round": "Group Stage - 3",
+  "league": {
+   "slug": "qsl-cup",
+   "name": "QSL Cup",
+   "country": "Qatar",
+   "flag": "https://almanacstats.com/media/country/flag/187_320.png"
+  },
+  "home": {
+   "slug": "al-mesaimeer",
+   "name": "Al Mesaimeer",
+   "short": null,
+   "badge": "https://almanacstats.com/media/team/badge/8898_200.png",
+   "score": 2,
+   "flag": "https://almanacstats.com/media/country/flag/187_320.png",
+   "national": false,
+   "ctx": {
+    "position": 18,
+    "points": 0,
+    "group": null,
+    "played": 3,
+    "won": 0,
+    "drawn": 0,
+    "lost": 3,
+    "goals_for": 4,
+    "goals_against": 8
+   }
+  },
+  "away": {
+   "slug": "al-arabi-sc-qatar",
+   "name": "Al-Arabi SC",
+   "short": null,
+   "badge": "https://almanacstats.com/media/team/badge/4875_200.png",
+   "score": 3,
+   "flag": "https://almanacstats.com/media/country/flag/187_320.png",
+   "national": false,
+   "ctx": {
+    "position": 10,
+    "points": 3,
+    "group": null,
+    "played": 2,
+    "won": 1,
+    "drawn": 0,
+    "lost": 1,
+    "goals_for": 3,
+    "goals_against": 4
+   }
+  }
+ }
+}

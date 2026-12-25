@@ -1,0 +1,225 @@
+{
+ "data": {
+  "id": 1,
+  "age": 58,
+  "name": "J. Klopp",
+  "birth": {
+   "date": "1967-06-16",
+   "place": "Stuttgart",
+   "country": "Germany"
+  },
+  "photo": "https://media.api-sports.io/football/coachs/1.png",
+  "career": [
+   {
+    "end": null,
+    "logo": "https://media.api-sports.io/football/teams/25.png",
+    "team": "Germany",
+    "start": "2026-11-01"
+   },
+   {
+    "end": "2024-05-01",
+    "logo": "https://media.api-sports.io/football/teams/40.png",
+    "team": "Liverpool",
+    "start": "2015-10-01"
+   },
+   {
+    "end": "2015-07-01",
+    "logo": "https://media.api-sports.io/football/teams/165.png",
+    "team": "Borussia Dortmund",
+    "start": "2008-07-01"
+   },
+   {
+    "end": "2008-06-01",
+    "logo": "https://media.api-sports.io/football/teams/164.png",
+    "team": "Mainz",
+    "start": "2001-02-01"
+   }
+  ],
+  "height": "191 cm",
+  "lastname": "Klopp",
+  "trophies": [
+   {
+    "place": "Winner",
+    "league": "League Cup",
+    "season": "2023/2024",
+    "country": "England"
+   },
+   {
+    "place": "Winner",
+    "league": "Community Shield",
+    "season": "2022/2023",
+    "country": "England"
+   },
+   {
+    "place": "2nd Place",
+    "league": "Premier League",
+    "season": "2021/2022",
+    "country": "England"
+   },
+   {
+    "place": "Winner",
+    "league": "FA Cup",
+    "season": "2021/2022",
+    "country": "England"
+   },
+   {
+    "place": "Winner",
+    "league": "League Cup",
+    "season": "2021/2022",
+    "country": "England"
+   },
+   {
+    "place": "2nd Place",
+    "league": "UEFA Champions League",
+    "season": "2021/2022",
+    "country": "Europe"
+   },
+   {
+    "place": "2nd Place",
+    "league": "Community Shield",
+    "season": "2020/2021",
+    "country": "England"
+   },
+   {
+    "place": "Winner",
+    "league": "Premier League",
+    "season": "2019/2020",
+    "country": "England"
+   },
+   {
+    "place": "2nd Place",
+    "league": "Community Shield",
+    "season": "2019/2020",
+    "country": "England"
+   },
+   {
+    "place": "Winner",
+    "league": "UEFA Super Cup",
+    "season": "2019/2020",
+    "country": "Europe"
+   },
+   {
+    "place": "Winner",
+    "league": "FIFA Intercontinental Cup",
+    "season": "2019 Qatar",
+    "country": "World"
+   },
+   {
+    "place": "2nd Place",
+    "league": "Premier League",
+    "season": "2018/2019",
+    "country": "England"
+   },
+   {
+    "place": "Winner",
+    "league": "UEFA Champions League",
+    "season": "2018/2019",
+    "country": "Europe"
+   },
+   {
+    "place": "2nd Place",
+    "league": "UEFA Champions League",
+    "season": "2017/2018",
+    "country": "Europe"
+   },
+   {
+    "place": "2nd Place",
+    "league": "Audi Cup",
+    "season": "2017",
+    "country": "World"
+   },
+   {
+    "place": "Winner",
+    "league": "Premier League Asia Trophy",
+    "season": "2017",
+    "country": "World"
+   },
+   {
+    "place": "2nd Place",
+    "league": "League Cup",
+    "season": "2015/2016",
+    "country": "England"
+   },
+   {
+    "place": "2nd Place",
+    "league": "UEFA Europa League",
+    "season": "2015/2016",
+    "country": "Europe"
+   },
+   {
+    "place": "2nd Place",
+    "league": "DFB Pokal",
+    "season": "2014/2015",
+    "country": "Germany"
+   },
+   {
+    "place": "Winner",
+    "league": "Super Cup",
+    "season": "2014/2015",
+    "country": "Germany"
+   },
+   {
+    "place": "2nd Place",
+    "league": "Bundesliga",
+    "season": "2013/2014",
+    "country": "Germany"
+   },
+   {
+    "place": "2nd Place",
+    "league": "DFB Pokal",
+    "season": "2013/2014",
+    "country": "Germany"
+   },
+   {
+    "place": "Winner",
+    "league": "Super Cup",
+    "season": "2013/2014",
+    "country": "Germany"
+   },
+   {
+    "place": "2nd Place",
+    "league": "Bundesliga",
+    "season": "2012/2013",
+    "country": "Germany"
+   },
+   {
+    "place": "2nd Place",
+    "league": "Super Cup",
+    "season": "2012/2013",
+    "country": "Germany"
+   },
+   {
+    "place": "2nd Place",
+    "league": "UEFA Champions League",
+    "season": "2012/2013",
+    "country": "Europe"
+   },
+   {
+    "place": "Winner",
+    "league": "Bundesliga",
+    "season": "2011/2012",
+    "country": "Germany"
+   },
+   {
+    "place": "Winner",
+    "league": "DFB Pokal",
+    "season": "2011/2012",
+    "country": "Germany"
+   },
+   {
+    "place": "2nd Place",
+    "league": "Super Cup",
+    "season": "2011/2012",
+    "country": "Germany"
+   },
+   {
+    "place": "Winner",
+    "league": "Bundesliga",
+    "season": "2010/2011",
+    "country": "Germany"
+   }
+  ],
+  "firstname": "Jürgen Norbert",
+  "nationality": "Germany"
+ }
+}

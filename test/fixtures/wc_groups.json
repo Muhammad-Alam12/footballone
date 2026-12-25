@@ -1,0 +1,741 @@
+{
+ "data": [
+  {
+   "group": "A",
+   "rows": [
+    {
+     "slug": "mexico",
+     "name": "Mexico",
+     "flag": "https://almanacstats.com/media/country/flag/143_320.png",
+     "played": 3,
+     "won": 3,
+     "drawn": 0,
+     "lost": 0,
+     "gf": 6,
+     "ga": 0,
+     "points": 9,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "south-africa",
+     "name": "South Africa",
+     "flag": "https://almanacstats.com/media/country/flag/247_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 2,
+     "ga": 3,
+     "points": 4,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "czech-republic",
+     "name": "Czech Republic",
+     "flag": "https://almanacstats.com/media/country/flag/59_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 2,
+     "ga": 6,
+     "points": 1,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "B",
+   "rows": [
+    {
+     "slug": "switzerland",
+     "name": "Switzerland",
+     "flag": "https://almanacstats.com/media/country/flag/42_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 7,
+     "ga": 3,
+     "points": 7,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "canada",
+     "name": "Canada",
+     "flag": "https://almanacstats.com/media/country/flag/40_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 8,
+     "ga": 3,
+     "points": 4,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "qatar",
+     "name": "Qatar",
+     "flag": "https://almanacstats.com/media/country/flag/187_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 2,
+     "ga": 10,
+     "points": 1,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "C",
+   "rows": [
+    {
+     "slug": "brazil",
+     "name": "Brazil",
+     "flag": "https://almanacstats.com/media/country/flag/33_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 7,
+     "ga": 1,
+     "points": 7,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "morocco",
+     "name": "Morocco",
+     "flag": "https://almanacstats.com/media/country/flag/138_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 6,
+     "ga": 3,
+     "points": 7,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "haiti",
+     "name": "Haiti",
+     "flag": "https://almanacstats.com/media/country/flag/101_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 2,
+     "ga": 8,
+     "points": 0,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "D",
+   "rows": [
+    {
+     "slug": "usa",
+     "name": "USA",
+     "flag": "https://almanacstats.com/media/country/flag/235_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 8,
+     "ga": 4,
+     "points": 6,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "australia",
+     "name": "Australia",
+     "flag": "https://almanacstats.com/media/country/flag/15_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 2,
+     "ga": 2,
+     "points": 4,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "turkiye",
+     "name": "Türkiye",
+     "flag": "https://almanacstats.com/media/country/flag/227_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 3,
+     "ga": 5,
+     "points": 3,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "E",
+   "rows": [
+    {
+     "slug": "germany",
+     "name": "Germany",
+     "flag": "https://almanacstats.com/media/country/flag/60_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 10,
+     "ga": 4,
+     "points": 6,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "ivory-coast",
+     "name": "Ivory Coast",
+     "flag": "https://almanacstats.com/media/country/flag/45_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 4,
+     "ga": 2,
+     "points": 6,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "curacao",
+     "name": "Curaçao",
+     "flag": "https://almanacstats.com/media/country/flag/55_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 1,
+     "ga": 9,
+     "points": 1,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "F",
+   "rows": [
+    {
+     "slug": "netherlands",
+     "name": "Netherlands",
+     "flag": "https://almanacstats.com/media/country/flag/167_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 10,
+     "ga": 4,
+     "points": 7,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "japan",
+     "name": "Japan",
+     "flag": "https://almanacstats.com/media/country/flag/116_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 2,
+     "lost": 0,
+     "gf": 7,
+     "ga": 3,
+     "points": 5,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "tunisia",
+     "name": "Tunisia",
+     "flag": "https://almanacstats.com/media/country/flag/226_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 2,
+     "ga": 12,
+     "points": 0,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "G",
+   "rows": [
+    {
+     "slug": "belgium",
+     "name": "Belgium",
+     "flag": "https://almanacstats.com/media/country/flag/19_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 2,
+     "lost": 0,
+     "gf": 6,
+     "ga": 2,
+     "points": 5,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "egypt",
+     "name": "Egypt",
+     "flag": "https://almanacstats.com/media/country/flag/67_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 2,
+     "lost": 0,
+     "gf": 5,
+     "ga": 3,
+     "points": 5,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "new-zealand",
+     "name": "New Zealand",
+     "flag": "https://almanacstats.com/media/country/flag/171_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 4,
+     "ga": 10,
+     "points": 1,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "H",
+   "rows": [
+    {
+     "slug": "spain",
+     "name": "Spain",
+     "flag": "https://almanacstats.com/media/country/flag/70_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 5,
+     "ga": 0,
+     "points": 7,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "cape-verde",
+     "name": "Cape Verde Islands",
+     "flag": "https://almanacstats.com/media/country/flag/52_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 3,
+     "lost": 0,
+     "gf": 2,
+     "ga": 2,
+     "points": 3,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "saudi-arabia",
+     "name": "Saudi Arabia",
+     "flag": "https://almanacstats.com/media/country/flag/192_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 2,
+     "lost": 1,
+     "gf": 1,
+     "ga": 5,
+     "points": 2,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "I",
+   "rows": [
+    {
+     "slug": "france",
+     "name": "France",
+     "flag": "https://almanacstats.com/media/country/flag/76_320.png",
+     "played": 3,
+     "won": 3,
+     "drawn": 0,
+     "lost": 0,
+     "gf": 10,
+     "ga": 2,
+     "points": 9,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "norway",
+     "name": "Norway",
+     "flag": "https://almanacstats.com/media/country/flag/168_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 8,
+     "ga": 7,
+     "points": 6,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "iraq",
+     "name": "Iraq",
+     "flag": "https://almanacstats.com/media/country/flag/109_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 1,
+     "ga": 12,
+     "points": 0,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "J",
+   "rows": [
+    {
+     "slug": "argentina",
+     "name": "Argentina",
+     "flag": "https://almanacstats.com/media/country/flag/9_320.png",
+     "played": 3,
+     "won": 3,
+     "drawn": 0,
+     "lost": 0,
+     "gf": 8,
+     "ga": 1,
+     "points": 9,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "austria",
+     "name": "Austria",
+     "flag": "https://almanacstats.com/media/country/flag/16_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 6,
+     "ga": 6,
+     "points": 4,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "jordan",
+     "name": "Jordan",
+     "flag": "https://almanacstats.com/media/country/flag/115_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 3,
+     "ga": 8,
+     "points": 0,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "K",
+   "rows": [
+    {
+     "slug": "colombia",
+     "name": "Colombia",
+     "flag": "https://almanacstats.com/media/country/flag/50_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 4,
+     "ga": 1,
+     "points": 7,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "portugal",
+     "name": "Portugal",
+     "flag": "https://almanacstats.com/media/country/flag/183_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 2,
+     "lost": 0,
+     "gf": 6,
+     "ga": 1,
+     "points": 5,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "uzbekistan",
+     "name": "Uzbekistan",
+     "flag": "https://almanacstats.com/media/country/flag/236_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 2,
+     "ga": 11,
+     "points": 0,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "L",
+   "rows": [
+    {
+     "slug": "england",
+     "name": "England",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 6,
+     "ga": 2,
+     "points": 7,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "croatia",
+     "name": "Croatia",
+     "flag": "https://almanacstats.com/media/country/flag/100_320.png",
+     "played": 3,
+     "won": 2,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 5,
+     "ga": 5,
+     "points": 6,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "panama",
+     "name": "Panama",
+     "flag": "https://almanacstats.com/media/country/flag/174_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 0,
+     "ga": 4,
+     "points": 0,
+     "adv": null,
+     "title": null
+    }
+   ]
+  },
+  {
+   "group": "—",
+   "rows": [
+    {
+     "slug": "congo-dr",
+     "name": "Congo DR",
+     "flag": "https://almanacstats.com/media/country/flag/47_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 4,
+     "ga": 3,
+     "points": 4,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "sweden",
+     "name": "Sweden",
+     "flag": "https://almanacstats.com/media/country/flag/211_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 7,
+     "ga": 7,
+     "points": 4,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "ghana",
+     "name": "Ghana",
+     "flag": "https://almanacstats.com/media/country/flag/83_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 2,
+     "ga": 2,
+     "points": 4,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "ecuador",
+     "name": "Ecuador",
+     "flag": "https://almanacstats.com/media/country/flag/66_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 2,
+     "ga": 2,
+     "points": 4,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "bosnia-herzegovina",
+     "name": "Bosnia & Herzegovina",
+     "flag": "https://almanacstats.com/media/country/flag/27_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 5,
+     "ga": 6,
+     "points": 4,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "algeria",
+     "name": "Algeria",
+     "flag": "https://almanacstats.com/media/country/flag/65_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 5,
+     "ga": 7,
+     "points": 4,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "paraguay",
+     "name": "Paraguay",
+     "flag": "https://almanacstats.com/media/country/flag/184_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 2,
+     "ga": 4,
+     "points": 4,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "senegal",
+     "name": "Senegal",
+     "flag": "https://almanacstats.com/media/country/flag/194_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 8,
+     "ga": 6,
+     "points": 3,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "iran",
+     "name": "Iran",
+     "flag": "https://almanacstats.com/media/country/flag/108_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 3,
+     "lost": 0,
+     "gf": 3,
+     "ga": 3,
+     "points": 3,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "south-korea",
+     "name": "South Korea",
+     "flag": "https://almanacstats.com/media/country/flag/123_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 2,
+     "ga": 3,
+     "points": 3,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "scotland",
+     "name": "Scotland",
+     "flag": "https://almanacstats.com/media/country/flag/253_320.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 1,
+     "ga": 4,
+     "points": 3,
+     "adv": null,
+     "title": null
+    },
+    {
+     "slug": "uruguay",
+     "name": "Uruguay",
+     "flag": "https://almanacstats.com/media/country/flag/234_320.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 2,
+     "lost": 1,
+     "gf": 3,
+     "ga": 4,
+     "points": 2,
+     "adv": null,
+     "title": null
+    }
+   ]
+  }
+ ]
+}

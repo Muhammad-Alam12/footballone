@@ -1,0 +1,461 @@
+{
+ "data": {
+  "form_home": [
+   {
+    "mid": 501163,
+    "start_at": "2026-12-19 17:30:00+00",
+    "home": {
+     "slug": "liverpool-football-club",
+     "name": "Liverpool Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/389_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 499891,
+    "start_at": "2026-12-14 20:00:00+00",
+    "home": {
+     "slug": "hull-city",
+     "name": "Hull City",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/381_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 497048,
+    "start_at": "2026-12-06 16:30:00+00",
+    "home": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "arsenal-football-club",
+     "name": "Arsenal Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/72_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 494959,
+    "start_at": "2026-12-03 20:00:00+00",
+    "home": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "fulham-football-club",
+     "name": "Fulham Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/787_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 493855,
+    "start_at": "2026-11-29 14:05:00+00",
+    "home": {
+     "slug": "sunderland-association-football-club",
+     "name": "Sunderland Association Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/364_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 489612,
+    "start_at": "2026-11-21 15:00:00+00",
+    "home": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "ipswich-town",
+     "name": "Ipswich Town",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/676_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 483330,
+    "start_at": "2026-11-07 12:30:00+00",
+    "home": {
+     "slug": "leeds-united-association-football-club",
+     "name": "Leeds United Association Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/489_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 480426,
+    "start_at": "2026-10-31 17:30:00+00",
+    "home": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "crystal-palace-football-club",
+     "name": "Crystal Palace Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/767_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   }
+  ],
+  "form_away": [
+   {
+    "mid": 500892,
+    "start_at": "2026-12-19 15:00:00+00",
+    "home": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "coventry",
+     "name": "Coventry",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/6617_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 500039,
+    "start_at": "2026-12-16 20:00:00+00",
+    "home": {
+     "slug": "liverpool-football-club",
+     "name": "Liverpool Football Club",
+     "score": 4,
+     "badge": "https://almanacstats.com/media/team/badge/389_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 499394,
+    "start_at": "2026-12-13 14:00:00+00",
+    "home": {
+     "slug": "arsenal-football-club",
+     "name": "Arsenal Football Club",
+     "score": 4,
+     "badge": "https://almanacstats.com/media/team/badge/72_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 497843,
+    "start_at": "2026-12-10 20:00:00+00",
+    "home": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "plzen",
+     "name": "Plzen",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/791_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/59_320.png"
+    }
+   },
+   {
+    "mid": 495866,
+    "start_at": "2026-12-05 15:00:00+00",
+    "home": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "hull-city",
+     "name": "Hull City",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/381_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 494785,
+    "start_at": "2026-12-02 20:15:00+00",
+    "home": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "brighton-and-hove-albion-football-club",
+     "name": "Brighton and Hove Albion Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/118_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 493854,
+    "start_at": "2026-11-29 14:05:00+00",
+    "home": {
+     "slug": "fulham-football-club",
+     "name": "Fulham Football Club",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/787_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 491799,
+    "start_at": "2026-11-26 17:45:00+00",
+    "home": {
+     "slug": "real-club-celta-de-vigo-s-a-d",
+     "name": "Real Club Celta de Vigo S. A. D.",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/790_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/70_320.png"
+    },
+    "away": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   }
+  ],
+  "h2h": [
+   {
+    "mid": 73107,
+    "start_at": "2026-01-07 19:30:00+00",
+    "home": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 72934,
+    "start_at": "2025-08-30 14:00:00+00",
+    "home": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 375085,
+    "start_at": "2025-03-09 14:00:00+00",
+    "home": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 2,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 374947,
+    "start_at": "2024-12-05 20:15:00+00",
+    "home": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 0,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   },
+   {
+    "mid": 363682,
+    "start_at": "2023-12-31 14:00:00+00",
+    "home": {
+     "slug": "tottenham-hotspur-football-club",
+     "name": "Tottenham Hotspur Football Club",
+     "score": 3,
+     "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    },
+    "away": {
+     "slug": "association-football-club-bournemouth",
+     "name": "Association Football Club Bournemouth",
+     "score": 1,
+     "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+     "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+    }
+   }
+  ],
+  "lineup_home": [],
+  "lineup_away": [],
+  "events": [],
+  "team_stats": null,
+  "lineups": null,
+  "prediction": null,
+  "injuries": [],
+  "h2h_official": [],
+  "odds": null,
+  "odds_pre": null,
+  "venue": {
+   "city": "London",
+   "name": "Tottenham Hotspur Stadium",
+   "slug": null
+  },
+  "referee": "Samuel Barrott",
+  "periods": {
+   "ht": null,
+   "et": null,
+   "pen": null
+  },
+  "id": "11b68a80-adfd-4104-9c01-2962895ed6fe",
+  "mid": 502549,
+  "start_at": "2026-12-26 15:00:00+00",
+  "status": "NS",
+  "minute": null,
+  "round": "Regular Season - 17",
+  "league": {
+   "slug": "premier-league",
+   "name": "premier-league",
+   "country": "England",
+   "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+  },
+  "home": {
+   "slug": "tottenham-hotspur-football-club",
+   "name": "Tottenham Hotspur Football Club",
+   "short": null,
+   "badge": "https://almanacstats.com/media/team/badge/175_200.png",
+   "score": null,
+   "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+   "national": false,
+   "ctx": {
+    "position": 12,
+    "points": 20,
+    "group": "premier-league",
+    "played": 16,
+    "won": 5,
+    "drawn": 5,
+    "lost": 6,
+    "goals_for": 17,
+    "goals_against": 17
+   }
+  },
+  "away": {
+   "slug": "association-football-club-bournemouth",
+   "name": "Association Football Club Bournemouth",
+   "short": null,
+   "badge": "https://almanacstats.com/media/team/badge/812_200.png",
+   "score": null,
+   "flag": "https://almanacstats.com/media/country/flag/252_320.png",
+   "national": false,
+   "ctx": {
+    "position": 11,
+    "points": 23,
+    "group": "premier-league",
+    "played": 16,
+    "won": 6,
+    "drawn": 5,
+    "lost": 5,
+    "goals_for": 22,
+    "goals_against": 22
+   }
+  }
+ }
+}

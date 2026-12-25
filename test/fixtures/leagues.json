@@ -1,0 +1,356 @@
+{
+ "data": [
+  {
+   "id": "4145ecca-a469-44bc-b27b-ecb34d06e0a0",
+   "slug": "laliga",
+   "name": "laliga",
+   "country": "Spain",
+   "badge": "https://almanacstats.com/media/league/badge/28_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/70_320.png"
+  },
+  {
+   "id": "3e6cab3c-f19d-4e60-b22f-2c8ff4fe5175",
+   "slug": "premier-league",
+   "name": "premier-league",
+   "country": "England",
+   "badge": "https://almanacstats.com/media/league/badge/34_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/252_320.png"
+  },
+  {
+   "id": "add259f3-da08-4470-a9f8-5d4b9e5df1e5",
+   "slug": "uefa-champions-league",
+   "name": "uefa-champions-league",
+   "country": null,
+   "badge": "https://almanacstats.com/media/league/badge/17_200.png",
+   "flag": null
+  },
+  {
+   "id": "14eac6b6-aedf-4e64-92fa-51249600d295",
+   "slug": "world-cup",
+   "name": "world-cup",
+   "country": null,
+   "badge": "https://almanacstats.com/media/league/badge/31_200.png",
+   "flag": null
+  },
+  {
+   "id": "35ccc88d-188c-49f2-b7fa-7acdffb3ff7a",
+   "slug": "1a-divisao-women",
+   "name": "1a Divisão - Women",
+   "country": "Portugal",
+   "badge": "https://almanacstats.com/media/league/badge/907_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/183_320.png"
+  },
+  {
+   "id": "be7fa0e1-e009-4f31-a285-3ee386708e1d",
+   "slug": "1a-divisio",
+   "name": "1a Divisió",
+   "country": "Andorra",
+   "badge": "https://almanacstats.com/media/league/badge/566_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/7_320.png"
+  },
+  {
+   "id": "8d0b0f6d-b37f-4647-ac71-ca3dcda40110",
+   "slug": "1-deild-iceland",
+   "name": "1. Deild",
+   "country": "Iceland",
+   "badge": "https://almanacstats.com/media/league/badge/117_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/110_320.png"
+  },
+  {
+   "id": "9c458019-6f09-44ab-83f6-d4e516046c15",
+   "slug": "1-deild-faroe-islands",
+   "name": "1. Deild",
+   "country": "Faroe Islands",
+   "badge": "https://almanacstats.com/media/league/badge/1080_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/77_320.png"
+  },
+  {
+   "id": "7228b1b3-d858-4846-a36e-7092b0d66bd8",
+   "slug": "1-division-kazakhstan",
+   "name": "1. Division",
+   "country": "Kazakhstan",
+   "badge": "https://almanacstats.com/media/league/badge/456_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/117_320.png"
+  },
+  {
+   "id": "07a6f607-56f7-4807-9ca7-95ad23e83bd2",
+   "slug": "1-division-belarus",
+   "name": "1. Division",
+   "country": "Belarus",
+   "badge": "https://almanacstats.com/media/league/badge/139_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/29_320.png"
+  },
+  {
+   "id": "e47424e5-f1e7-44a9-b315-8e0011cac911",
+   "slug": "1-division-cyprus",
+   "name": "1. Division",
+   "country": "Cyprus",
+   "badge": "https://almanacstats.com/media/league/badge/640_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/58_320.png"
+  },
+  {
+   "id": "663b4c8b-f5db-4efd-83dc-bc92775c43c1",
+   "slug": "1-division-norway",
+   "name": "1. Division",
+   "country": "Norway",
+   "badge": "https://almanacstats.com/media/league/badge/206_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/168_320.png"
+  },
+  {
+   "id": "fd735bd1-7c5a-40b6-bf6e-b1a8cc41d1b2",
+   "slug": "1-division-denmark",
+   "name": "1. Division",
+   "country": "Denmark",
+   "badge": "https://almanacstats.com/media/league/badge/507_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/63_320.png"
+  },
+  {
+   "id": "5ccd2708-5375-43fe-a5fd-06181208915e",
+   "slug": "1-division-women",
+   "name": "1. Division Women",
+   "country": "Norway",
+   "badge": "https://almanacstats.com/media/league/badge/409_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/168_320.png"
+  },
+  {
+   "id": "6a30a91a-3e77-4a67-bc86-f4ccdad5a28b",
+   "slug": "1-lig",
+   "name": "1. Lig",
+   "country": "Türkiye",
+   "badge": "https://almanacstats.com/media/league/badge/573_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/227_320.png"
+  },
+  {
+   "id": "798427ea-6345-4478-9f20-7b307c51c917",
+   "slug": "1-liga",
+   "name": "1. Liga",
+   "country": "Latvia",
+   "badge": "https://almanacstats.com/media/league/badge/426_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/135_320.png"
+  },
+  {
+   "id": "2d333c7b-0053-4d9c-8550-c89f26b25603",
+   "slug": "1-liga-classic-group-1",
+   "name": "1. Liga Classic - Group 1",
+   "country": "Switzerland",
+   "badge": "https://almanacstats.com/media/league/badge/702_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/42_320.png"
+  },
+  {
+   "id": "93a2d72e-e53c-451d-a1f3-bb7c4724561f",
+   "slug": "1-liga-classic-group-2",
+   "name": "1. Liga Classic - Group 2",
+   "country": "Switzerland",
+   "badge": "https://almanacstats.com/media/league/badge/703_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/42_320.png"
+  },
+  {
+   "id": "4c8879cf-925a-4e35-b275-7020e2af5e8e",
+   "slug": "1-liga-classic-group-3",
+   "name": "1. Liga Classic - Group 3",
+   "country": "Switzerland",
+   "badge": "https://almanacstats.com/media/league/badge/705_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/42_320.png"
+  },
+  {
+   "id": "6f05eccd-439a-428f-8df4-37f0a391d54e",
+   "slug": "1-liga-classic-play-offs",
+   "name": "1. Liga Classic - Play-offs",
+   "country": "Switzerland",
+   "badge": "https://almanacstats.com/media/league/badge/156_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/42_320.png"
+  },
+  {
+   "id": "a3839611-565e-4df8-89e5-29797ac95e6a",
+   "slug": "1-liga-promotion",
+   "name": "1. Liga Promotion",
+   "country": "Switzerland",
+   "badge": "https://almanacstats.com/media/league/badge/663_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/42_320.png"
+  },
+  {
+   "id": "76f6deb5-1933-4e6a-a64d-2956f7f1e743",
+   "slug": "1-liga-u19",
+   "name": "1. Liga U19",
+   "country": "Czechia",
+   "badge": "https://almanacstats.com/media/league/badge/564_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/59_320.png"
+  },
+  {
+   "id": "b631eb87-f8d1-4151-b843-a0ba8eee9ed0",
+   "slug": "1-liga-women",
+   "name": "1. Liga Women",
+   "country": "Czechia",
+   "badge": "https://almanacstats.com/media/league/badge/551_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/59_320.png"
+  },
+  {
+   "id": "8090b55c-2b50-4eff-a601-45c3c81d70ce",
+   "slug": "1-lyga",
+   "name": "1 Lyga",
+   "country": "Lithuania",
+   "badge": "https://almanacstats.com/media/league/badge/96_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/133_320.png"
+  },
+  {
+   "id": "df3235d6-0cf4-4870-a551-f72d72e8837f",
+   "slug": "1-snl",
+   "name": "1. SNL",
+   "country": "Slovenia",
+   "badge": "https://almanacstats.com/media/league/badge/529_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/210_320.png"
+  },
+  {
+   "id": "ffe5dada-408a-4237-acce-b7017569861b",
+   "slug": "1st-division-south-africa",
+   "name": "1st Division",
+   "country": "South Africa",
+   "badge": "https://almanacstats.com/media/league/badge/1405_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/247_320.png"
+  },
+  {
+   "id": "8c71cf5f-95e9-4f11-a7ab-e85b08fa3719",
+   "slug": "1st-division-albania",
+   "name": "1st Division",
+   "country": "Albania",
+   "badge": "https://almanacstats.com/media/league/badge/638_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/6_320.png"
+  },
+  {
+   "id": "128e83f6-a5d5-48f8-b3fe-5b0cbfbd3f74",
+   "slug": "1st-league-fbih",
+   "name": "1st League - FBiH",
+   "country": null,
+   "badge": "https://almanacstats.com/media/league/badge/776_200.png",
+   "flag": null
+  },
+  {
+   "id": "60a94c14-d28c-470c-a9dc-d1abd781b5aa",
+   "slug": "1st-league-rs",
+   "name": "1st League - RS",
+   "country": null,
+   "badge": "https://almanacstats.com/media/league/badge/751_200.png",
+   "flag": null
+  },
+  {
+   "id": "be5c6068-dc6a-4c33-97ea-2b32013bb02a",
+   "slug": "2-bundesliga",
+   "name": "2. Bundesliga",
+   "country": "Germany",
+   "badge": "https://almanacstats.com/media/league/badge/536_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/60_320.png"
+  },
+  {
+   "id": "0dc91b5c-b0a2-42e4-b57f-b05a6ac1bc70",
+   "slug": "2-deild",
+   "name": "2. Deild",
+   "country": "Iceland",
+   "badge": "https://almanacstats.com/media/league/badge/118_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/110_320.png"
+  },
+  {
+   "id": "d77d8503-9573-4088-ab23-17b28baac16d",
+   "slug": "2-division-denmark",
+   "name": "2. Division",
+   "country": "Denmark",
+   "badge": "https://almanacstats.com/media/league/badge/146_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/63_320.png"
+  },
+  {
+   "id": "83d3d953-7949-48bc-8f7c-f974c3ecc1d5",
+   "slug": "2-division-cyprus",
+   "name": "2. Division",
+   "country": "Cyprus",
+   "badge": "https://almanacstats.com/media/league/badge/850_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/58_320.png"
+  },
+  {
+   "id": "b034fcb6-3359-40c9-a6c1-286487d2b269",
+   "slug": "2-division-group-1",
+   "name": "2. Division - Group 1",
+   "country": "Norway",
+   "badge": "https://almanacstats.com/media/league/badge/377_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/168_320.png"
+  },
+  {
+   "id": "2e4ddf58-e7b1-4138-8427-f00feaa9af12",
+   "slug": "2-division-group-2",
+   "name": "2. Division - Group 2",
+   "country": "Norway",
+   "badge": "https://almanacstats.com/media/league/badge/378_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/168_320.png"
+  },
+  {
+   "id": "08b728ba-f2e7-4662-9f58-eb1615d14463",
+   "slug": "2-frauen-bundesliga",
+   "name": "2. Frauen Bundesliga",
+   "country": "Germany",
+   "badge": "https://almanacstats.com/media/league/badge/778_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/60_320.png"
+  },
+  {
+   "id": "f78669b9-30a0-4eb6-b4b1-caf3449d6069",
+   "slug": "2-lig",
+   "name": "2. Lig",
+   "country": "Türkiye",
+   "badge": "https://almanacstats.com/media/league/badge/775_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/227_320.png"
+  },
+  {
+   "id": "25a6611a-9c3d-4b71-9a81-3eb8064f3580",
+   "slug": "2-liga-slovakia",
+   "name": "2. liga",
+   "country": "Slovakia",
+   "badge": "https://almanacstats.com/media/league/badge/559_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/209_320.png"
+  },
+  {
+   "id": "f57af38b-a973-459c-9f59-03a1186ca6cf",
+   "slug": "2-liga-austria",
+   "name": "2. Liga",
+   "country": "Austria",
+   "badge": "https://almanacstats.com/media/league/badge/546_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/16_320.png"
+  },
+  {
+   "id": "9a97c02b-54ed-43e2-936d-97d26dc7bbfc",
+   "slug": "2-snl",
+   "name": "2. SNL",
+   "country": "Slovenia",
+   "badge": "https://almanacstats.com/media/league/badge/535_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/210_320.png"
+  },
+  {
+   "id": "ee627f81-90b0-46e6-acb2-cec618c43d64",
+   "slug": "3-division-cyprus",
+   "name": "3. Division",
+   "country": "Cyprus",
+   "badge": "https://almanacstats.com/media/league/badge/854_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/58_320.png"
+  },
+  {
+   "id": "8c2af007-97db-4daf-a7d5-5c4a0ba27040",
+   "slug": "3-division-denmark",
+   "name": "3. Division",
+   "country": "Denmark",
+   "badge": "https://almanacstats.com/media/league/badge/102_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/63_320.png"
+  },
+  {
+   "id": "495e5638-e1a7-4f47-8570-5ff738ffe3e0",
+   "slug": "3-division-girone-1",
+   "name": "3. Division - Girone 1",
+   "country": "Norway",
+   "badge": "https://almanacstats.com/media/league/badge/135_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/168_320.png"
+  },
+  {
+   "id": "dd42edcc-ff32-4878-90ff-b8896d83a6f0",
+   "slug": "3-division-girone-2",
+   "name": "3. Division - Girone 2",
+   "country": "Norway",
+   "badge": "https://almanacstats.com/media/league/badge/330_200.png",
+   "flag": "https://almanacstats.com/media/country/flag/168_320.png"
+  }
+ ]
+}

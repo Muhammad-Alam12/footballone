@@ -1,0 +1,94 @@
+{
+ "data": [
+  {
+   "id": "69d867d6-9649-4514-963b-0edee71e2601",
+   "slug": "erling-haaland",
+   "name": "Erling Haaland",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/71510_200.jpg",
+   "market_value_eur": 200000000,
+   "as_of": "2026-06-03"
+  },
+  {
+   "id": "2c52b23b-1fc1-4a09-b848-319f783e6f4e",
+   "slug": "lamine-yamal",
+   "name": "Lamine Yamal",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/40642_200.jpg",
+   "market_value_eur": 200000000,
+   "as_of": "2026-06-05"
+  },
+  {
+   "id": "3b5574f3-aa33-45a9-957b-b99cb3c21511",
+   "slug": "kylian-mbappe",
+   "name": "Kylian Mbappé",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/21046_200.jpg",
+   "market_value_eur": 180000000,
+   "as_of": "2026-06-05"
+  },
+  {
+   "id": "5437c979-0aad-48fa-8a0d-fe314554d9f6",
+   "slug": "michael-olise",
+   "name": "Michael Olise",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/30165_200.jpg",
+   "market_value_eur": 150000000,
+   "as_of": "2026-05-27"
+  },
+  {
+   "id": "3cde2a0b-fbc2-4a61-be5b-0c5e177c4a84",
+   "slug": "pedri",
+   "name": "Pedri",
+   "position": "Midfield",
+   "photo": "https://almanacstats.com/media/player/photo/34478_200.jpg",
+   "market_value_eur": 150000000,
+   "as_of": "2026-06-05"
+  },
+  {
+   "id": "938f6c77-2a6b-47c8-a595-f7a4f8b06a49",
+   "slug": "joao-neves",
+   "name": "João Neves",
+   "position": "Midfield",
+   "photo": "https://almanacstats.com/media/player/photo/34087_200.jpg",
+   "market_value_eur": 140000000,
+   "as_of": "2026-06-01"
+  },
+  {
+   "id": "f7afe214-2125-4515-b02a-f5a4e8cb643f",
+   "slug": "vinicius-junior",
+   "name": "Vinicius Junior",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/67537_200.jpg",
+   "market_value_eur": 140000000,
+   "as_of": "2026-06-05"
+  },
+  {
+   "id": "7a02c826-4808-4c74-9e78-04913b6c564c",
+   "slug": "khvicha-kvaratskhelia",
+   "name": "Khvicha Kvaratskhelia",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/68307_200.jpg",
+   "market_value_eur": 140000000,
+   "as_of": "2026-06-01"
+  },
+  {
+   "id": "bb8ac304-69fe-451d-83e3-7473e416c46a",
+   "slug": "jude-bellingham",
+   "name": "Jude Bellingham",
+   "position": "Midfield",
+   "photo": "https://almanacstats.com/media/player/photo/30771_200.jpg",
+   "market_value_eur": 130000000,
+   "as_of": "2026-06-05"
+  },
+  {
+   "id": "79861488-9a56-43e1-8393-90026540dabb",
+   "slug": "desire-doue",
+   "name": "Désiré Doué",
+   "position": "Attack",
+   "photo": "https://almanacstats.com/media/player/photo/68305_200.jpg",
+   "market_value_eur": 120000000,
+   "as_of": "2026-06-01"
+  }
+ ]
+}

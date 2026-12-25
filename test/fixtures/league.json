@@ -1,0 +1,30 @@
+{
+ "data": {
+  "id": "3e6cab3c-f19d-4e60-b22f-2c8ff4fe5175",
+  "slug": "premier-league",
+  "name": "premier-league",
+  "short_code": null,
+  "type": "domestic_league",
+  "tier": null,
+  "founded": null,
+  "sport": "soccer",
+  "country": {
+   "iso2": "XE",
+   "name": "England"
+  },
+  "logo": null,
+  "badge": "https://almanacstats.com/media/league/badge/34_200.png",
+  "banner": null,
+  "external_ids": {
+   "api_sports": "39",
+   "transfermarkt": "GB1"
+  },
+  "updated_at": "2026-05-28T12:09:00.489Z",
+  "champions": [],
+  "seo_keep": [
+   "en",
+   "pt-br",
+   "tr"
+  ]
+ }
+}

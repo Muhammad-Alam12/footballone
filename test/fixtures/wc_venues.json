@@ -1,0 +1,68 @@
+{
+ "data": [
+  {
+   "slug": "mercedes-benz-stadium",
+   "name": "Mercedes-Benz Stadium",
+   "city": "Atlanta, Georgia",
+   "flag": "https://almanacstats.com/media/country/flag/235_320.png",
+   "country": "United States",
+   "matches": 8
+  },
+  {
+   "slug": "bc-place",
+   "name": "BC Place",
+   "city": "Vancouver, British Columbia",
+   "flag": "https://almanacstats.com/media/country/flag/40_320.png",
+   "country": "Canada",
+   "matches": 7
+  },
+  {
+   "slug": "gillette-stadium",
+   "name": "Gillette Stadium",
+   "city": "Foxborough, Massachusetts",
+   "flag": "https://almanacstats.com/media/country/flag/235_320.png",
+   "country": "United States",
+   "matches": 7
+  },
+  {
+   "slug": "bmo-field",
+   "name": "BMO Field",
+   "city": "Toronto, Ontario",
+   "flag": "https://almanacstats.com/media/country/flag/40_320.png",
+   "country": "Canada",
+   "matches": 6
+  },
+  {
+   "slug": "lumen-field",
+   "name": "Lumen Field",
+   "city": "Seattle, Washington",
+   "flag": "https://almanacstats.com/media/country/flag/235_320.png",
+   "country": "United States",
+   "matches": 6
+  },
+  {
+   "slug": "estadio-akron",
+   "name": "Estadio AKRON",
+   "city": "Zapopan",
+   "flag": "https://almanacstats.com/media/country/flag/143_320.png",
+   "country": "Mexico",
+   "matches": 4
+  },
+  {
+   "slug": "estadio-azteca",
+   "name": "Estadio Azteca",
+   "city": "D.F.",
+   "flag": "https://almanacstats.com/media/country/flag/143_320.png",
+   "country": "Mexico",
+   "matches": 4
+  },
+  {
+   "slug": "estadio-bbva",
+   "name": "Estadio BBVA",
+   "city": "Guadalupe",
+   "flag": "https://almanacstats.com/media/country/flag/143_320.png",
+   "country": "Mexico",
+   "matches": 4
+  }
+ ]
+}
