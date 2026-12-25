@@ -192,7 +192,7 @@ class _PlayerBody extends StatelessWidget {
         ],
         if (careerTiles.isNotEmpty) ...[const SectionHeader('Career totals'), _NumberGrid(items: careerTiles)],
         if (p.seasons.isNotEmpty) ...[
-          const SectionHeader('This season'),
+          const SectionHeader('Latest season'),
           Card(
             child: Column(
               children: [

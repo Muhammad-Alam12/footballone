@@ -311,7 +311,9 @@ class PlayerProfile {
       career: j['career'] is Map ? CareerTotals.fromJson(asMap(j['career'])) : null,
       stats: stats,
       radar: radar,
-      form: listOf(j['form'], PlayerAppearance.fromJson),
+      // The API lists form oldest first; the screen shows the latest games.
+      form: listOf(j['form'], PlayerAppearance.fromJson)
+        ..sort((a, b) => (b.date ?? DateTime(1900)).compareTo(a.date ?? DateTime(1900))),
       currentClub: club.isNotEmpty ? TeamRef.fromJson(club) : teams.where((t) => !t.national).firstOrNull,
     );
   }

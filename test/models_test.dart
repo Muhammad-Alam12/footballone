@@ -210,8 +210,12 @@ void main() {
       expect(p.radar.length, 6);
       expect(p.stats['goals_p90'], closeTo(0.45, 0.001));
       expect(p.stats['tackles_p90'], 1);
-      expect(p.form.first.rating, 7);
-      expect(p.form.first.home.score, 2);
+      // The API lists form oldest first; the model keeps the newest first.
+      for (var i = 1; i < p.form.length; i++) {
+        expect(p.form[i - 1].date!.isBefore(p.form[i].date!), isFalse);
+      }
+      expect(p.form.last.rating, 7);
+      expect(p.form.last.home.score, 2);
       expect(p.currentClub?.slug, 'chelsea-football-club');
     });
 

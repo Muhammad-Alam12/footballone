@@ -180,6 +180,14 @@ class MatchSummary {
   bool get isUpcoming => phase == MatchPhase.upcoming;
   bool get hasScore => home.score != null && away.score != null;
 
+  /// A "not started" match whose kick-off was hours ago: the source never
+  /// updated it (abandoned, postponed without notice). Not shown as upcoming.
+  bool isStaleUpcoming({DateTime? now}) {
+    final start = startAt;
+    if (!isUpcoming || start == null) return false;
+    return start.isBefore((now ?? DateTime.now()).subtract(const Duration(hours: 3)));
+  }
+
   /// "W", "D" or "L" from the point of view of [teamSlug].
   String? resultFor(String teamSlug) {
     if (!hasScore || !isFinished) return null;

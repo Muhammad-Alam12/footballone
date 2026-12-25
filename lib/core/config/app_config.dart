@@ -7,7 +7,7 @@ class AppConfig {
   AppConfig._();
 
   static const String appName = 'GoalPulse';
-  static const String appVersion = '1.0.0';
+  static const String appVersion = '1.0.1';
 
   /// Base URL of the AlmanacStats public API (no key required).
   static const String baseUrl = 'https://api.almanacstats.com';
@@ -30,8 +30,16 @@ class AppConfig {
 class CacheTtl {
   CacheTtl._();
 
-  static const Duration live = Duration(seconds: 30);
+  /// Shorter than [AppConfig.liveRefreshInterval] so every auto-refresh tick
+  /// reaches the server instead of re-reading the previous answer.
+  static const Duration live = Duration(seconds: 20);
+
+  /// Today's lists (kick-offs move from Upcoming to Live to Finished).
+  static const Duration today = Duration(seconds: 60);
   static const Duration fixtures = Duration(minutes: 5);
+
+  /// Player pages carry recent form and season numbers.
+  static const Duration playerProfile = Duration(hours: 2);
   static const Duration standings = Duration(minutes: 30);
   static const Duration profiles = Duration(hours: 24);
 

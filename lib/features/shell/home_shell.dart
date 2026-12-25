@@ -77,7 +77,7 @@ class OfflineBanner extends StatelessWidget {
           SizedBox(width: 8),
           Expanded(
             child: Text(
-              'Offline · showing saved data',
+              'Showing saved data · can\'t reach the server right now',
               style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 12),
             ),
           ),

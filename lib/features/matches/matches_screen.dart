@@ -10,6 +10,7 @@ import '../../core/widgets/common.dart';
 import '../../core/widgets/live_refresher.dart';
 import '../../core/widgets/net_image.dart';
 import '../../core/widgets/state_views.dart';
+import '../../core/widgets/updated_label.dart';
 import '../../data/models/match.dart';
 import '../../data/repository/football_repository.dart';
 import 'matches_providers.dart';
@@ -22,15 +23,20 @@ class MatchesScreen extends ConsumerStatefulWidget {
   ConsumerState<MatchesScreen> createState() => _MatchesScreenState();
 }
 
-class _MatchesScreenState extends ConsumerState<MatchesScreen> with SingleTickerProviderStateMixin {
+class _MatchesScreenState extends ConsumerState<MatchesScreen>
+    with SingleTickerProviderStateMixin, WidgetsBindingObserver {
   late final TabController _tabs = TabController(length: 3, vsync: this, initialIndex: 0);
 
   /// Once the user picks a tab or a day we stop choosing one for them.
   bool _userChoseTab = false;
 
+  /// The local day the screen last treated as "today".
+  DateTime _today = Fmt.dateOnly(DateTime.now());
+
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _tabs.addListener(() {
       if (!_tabs.indexIsChanging) setState(() {});
     });
@@ -38,8 +44,25 @@ class _MatchesScreenState extends ConsumerState<MatchesScreen> with SingleTicker
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _tabs.dispose();
     super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed) _rollOverDay();
+  }
+
+  /// Left open overnight, the app kept showing yesterday as "today". When
+  /// the day has changed and the user was on the old today, follow it.
+  void _rollOverDay() {
+    final now = Fmt.dateOnly(DateTime.now());
+    if (now == _today) return;
+    final selected = ref.read(selectedDateProvider);
+    if (selected == _today) ref.read(selectedDateProvider.notifier).state = now;
+    _today = now;
+    if (mounted) setState(() {});
   }
 
   void _selectDate(DateTime date) {
@@ -69,10 +92,13 @@ class _MatchesScreenState extends ConsumerState<MatchesScreen> with SingleTicker
   }
 
   void _tickLive() {
+    _rollOverDay();
     ref.invalidate(liveMatchesProvider);
     final date = ref.read(selectedDateProvider);
     if (Fmt.dateOnly(DateTime.now()) == date) {
+      // Kick-offs leave Upcoming and full-time results enter Finished.
       ref.invalidate(dayMatchesProvider((date: date, scope: MatchScope.upcoming)));
+      ref.invalidate(dayMatchesProvider((date: date, scope: MatchScope.finished)));
     }
   }
 
@@ -323,13 +349,14 @@ class _GroupedMatchList extends ConsumerWidget {
       leagueIndex: index,
     );
     final favTeams = favorites.teamSlugs;
+    final top = Column(mainAxisSize: MainAxisSize.min, children: [const UpdatedLabel(), ?header]);
     return RefreshIndicator(
       onRefresh: onRefresh,
       child: groups.isEmpty
           ? ListView(
               physics: const AlwaysScrollableScrollPhysics(),
               children: [
-                ?header,
+                top,
                 SizedBox(height: 360, child: empty),
                 const AttributionFooter(),
               ],
@@ -339,7 +366,7 @@ class _GroupedMatchList extends ConsumerWidget {
               padding: const EdgeInsets.only(bottom: 8),
               itemCount: groups.length + 2,
               itemBuilder: (context, i) {
-                if (i == 0) return header ?? const SizedBox(height: 4);
+                if (i == 0) return top;
                 if (i == groups.length + 1) return const AttributionFooter();
                 final g = groups[i - 1];
                 return Card(
@@ -409,10 +436,10 @@ class _ScopeTab extends ConsumerWidget {
     final key = (date: date, scope: scope);
     final value = ref.watch(dayMatchesProvider(key));
     Future<void> refresh() async {
-      await ref
-          .read(footballDataSourceProvider)
-          .matches(scope: scope, date: date, force: true)
-          .catchError((_) => <MatchSummary>[]);
+      // Pull-to-refresh skips the cache for the whole day, extra pages included.
+      try {
+        await ref.read(repositoryProvider).dayMatches(date, scope, force: true).drain<void>();
+      } catch (_) {}
       ref.invalidate(dayMatchesProvider(key));
       await ref.read(dayMatchesProvider(key).future).catchError((_) => <MatchSummary>[]);
     }

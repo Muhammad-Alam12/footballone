@@ -3,6 +3,9 @@ import '../../core/error/app_exception.dart';
 import '../../core/network/api_client.dart';
 import '../../core/utils/formatters.dart';
 import '../../core/utils/json.dart';
+import '../../core/utils/seasons.dart';
+import '../../core/utils/time_zone.dart';
+import '../models/common.dart';
 import '../models/league.dart';
 import '../models/match.dart';
 import '../models/match_detail.dart';
@@ -25,6 +28,9 @@ class AlmanacStatsDataSource implements FootballDataSource {
 
   @override
   String get name => 'AlmanacStats';
+
+  /// Largest page `/v1/matches` returns.
+  static const int maxPageSize = 200;
 
   Future<List<T>> _list<T>(
     String path,
@@ -71,14 +77,17 @@ class AlmanacStatsDataSource implements FootballDataSource {
     DateTime? date,
     String? league,
     String? season,
+    String? country,
     int limit = 200,
     bool force = false,
   }) {
+    final today = Fmt.dateOnly(_clock());
+    final day = date == null ? null : Fmt.dateOnly(date);
     final ttl = switch (scope) {
       MatchScope.live => CacheTtl.live,
-      MatchScope.finished
-          when date != null && Fmt.dateOnly(date).isBefore(Fmt.dateOnly(_clock()).subtract(const Duration(days: 1))) =>
-        CacheTtl.archive,
+      MatchScope.finished when day != null && day.isBefore(today.subtract(const Duration(days: 1))) => CacheTtl.archive,
+      _ when day != null && !day.isBefore(today.subtract(const Duration(days: 1))) && !day.isAfter(today) =>
+        CacheTtl.today,
       _ => CacheTtl.fixtures,
     };
     return _list(
@@ -86,14 +95,36 @@ class AlmanacStatsDataSource implements FootballDataSource {
       MatchSummary.fromJson,
       query: {
         'scope': scope?.name,
-        'date': date == null ? null : Fmt.apiDate(date),
+        'date': day == null ? null : Fmt.apiDate(day),
+        // Without tz the API cuts days at UTC midnight, so users east or
+        // west of UTC lost evening/early-morning kick-offs from "today".
+        'tz': day == null ? null : apiTimeZoneFor(day),
         'league': league,
         'season': season,
-        'limit': limit,
+        'country': country,
+        // The API caps a page at 200 (it has no offset); see
+        // FootballRepository.dayMatches for how busy days are completed.
+        'limit': limit.clamp(1, maxPageSize),
       },
       ttl: ttl,
       force: force,
     );
+  }
+
+  @override
+  Future<Map<String, int>> matchCounts(DateTime date, {bool force = false}) async {
+    final day = Fmt.dateOnly(date);
+    final data = await _api.getData(
+      '/v1/menu/counts',
+      query: {'date': Fmt.apiDate(day), 'tz': apiTimeZoneFor(day)},
+      ttl: CacheTtl.today,
+      force: force,
+    );
+    final leagues = asMap(asMap(data)['leagues']);
+    return {
+      for (final e in leagues.entries)
+        if (asInt(e.value) != null) e.key: asInt(e.value)!,
+    };
   }
 
   @override
@@ -121,13 +152,21 @@ class AlmanacStatsDataSource implements FootballDataSource {
       _object('/v1/league/${_seg(slug)}', LeagueInfo.fromJson, ttl: CacheTtl.profiles, force: force);
 
   @override
-  Future<StandingsTable> standings(String slug, {String? season, bool force = false}) => _object(
-    '/v1/league/${_seg(slug)}/standings',
-    StandingsTable.fromJson,
-    query: {'season': season},
-    ttl: CacheTtl.standings,
-    force: force,
-  );
+  Future<StandingsTable> standings(String slug, {String? season, bool force = false}) async {
+    try {
+      return await _object(
+        '/v1/league/${_seg(slug)}/standings',
+        StandingsTable.fromJson,
+        query: {'season': season},
+        ttl: CacheTtl.standings,
+        force: force,
+      );
+    } on NotFoundException {
+      // Knockout cups (and seasons not started) have no table: an empty
+      // table for that season, not an error screen.
+      return StandingsTable(season: season);
+    }
+  }
 
   @override
   Future<List<String>> seasons(String slug, {bool force = false}) async {
@@ -137,7 +176,7 @@ class AlmanacStatsDataSource implements FootballDataSource {
       ttl: CacheTtl.profiles,
       force: force,
     );
-    return list.where((s) => s.isNotEmpty).toList();
+    return sortSeasons(list);
   }
 
   @override
@@ -180,11 +219,18 @@ class AlmanacStatsDataSource implements FootballDataSource {
 
   @override
   Future<PlayerProfile> playerProfile(String slug, {bool force = false}) =>
-      _object('/v1/player/${_seg(slug)}/profile', PlayerProfile.fromJson, ttl: CacheTtl.profiles, force: force);
+      _object('/v1/player/${_seg(slug)}/profile', PlayerProfile.fromJson, ttl: CacheTtl.playerProfile, force: force);
 
   @override
   Future<SearchResults> search(String query) =>
       _object('/v1/wc/search', SearchResults.fromJson, query: {'q': query.trim()}, ttl: CacheTtl.profiles);
+
+  @override
+  Future<List<TeamRef>> searchTeams(String query) async {
+    final data = await _api.getData('/v1/menu/teams', query: {'q': query.trim()}, ttl: CacheTtl.profiles);
+    final map = asMap(data);
+    return listOf(map['teams'] ?? data, TeamRef.fromJson).where((t) => t.slug.isNotEmpty).toList();
+  }
 
   @override
   Future<WcOverview> worldCupOverview({bool force = false}) =>

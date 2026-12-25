@@ -120,7 +120,8 @@ class PlayerPerformance {
     goals: asInt(j['goals']) ?? 0,
     assists: asInt(j['assists']) ?? 0,
     minutes: asInt(j['minutes']),
-    rating: asDouble(j['rating']),
+    // Unused substitutes come with rating "0.00": no rating, not a 0.
+    rating: (asDouble(j['rating']) ?? 0) > 0 ? asDouble(j['rating']) : null,
     yellow: asInt(j['yellow']) ?? 0,
     red: asInt(j['red']) ?? 0,
   );
@@ -510,27 +511,216 @@ class MatchDetail {
   }
 }
 
+String _normName(String s) => foldText(s).replaceAll(RegExp(r'\s+'), ' ').trim();
+
+/// How well an abbreviated lineup name ("J.  McGinn", "Alysson Edward")
+/// matches a full name ("John McGinn", " Alysson Edward Franco da Rocha").
+/// 0 = no match; higher is better. Symmetric: either side may be the
+/// shorter form ("Alysson" vs "Alysson Edward Franco da Rocha").
+int nameMatchScore(String a, String b) {
+  final x = _directedScore(a, b);
+  final y = _directedScore(b, a);
+  return x > y ? x : y;
+}
+
+int _directedScore(String short, String full) {
+  final a = _normName(short);
+  final b = _normName(full);
+  if (a.isEmpty || b.isEmpty) return 0;
+  if (a == b) return 100;
+  final at = a.split(' ');
+  final bt = b.split(' ');
+  final initials = at.where((t) => t.endsWith('.') && t.length <= 3).map((t) => t[0]).toList();
+  final words = at.where((t) => !(t.endsWith('.') && t.length <= 3)).toList();
+  if (words.isEmpty) return 0;
+  bool initialsOk() => initials.every((i) => bt.any((t) => t.startsWith(i)));
+  // Every word of the short name appears in the full name.
+  if (words.every(bt.contains) && initialsOk()) return initials.isEmpty ? 90 : 80;
+  // Surname plus a matching first initial.
+  final surname = words.last;
+  final hasSurname =
+      bt.contains(surname) ||
+      b.endsWith(' $surname') ||
+      bt.any((t) => t.replaceAll('-', '') == surname.replaceAll('-', ''));
+  if (hasSurname && initials.isNotEmpty && initialsOk()) return 70;
+  if (hasSurname && words.length == 1 && initials.isEmpty) return 50;
+  // Compound surnames: "Ruíz de Galarreta" vs "Iñigo Ruiz de Galarreta".
+  if (words.length > 1 && b.contains(words.join(' '))) return 60;
+  return 0;
+}
+
+/// The single best match for [name] among [items], or null when nothing
+/// matches or two candidates tie.
+T? bestNameMatch<T>(String name, Iterable<T> items, String Function(T item) nameOf) {
+  T? best;
+  var bestScore = 0;
+  var tie = false;
+  for (final item in items) {
+    final score = nameMatchScore(name, nameOf(item));
+    if (score > bestScore) {
+      best = item;
+      bestScore = score;
+      tie = false;
+    } else if (score == bestScore && score > 0) {
+      tie = true;
+    }
+  }
+  return tie ? null : best;
+}
+
 /// Finds the full-name performance entry for an abbreviated lineup name
 /// ("M. Gibbs-White" -> "Morgan Gibbs-White").
-PlayerPerformance? matchPerformance(String lineupName, List<PlayerPerformance> players) {
-  if (players.isEmpty) return null;
-  String norm(String s) => foldText(s).replaceAll(RegExp(r'\s+'), ' ').trim();
-  final target = norm(lineupName);
-  for (final p in players) {
-    if (norm(p.name) == target) return p;
+PlayerPerformance? matchPerformance(String lineupName, List<PlayerPerformance> players) =>
+    bestNameMatch(lineupName, players, (p) => p.name);
+
+/// What happened to one lineup player in the match, from the timeline and
+/// the per-player figures.
+class LineupMarks {
+  LineupMarks({this.perf});
+
+  final PlayerPerformance? perf;
+  int goals = 0;
+  int ownGoals = 0;
+  int assists = 0;
+  bool yellow = false;
+  bool red = false;
+
+  /// Minute the player came off (starters) or came on (substitutes).
+  String? subOff;
+  String? subOn;
+
+  /// The player he replaced or was replaced by.
+  String? replacedBy;
+  String? replaced;
+
+  double? get rating => perf?.rating;
+}
+
+/// Lineup with players placed in pitch rows.
+class PlacedLineup {
+  const PlacedLineup({required this.rows, required this.fromGrid});
+
+  /// Rows from the goalkeeper (index 0) to the forwards; each row is
+  /// ordered from the team's left flank to its right.
+  final List<List<LineupPlayer>> rows;
+
+  /// True when the API's "row:col" grid was used, false for the fallback
+  /// built from the formation string or from positions.
+  final bool fromGrid;
+}
+
+extension TeamLineupLayout on TeamLineup {
+  /// Places the starting XI on the pitch.
+  ///
+  /// 1. The API grid "row:col": row 1 is the goalkeeper; column 1 is the
+  ///    team's LEFT flank (the API lists right-back "2:4" first and left-back
+  ///    "2:1" last, e.g. Cash 2:4 / Maatsen 2:1 for Aston Villa).
+  /// 2. No grid: the formation ("4-2-3-1") split over the starters in the
+  ///    order the API lists them (goalkeeper, then right to left per line).
+  /// 3. Neither: lines by position G / D / M / F.
+  PlacedLineup? placed() {
+    if (starters.isEmpty) return null;
+    if (hasGrid) {
+      final byRow = <int, List<LineupPlayer>>{};
+      for (final p in starters) {
+        byRow.putIfAbsent(p.gridRow!, () => []).add(p);
+      }
+      final keys = byRow.keys.toList()..sort();
+      return PlacedLineup(
+        rows: [for (final k in keys) byRow[k]!..sort((a, b) => a.gridCol!.compareTo(b.gridCol!))],
+        fromGrid: true,
+      );
+    }
+    final lines = RegExp(r'\d+').allMatches(formation ?? '').map((m) => int.parse(m.group(0)!)).toList();
+    final sum = lines.fold<int>(0, (a, b) => a + b);
+    if (lines.isNotEmpty && sum + 1 == starters.length) {
+      final rows = <List<LineupPlayer>>[
+        [starters.first],
+      ];
+      var i = 1;
+      for (final n in lines) {
+        // Listed right to left within a line: reverse to left-to-right.
+        rows.add(starters.sublist(i, i + n).reversed.toList());
+        i += n;
+      }
+      return PlacedLineup(rows: rows, fromGrid: false);
+    }
+    const order = ['G', 'D', 'M', 'F'];
+    final byPos = <String, List<LineupPlayer>>{for (final o in order) o: []};
+    final unknown = <LineupPlayer>[];
+    for (final p in starters) {
+      final pos = (p.pos ?? '').toUpperCase();
+      final key = pos.isEmpty ? null : pos[0];
+      key != null && byPos.containsKey(key) ? byPos[key]!.add(p) : unknown.add(p);
+    }
+    if (unknown.length > starters.length ~/ 2) return null; // not enough to draw a pitch
+    if (unknown.isNotEmpty) byPos['M']!.addAll(unknown);
+    final rows = [
+      for (final o in order)
+        if (byPos[o]!.isNotEmpty) byPos[o]!.reversed.toList(),
+    ];
+    return PlacedLineup(rows: rows, fromGrid: false);
   }
-  final dot = target.lastIndexOf('. ');
-  final surname = dot >= 0 ? target.substring(dot + 2) : target;
-  final initial = dot >= 0 ? target.substring(0, 1) : null;
-  final candidates = players.where((p) {
-    final n = norm(p.name);
-    final words = n.split(' ');
-    return n.endsWith(' $surname') || n == surname || words.contains(surname);
-  }).toList();
-  if (candidates.length == 1) return candidates.first;
-  if (initial != null) {
-    final byInitial = candidates.where((p) => norm(p.name).startsWith(initial)).toList();
-    if (byInitial.length == 1) return byInitial.first;
+
+  /// Goals, cards, substitutions and ratings per player of this lineup.
+  Map<LineupPlayer, LineupMarks> marks({
+    required List<MatchEvent> events,
+    required List<PlayerPerformance> players,
+    required bool isHome,
+  }) {
+    final all = [...starters, ...subs];
+    final map = <LineupPlayer, LineupMarks>{
+      for (final p in all) p: LineupMarks(perf: matchPerformance(p.name, players)),
+    };
+    LineupPlayer? find(String? name) {
+      if (name == null || name.trim().isEmpty) return null;
+      // Events use full names; match them against the lineup's short names
+      // and against the full names of the matched performances.
+      return bestNameMatch<LineupPlayer>(name, all, (p) => map[p]!.perf?.name ?? p.name) ??
+          bestNameMatch<LineupPlayer>(name, all, (p) => p.name);
+    }
+
+    for (final e in events) {
+      // Sources disagree on which side an own goal is filed under, so it is
+      // credited to whichever lineup holds the player.
+      if (e.kind == EventKind.ownGoal) {
+        final p = find(e.player);
+        if (p != null) map[p]!.ownGoals++;
+        continue;
+      }
+      if (e.isHome != isHome) continue;
+      switch (e.kind) {
+        case EventKind.goal:
+        case EventKind.penaltyGoal:
+          final p = find(e.player);
+          if (p != null) map[p]!.goals++;
+          final a = find(e.assist);
+          if (a != null) map[a]!.assists++;
+        case EventKind.yellowCard:
+          final p = find(e.player);
+          if (p != null) map[p]!.yellow = true;
+        case EventKind.redCard:
+        case EventKind.secondYellow:
+          final p = find(e.player);
+          if (p != null) map[p]!.red = true;
+        case EventKind.substitution:
+          // "player" goes off, "assist" comes on.
+          final off = find(e.player);
+          final on = find(e.assist);
+          if (off != null) {
+            map[off]!
+              ..subOff = e.minute
+              ..replacedBy = on?.name ?? e.assist?.trim();
+          }
+          if (on != null) {
+            map[on]!
+              ..subOn = e.minute
+              ..replaced = off?.name ?? e.player?.trim();
+          }
+        default:
+          break;
+      }
+    }
+    return map;
   }
-  return null;
 }

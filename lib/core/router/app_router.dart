@@ -9,10 +9,12 @@ import '../../features/matches/matches_screen.dart';
 import '../../features/more/about_screen.dart';
 import '../../features/more/more_screen.dart';
 import '../../features/more/settings_screen.dart';
+import '../../features/onboarding/onboarding_screen.dart';
 import '../../features/player/player_screen.dart';
 import '../../features/scorers/top_scorers_screen.dart';
 import '../../features/search/search_screen.dart';
 import '../../features/shell/home_shell.dart';
+import '../../features/splash/splash_screen.dart';
 import '../../features/team/team_screen.dart';
 import '../../features/transfers/transfers_screen.dart';
 import '../../features/world_cup/world_cup_screen.dart';
@@ -23,6 +25,8 @@ GoRouter createRouter({String initialLocation = '/matches'}) => GoRouter(
   navigatorKey: rootNavigatorKey,
   initialLocation: initialLocation,
   routes: [
+    GoRoute(path: '/splash', builder: (_, _) => const SplashScreen()),
+    GoRoute(path: '/onboarding', builder: (_, _) => const OnboardingScreen()),
     StatefulShellRoute.indexedStack(
       builder: (context, state, shell) => HomeShell(shell: shell),
       branches: [

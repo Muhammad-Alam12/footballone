@@ -319,9 +319,19 @@ class TeamProfile {
     return [...?club?.fixtures, ...?worldCup?.fixtures].where((f) => seen.add(f.mid)).toList();
   }
 
-  List<TeamFixture> get upcoming =>
-      fixtures.where((f) => f.phase == MatchPhase.upcoming || f.phase == MatchPhase.live).toList()
-        ..sort((a, b) => (a.startAt ?? DateTime(2100)).compareTo(b.startAt ?? DateTime(2100)));
+  /// Live and future fixtures. A "not started" fixture whose kick-off was
+  /// more than 3 hours ago is stale data and is left out.
+  List<TeamFixture> get upcoming {
+    final cutoff = DateTime.now().subtract(const Duration(hours: 3));
+    return fixtures
+        .where(
+          (f) =>
+              f.phase == MatchPhase.live ||
+              (f.phase == MatchPhase.upcoming && (f.startAt == null || f.startAt!.isAfter(cutoff))),
+        )
+        .toList()
+      ..sort((a, b) => (a.startAt ?? DateTime(2100)).compareTo(b.startAt ?? DateTime(2100)));
+  }
 
   List<TeamFixture> get results =>
       fixtures.where((f) => f.phase == MatchPhase.finished).toList()

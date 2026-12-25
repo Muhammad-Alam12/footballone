@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:goalpulse/core/error/app_exception.dart';
 import 'package:goalpulse/core/utils/json.dart';
+import 'package:goalpulse/data/models/common.dart';
 import 'package:goalpulse/data/models/league.dart';
 import 'package:goalpulse/data/models/match.dart';
 import 'package:goalpulse/data/models/match_detail.dart';
@@ -40,12 +41,16 @@ class FixtureDataSource implements FootballDataSource {
     DateTime? date,
     String? league,
     String? season,
+    String? country,
     int limit = 200,
     bool force = false,
   }) async {
     calls++;
     return listOf(fixtureData('matches_finished'), MatchSummary.fromJson);
   }
+
+  @override
+  Future<Map<String, int>> matchCounts(DateTime date, {bool force = false}) async => const {};
 
   @override
   Future<List<MatchSummary>> featuredMatches({bool force = false}) async =>
@@ -116,6 +121,9 @@ class FixtureDataSource implements FootballDataSource {
 
   @override
   Future<SearchResults> search(String query) async => SearchResults.fromJson(fixtureMap('search'));
+
+  @override
+  Future<List<TeamRef>> searchTeams(String query) async => const [];
 
   @override
   Future<WcOverview> worldCupOverview({bool force = false}) async => WcOverview.fromJson(fixtureMap('wc_overview'));

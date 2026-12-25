@@ -9,6 +9,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../data/favorites/favorites_store.dart';
 import '../../data/models/common.dart';
 import '../../data/models/league.dart';
+import '../../data/onboarding/onboarding_store.dart';
 import '../../data/repository/football_repository.dart';
 import '../../data/sources/almanac_stats_data_source.dart';
 import '../../data/sources/football_data_source.dart';
@@ -54,6 +55,9 @@ final repositoryProvider = Provider<FootballRepository>(
 /// True while cached data is shown because the network is unreachable.
 final offlineProvider = Provider<ValueNotifier<bool>>((ref) => ref.watch(apiClientProvider).offline);
 
+/// When the data on screen was last fetched from the server.
+final lastUpdatedProvider = Provider<ValueNotifier<DateTime?>>((ref) => ref.watch(apiClientProvider).lastUpdated);
+
 // ---------------------------------------------------------------- theme
 
 class ThemeModeController extends Notifier<ThemeMode> {
@@ -72,6 +76,31 @@ class ThemeModeController extends Notifier<ThemeMode> {
 }
 
 final themeModeProvider = NotifierProvider<ThemeModeController, ThemeMode>(ThemeModeController.new);
+
+// ------------------------------------------------------------ onboarding
+
+class OnboardingController extends Notifier<bool> {
+  late OnboardingStore _store;
+
+  @override
+  bool build() {
+    _store = OnboardingStore(ref.watch(sharedPreferencesProvider));
+    return _store.completed;
+  }
+
+  Future<void> complete() async {
+    state = true;
+    await _store.complete();
+  }
+
+  Future<void> reset() async {
+    state = false;
+    await _store.reset();
+  }
+}
+
+/// True once the first-launch onboarding was finished or skipped.
+final onboardingCompletedProvider = NotifierProvider<OnboardingController, bool>(OnboardingController.new);
 
 // ------------------------------------------------------------ favourites
 
@@ -93,6 +122,30 @@ class FavoritesController extends Notifier<Favorites> {
       teams.add(team);
     }
     state = Favorites(teams: teams, leagues: state.leagues);
+    await _store.save(state);
+  }
+
+  /// Adds teams and leagues (onboarding picks), keeping existing ones.
+  Future<void> addAll({List<TeamRef> teams = const [], List<LeagueRef> leagues = const []}) async {
+    final t = [...state.teams];
+    for (final team in teams) {
+      if (!t.any((x) => x.slug == team.slug)) t.add(team);
+    }
+    final l = [...state.leagues];
+    for (final league in leagues) {
+      if (!l.any((x) => x.slug == league.slug)) {
+        l.add(
+          FavoriteLeague(
+            slug: league.slug,
+            name: league.displayName,
+            country: league.country,
+            badge: league.badge,
+            flag: league.flag,
+          ),
+        );
+      }
+    }
+    state = Favorites(teams: t, leagues: l);
     await _store.save(state);
   }
 

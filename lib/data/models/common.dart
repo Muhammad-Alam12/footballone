@@ -3,13 +3,23 @@ import '../../core/utils/json.dart';
 
 /// Minimal reference to a team (used in lists, search, transfers).
 class TeamRef {
-  const TeamRef({required this.slug, required this.name, this.badge, this.flag, this.national = false});
+  const TeamRef({
+    required this.slug,
+    required this.name,
+    this.badge,
+    this.flag,
+    this.national = false,
+    this.leagueSlug,
+  });
 
   final String slug;
   final String name;
   final String? badge;
   final String? flag;
   final bool national;
+
+  /// Domestic league, when the source gives it (team search does).
+  final String? leagueSlug;
 
   String get displayName => shortTeamName(name);
 
@@ -22,6 +32,7 @@ class TeamRef {
     badge: asString(j['badge']),
     flag: asString(j['flag']),
     national: asBool(j['national']),
+    leagueSlug: j['league'] is String ? asString(j['league']) : null,
   );
 
   Map<String, dynamic> toJson() => {'slug': slug, 'name': name, 'badge': badge, 'flag': flag, 'national': national};

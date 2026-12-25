@@ -9,7 +9,13 @@ class CacheEntry {
   final String body;
   final DateTime storedAt;
 
-  bool isFresh(Duration ttl, DateTime now) => now.difference(storedAt) < ttl;
+  /// Fresh while younger than [ttl]. An entry stamped in the future (the
+  /// device clock was moved back) is treated as expired, so it can never be
+  /// served as fresh forever.
+  bool isFresh(Duration ttl, DateTime now) {
+    final age = now.difference(storedAt);
+    return !age.isNegative && age < ttl;
+  }
 }
 
 /// Key/value storage for raw response bodies.

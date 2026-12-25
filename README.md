@@ -43,6 +43,35 @@ replace with device screenshots when you have them).
 |---|---|
 | ![](docs/screenshots/worldcup.png) | ![](docs/screenshots/transfers.png) |
 
+| Splash | Onboarding 1 | Onboarding 2 | Onboarding 3 | Pick favourites |
+|---|---|---|---|---|
+| ![](docs/screenshots/splash.png) | ![](docs/screenshots/onboarding_1.png) | ![](docs/screenshots/onboarding_2.png) | ![](docs/screenshots/onboarding_3.png) | ![](docs/screenshots/onboarding_4.png) |
+
+Full-pitch lineups (home bottom, away top): ![](docs/screenshots/match_lineups_pitch.png)
+
+## What's new in 1.0.1
+
+* **Missing matches fixed.** Days are requested in the phone's own time zone (`tz`), so
+  late-evening and after-midnight kick-offs appear under the right day. Busy days with more
+  than 200 matches (the API's page cap, no offset) are completed in the background by
+  competition counts (`/v1/menu/counts`) and per-country requests.
+* **No more old data.** League pages always ask for the **current season** (sorted
+  correctly, including calendar-year leagues such as MLS), so top scorers are this season's
+  and results no longer mix in last season; cups without a table show an empty state instead
+  of an old 2024/25 table. Live data is cached 20 s and today's lists 60 s, expired disk
+  entries are never served after a restart, error bodies are never cached, player form shows
+  the latest games first, and stale "not started" fixtures are no longer listed as upcoming.
+  An **"Updated hh:mm"** line shows when data was fetched; a **"Showing saved data"** banner
+  appears whenever cached data is shown because the server could not be reached.
+* **Team search** also uses `/v1/menu/teams`, which finds senior clubs (Juventus, Liverpool,
+  Atlético) that the general search missed.
+* **Lineups** on one full pitch from the API grid (column 1 = the team's left flank), with
+  ratings, goals, cards, substitution minutes, coach and substitutes; formation or position
+  fallback when no grid is published.
+* **Splash and onboarding**: native navy splash, animated Flutter splash, and a four-page
+  first-launch introduction with a favourite leagues/teams picker (Settings → Show the
+  introduction again).
+
 ## Download
 
 Every push to `main` runs GitHub Actions (analyze → tests → release APKs).
@@ -133,6 +162,9 @@ Extra tools (not part of CI):
 
 ```bash
 flutter test tool/live_api_test.dart                 # end-to-end check against the live API
+flutter test tool/audit_live_test.dart               # every screen's data path vs the live API (report in build/)
+flutter test tool/verify_fixes_live_test.dart        # live check of the 1.0.1 data fixes
+dart run flutter_native_splash:create                # regenerate the native splash
 flutter test screenshots/ --update-goldens           # re-render the screen previews (screenshots/out/)
 dart run flutter_launcher_icons                      # regenerate launcher icons from assets/icon/
 ```
@@ -159,5 +191,10 @@ All football data comes from the free **AlmanacStats public API**
 * **No resale** — the data is shown to the app's user only and is not redistributed or sold.
 
 Predictions and odds are presented as probabilities for information only; GoalPulse does not
-offer or promote betting. Dates in the Matches tab are requested by calendar day; the API
-groups days in UTC, so matches right around midnight may appear on the neighbouring day.
+offer or promote betting. Dates in the Matches tab are requested by the phone's local
+calendar day (the API's `tz` parameter).
+
+Known API limits: player search returns only the closest player per query; some small
+competitions publish no top scorers, lineups or squads; squads (`/roster`, capped at 100)
+include former players; a player's season figures are the latest season the source has
+published, without a season label.

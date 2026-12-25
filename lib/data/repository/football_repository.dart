@@ -118,30 +118,154 @@ class FootballRepository {
     return matches;
   }
 
+  /// Matches of one local day and scope, as a stream: the first page at once,
+  /// then (only on busy days) the rest.
+  ///
+  /// `/v1/matches` returns at most 200 matches and has no offset, ordered by
+  /// kick-off, so on a busy day (Boxing Day has 300+) every evening kick-off
+  /// was simply missing. When the first page is full, the per-competition
+  /// counts for that day show which competitions are incomplete, and those
+  /// are fetched by country (one request covers all of a country's
+  /// competitions) or by competition when the country is unknown or itself
+  /// overflows a page.
+  Stream<List<MatchSummary>> dayMatches(DateTime date, MatchScope scope, {bool force = false}) async* {
+    const page = 200;
+    final first = await source.matches(scope: scope, date: date, limit: page, force: force);
+    final byMid = <int, MatchSummary>{for (final m in first) m.mid: m};
+    yield first;
+    if (first.length < page) return;
+
+    Map<String, int> counts;
+    try {
+      counts = await source.matchCounts(date, force: force);
+    } catch (_) {
+      return; // keep the first page
+    }
+    Map<String, int> have() {
+      final c = <String, int>{};
+      for (final m in byMid.values) {
+        final slug = m.league?.slug;
+        if (slug != null) c[slug] = (c[slug] ?? 0) + 1;
+      }
+      return c;
+    }
+
+    final got = have();
+    final missing = counts.entries.where((e) => (got[e.key] ?? 0) < e.value).map((e) => e.key).toList();
+    if (missing.isEmpty) return;
+
+    final countryOf = <String, String?>{};
+    for (final m in first) {
+      if (m.league != null) countryOf[m.league!.slug] = m.league!.country;
+    }
+    try {
+      for (final l in await source.leagues()) {
+        countryOf.putIfAbsent(l.slug, () => l.country);
+      }
+    } catch (_) {}
+
+    final byCountry = <String, List<String>>{};
+    final single = <String>[];
+    for (final slug in missing) {
+      final c = countryOf[slug];
+      c == null ? single.add(slug) : byCountry.putIfAbsent(c, () => []).add(slug);
+    }
+    for (final e in byCountry.entries) {
+      if (e.value.length == 1) {
+        single.add(e.value.single);
+        continue;
+      }
+      try {
+        final list = await source.matches(scope: scope, date: date, country: e.key, limit: page, force: force);
+        for (final m in list) {
+          byMid[m.mid] = m;
+        }
+        if (list.length >= page) single.addAll(e.value); // that country overflowed too
+        yield byMid.values.toList();
+      } catch (_) {
+        single.addAll(e.value);
+      }
+    }
+    for (final slug in single) {
+      final known = have()[slug] ?? 0;
+      if (known >= (counts[slug] ?? 0)) continue;
+      try {
+        final list = await source.matches(scope: scope, date: date, league: slug, limit: page, force: force);
+        for (final m in list) {
+          byMid[m.mid] = m;
+        }
+        yield byMid.values.toList();
+      } catch (_) {}
+    }
+  }
+
+  /// Featured carousel: only matches that are live, still to come, or
+  /// finished within the last day, never old fixtures presented as current.
+  static List<MatchSummary> currentFeatured(List<MatchSummary> list, {DateTime? now}) {
+    final n = now ?? DateTime.now();
+    final cutoff = n.subtract(const Duration(hours: 24));
+    return list.where((m) {
+      if (m.isLive) return true;
+      final start = m.startAt;
+      if (start == null) return false;
+      if (m.isUpcoming) return !m.isStaleUpcoming(now: n);
+      return start.isAfter(cutoff);
+    }).toList()..sort((a, b) => (a.startAt ?? DateTime(2100)).compareTo(b.startAt ?? DateTime(2100)));
+  }
+
   /// Teams and players from the API plus leagues matched locally.
+  ///
+  /// Teams come from two endpoints: `/v1/menu/teams` (relevance-ranked, finds
+  /// senior clubs such as Juventus or Liverpool FC) and `/v1/wc/search`
+  /// (also answers players, but caps teams at 10 and often fills them with
+  /// youth and women's sides). Either may fail without emptying the screen.
   Future<SearchResults> search(String query) async {
     final q = query.trim();
     if (q.length < 2) return const SearchResults();
+    Object? firstError;
+    Future<T> soft<T>(Future<T> f, T fallback) => f.catchError((Object e) {
+      firstError ??= e;
+      return fallback;
+    });
     final results = await Future.wait([
-      source.search(q),
+      soft<SearchResults>(source.search(q), const SearchResults()),
+      soft<List<TeamRef>>(source.searchTeams(q), const <TeamRef>[]),
       source.leagues().then((l) => filterLeagues(l, q).take(12).toList()).catchError((_) => <LeagueSummary>[]),
     ]);
     final remote = results[0] as SearchResults;
-    final leagues = results[1] as List<LeagueSummary>;
+    final menuTeams = results[1] as List<TeamRef>;
+    final leagues = results[2] as List<LeagueSummary>;
+    if (remote.isEmpty && menuTeams.isEmpty && firstError != null && leagues.isEmpty) {
+      throw firstError!;
+    }
+    final seen = <String>{};
+    final merged = [...menuTeams, ...remote.teams].where((t) => t.slug.isNotEmpty && seen.add(t.slug)).toList();
     final fq = foldText(q);
-    final teams = [...remote.teams]
-      ..sort((a, b) {
-        int s(TeamRef t) {
-          final n = foldText(t.displayName);
-          var score = n == fq ? 0 : (n.startsWith(fq) ? 1 : 2);
-          // Push youth and women's sides below senior men's teams.
-          if (RegExp(r'\b(U\d{2}|W|II|B)$').hasMatch(t.name)) score += 3;
-          return score;
-        }
+    final order = {for (var i = 0; i < merged.length; i++) merged[i].slug: i};
+    int score(TeamRef t) {
+      final n = foldText(t.displayName);
+      var s = n == fq ? 0 : (n.startsWith(fq) ? 1 : 2);
+      // Push youth and women's sides below senior teams.
+      if (RegExp(r'\b(U\d{2}|W|II|III|B)$').hasMatch(t.name.trim())) s += 3;
+      return s;
+    }
 
-        return s(a).compareTo(s(b));
+    // Same-name clubs ("Juventus" in Italy, Brazil and Haiti): clubs from
+    // the popular leagues first, national teams next, then API order.
+    int league(TeamRef t) {
+      final i = popularLeagueSlugs.indexOf(t.leagueSlug ?? '');
+      if (i >= 0) return i;
+      return t.national ? 100 : 200;
+    }
+
+    final teams = merged
+      ..sort((a, b) {
+        var c = score(a).compareTo(score(b));
+        if (c != 0) return c;
+        c = league(a).compareTo(league(b));
+        return c != 0 ? c : order[a.slug]!.compareTo(order[b.slug]!);
       });
-    return SearchResults(leagues: leagues, teams: teams, players: remote.players);
+    return SearchResults(leagues: leagues, teams: teams.take(25).toList(), players: remote.players);
   }
 
   /// Live, next and recent matches for starred teams and leagues.
@@ -196,7 +320,7 @@ class FootballRepository {
       byMid.remove(mid);
     }
     final all = byMid.values.toList();
-    final upcoming = all.where((m) => m.isUpcoming || m.isLive).toList()
+    final upcoming = all.where((m) => (m.isUpcoming && !m.isStaleUpcoming()) || m.isLive).toList()
       ..sort((a, b) => (a.startAt ?? DateTime(2100)).compareTo(b.startAt ?? DateTime(2100)));
     final results = all.where((m) => m.isFinished).toList()
       ..sort((a, b) => (b.startAt ?? DateTime(1900)).compareTo(a.startAt ?? DateTime(1900)));

@@ -7,7 +7,9 @@ import 'core/providers/providers.dart';
 import 'core/router/app_router.dart';
 import 'core/theme/app_theme.dart';
 
-final routerProvider = Provider<GoRouter>((ref) => createRouter());
+/// The app opens on the animated splash, which continues to onboarding on
+/// first launch and to Matches afterwards.
+final routerProvider = Provider<GoRouter>((ref) => createRouter(initialLocation: '/splash'));
 
 class GoalPulseApp extends ConsumerWidget {
   const GoalPulseApp({super.key});

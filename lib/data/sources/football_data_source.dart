@@ -28,9 +28,14 @@ abstract interface class FootballDataSource {
     DateTime? date,
     String? league,
     String? season,
+    String? country,
     int limit = 200,
     bool force = false,
   });
+
+  /// Number of matches per competition slug on a local calendar day (all
+  /// statuses). Used to complete days with more matches than one page.
+  Future<Map<String, int>> matchCounts(DateTime date, {bool force = false});
 
   Future<List<MatchSummary>> featuredMatches({bool force = false});
 
@@ -42,7 +47,7 @@ abstract interface class FootballDataSource {
 
   Future<StandingsTable> standings(String slug, {String? season, bool force = false});
 
-  /// Season labels, newest first ("2026/2027").
+  /// Season labels, newest first ("2026/2027", or "2026" for calendar-year leagues).
   Future<List<String>> seasons(String slug, {bool force = false});
 
   Future<List<TopScorer>> topScorers({String? league, String? season, bool force = false});
@@ -65,6 +70,10 @@ abstract interface class FootballDataSource {
 
   /// Remote search over teams and players.
   Future<SearchResults> search(String query);
+
+  /// Team search ranked by relevance (senior clubs first). Covers clubs the
+  /// general search misses (e.g. Juventus, Atlético de Madrid).
+  Future<List<TeamRef>> searchTeams(String query);
 
   Future<WcOverview> worldCupOverview({bool force = false});
   Future<List<WcGroup>> worldCupGroups({bool force = false});

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../core/config/app_config.dart';
 import '../../core/providers/providers.dart';
@@ -64,6 +65,15 @@ class SettingsScreen extends ConsumerWidget {
                     if (context.mounted) {
                       ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Cache cleared')));
                     }
+                  },
+                ),
+                ListTile(
+                  leading: const Icon(Icons.auto_awesome_rounded),
+                  title: const Text('Show the introduction again'),
+                  subtitle: const Text('Replays the welcome pages and favourite picker.'),
+                  onTap: () async {
+                    await ref.read(onboardingCompletedProvider.notifier).reset();
+                    if (context.mounted) context.go('/onboarding');
                   },
                 ),
               ],

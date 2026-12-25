@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/utils/seasons.dart';
 import '../../core/providers/providers.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/utils/formatters.dart';
@@ -25,7 +26,7 @@ class LeagueScreen extends ConsumerStatefulWidget {
 }
 
 class _LeagueScreenState extends ConsumerState<LeagueScreen> {
-  /// Null = current season (whatever the API treats as default).
+  /// Season the user picked; null = the current season.
   String? _season;
 
   @override
@@ -33,7 +34,13 @@ class _LeagueScreenState extends ConsumerState<LeagueScreen> {
     final slug = widget.slug;
     final summary = ref.watch(leagueIndexProvider)[slug];
     final info = ref.watch(leagueInfoProvider(slug)).valueOrNull;
-    final seasons = ref.watch(leagueSeasonsProvider(slug)).valueOrNull ?? const <String>[];
+    final seasonsValue = ref.watch(leagueSeasonsProvider(slug));
+    final seasons = seasonsValue.valueOrNull ?? const <String>[];
+    // Without an explicit season the API answers with its own default, which
+    // was all-time top scorers, last season's results mixed in, and a
+    // finished 2024/25 table for cups. Always ask for the current season.
+    final season = _season ?? currentSeason(seasons);
+    final seasonsReady = seasonsValue.hasValue || seasonsValue.hasError;
     final name = info?.displayName ?? summary?.displayName ?? prettyLeagueName(slug, slug: slug);
     final badge = info?.badge ?? summary?.badge;
     final country = info?.countryName ?? summary?.country;
@@ -55,10 +62,7 @@ class _LeagueScreenState extends ConsumerState<LeagueScreen> {
                   children: [
                     Text(name, maxLines: 1, overflow: TextOverflow.ellipsis),
                     Text(
-                      [
-                        country ?? 'International',
-                        _season ?? (seasons.isNotEmpty ? seasons.first : null),
-                      ].whereType<String>().join(' · '),
+                      [country ?? 'International', season].whereType<String>().join(' · '),
                       style: theme.textTheme.labelSmall?.copyWith(color: theme.colorScheme.onSurfaceVariant),
                     ),
                   ],
@@ -71,8 +75,8 @@ class _LeagueScreenState extends ConsumerState<LeagueScreen> {
               PopupMenuButton<String>(
                 tooltip: 'Season',
                 icon: const Icon(Icons.date_range_rounded),
-                initialValue: _season ?? seasons.first,
-                onSelected: (s) => setState(() => _season = s == seasons.first ? null : s),
+                initialValue: season,
+                onSelected: (s) => setState(() => _season = s == currentSeason(seasons) ? null : s),
                 itemBuilder: (context) => [for (final s in seasons) PopupMenuItem(value: s, child: Text(s))],
               ),
             FavoriteButton(
@@ -93,14 +97,16 @@ class _LeagueScreenState extends ConsumerState<LeagueScreen> {
             ],
           ),
         ),
-        body: TabBarView(
-          children: [
-            _StandingsTab(slug: slug, season: _season),
-            _MatchesTab(slug: slug, season: _season, scope: MatchScope.upcoming),
-            _MatchesTab(slug: slug, season: _season, scope: MatchScope.finished),
-            _ScorersTab(slug: slug, season: _season),
-          ],
-        ),
+        body: !seasonsReady
+            ? const SkeletonList(header: false)
+            : TabBarView(
+                children: [
+                  _StandingsTab(slug: slug, season: season),
+                  _MatchesTab(slug: slug, season: season, scope: MatchScope.upcoming),
+                  _MatchesTab(slug: slug, season: season, scope: MatchScope.finished),
+                  _ScorersTab(slug: slug, season: season),
+                ],
+              ),
       ),
     );
   }
@@ -130,11 +136,12 @@ class _StandingsTab extends ConsumerWidget {
       data: (table) => RefreshIndicator(
         onRefresh: refresh,
         child: table.rows.isEmpty
-            ? const ScrollableFill(
+            ? ScrollableFill(
                 child: EmptyView(
                   icon: Icons.table_rows_outlined,
-                  title: 'No table for this competition',
-                  message: 'Knockout cups and some seasons have no league table.',
+                  title: season == null ? 'No table for this competition' : 'No table for $season',
+                  message:
+                      'Knockout cups and some seasons have no league table. Pick another season from the calendar icon.',
                 ),
               )
             : ListView(

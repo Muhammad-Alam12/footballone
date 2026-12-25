@@ -33,6 +33,11 @@ class ApiClient {
   /// True while the app is showing cached data because the network failed.
   final ValueNotifier<bool> offline = ValueNotifier<bool>(false);
 
+  /// When the data most recently shown was fetched from the server (the
+  /// stored time of a cache hit, or now for a network response). Drives the
+  /// "Updated hh:mm" label.
+  final ValueNotifier<DateTime?> lastUpdated = ValueNotifier<DateTime?>(null);
+
   /// Number of real network requests made (useful for tests and debugging).
   int networkRequests = 0;
 
@@ -50,10 +55,14 @@ class ApiClient {
     try {
       decoded = jsonDecode(body);
     } catch (_) {
+      // Never keep serving a broken body (an HTML error page, a cut-off
+      // response) from the cache: drop it so the next call refetches.
+      await _forget(keyFor(path, query));
       throw const ParseException();
     }
     if (decoded is Map && decoded.containsKey('data')) return decoded['data'];
     if (decoded is Map && decoded['error'] != null) {
+      await _forget(keyFor(path, query));
       throw ServerException('${decoded['error']}');
     }
     return decoded;
@@ -65,10 +74,14 @@ class ApiClient {
 
     if (!force) {
       final mem = await _memory.get(key);
-      if (mem != null && mem.isFresh(ttl, now)) return mem.body;
+      if (mem != null && mem.isFresh(ttl, now)) {
+        _served(mem.storedAt);
+        return mem.body;
+      }
       final disk = await _disk?.get(key);
       if (disk != null && disk.isFresh(ttl, now)) {
         await _memory.put(key, disk);
+        _served(disk.storedAt);
         return disk.body;
       }
     }
@@ -105,6 +118,7 @@ class ApiClient {
       await _memory.put(key, entry);
       await _disk?.put(key, entry);
       offline.value = false;
+      _served(entry.storedAt);
       return body;
     } on DioException catch (e) {
       final status = e.response?.statusCode;
@@ -122,20 +136,30 @@ class ApiClient {
         throw ServerException(_errorMessage(e) ?? 'Server error ($status).', statusCode: status);
       }
       final stale = await _stale(key);
-      if (stale != null) {
-        offline.value = true;
-        return stale;
-      }
+      if (stale != null) return stale;
       offline.value = true;
       throw const NetworkException();
     }
   }
 
+  /// Last saved copy, used only when the server cannot be reached or fails.
+  /// Serving it raises [offline] so the "Showing saved data" banner explains
+  /// why the numbers may be old.
   Future<String?> _stale(String key) async {
-    final mem = await _memory.get(key);
-    if (mem != null) return mem.body;
-    final disk = await _disk?.get(key);
-    return disk?.body;
+    final entry = await _memory.get(key) ?? await _disk?.get(key);
+    if (entry == null) return null;
+    offline.value = true;
+    _served(entry.storedAt);
+    return entry.body;
+  }
+
+  void _served(DateTime storedAt) {
+    final last = lastUpdated.value;
+    // Show the freshest moment any visible data was fetched, never a later
+    // cache hit of an older entry overwriting a newer network answer.
+    if (last == null || storedAt.isAfter(last) || _clock().difference(last) > const Duration(minutes: 1)) {
+      lastUpdated.value = storedAt;
+    }
   }
 
   String? _errorMessage(DioException e) {
@@ -147,6 +171,11 @@ class ApiClient {
       } catch (_) {}
     }
     return null;
+  }
+
+  Future<void> _forget(String key) async {
+    await _memory.remove(key);
+    await _disk?.remove(key);
   }
 
   Future<void> clearCache() async {
